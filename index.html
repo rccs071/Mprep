@@ -423,8 +423,7 @@ async function init(){
   await loadTrackLibrary(track);
   await initCloudSync();
   show('home');
-  // Always restore the correct entry screen after a normal reload or bfcache restore.
-  requestAnimationFrame(showEntryScreen);
+  // Account creation and sync-code connection are managed from Settings.
 }
 function save(){try{localStorage.setItem(trackStorageKey('mp-deck'),JSON.stringify(deck))}catch(e){}hasLocal=true;drawList();}
 function drawSync(){
