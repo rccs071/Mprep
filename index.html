@@ -1057,9 +1057,11 @@ function renderSquadronAnalysis(cadets,missKey,wrongKey,chapterLabel){
     let misses=0,affected=0,choices={};
     cadets.forEach(c=>{
       const p=c.progress&&typeof c.progress==='object'?c.progress:{};
-      const n=Math.max(0,Number(((p[missKey]||{})[card.q])||0)||0);
+      const legacyMissKey=missKey.replace(/^mp-(aerospace|leadership)-/,'mp-'),missData=p[missKey]||p[legacyMissKey]||{};
+      const n=Math.max(0,Number((missData[card.q])||0)||0);
       if(n){misses+=n;affected++;}
-      const qChoices=((p[wrongKey]||{})[card.q]||{});
+      const legacyWrongKey=wrongKey.replace(/^mp-(aerospace|leadership)-/,'mp-'),wrongData=p[wrongKey]||p[legacyWrongKey]||{};
+      const qChoices=(wrongData[card.q]||{});
       if(qChoices&&typeof qChoices==='object'&&!Array.isArray(qChoices)){
         Object.entries(qChoices).forEach(([answer,count])=>{const v=Math.max(0,Number(count)||0);if(v)choices[answer]=(choices[answer]||0)+v;});
       }
