@@ -448,55 +448,6 @@ async function init(){
   // Always restore the correct entry screen after a normal reload or bfcache restore.
   requestAnimationFrame(showEntryScreen);
 }
-function openDialogSafely(el){
-  if(!el)return;
-  if(el.open)return;
-  try{el.showModal();}catch(e){el.setAttribute('open','');}
-}
-function showEntryScreen(){
-  const welcome=$('#mpWelcome'), tracks=$('#mpTracks');
-  if(!welcome||!tracks)return;
-  // Reconcile any stale/non-modal open attribute left by mobile browser restoration.
-  const target=localStorage.getItem('mp-welcome-v3')==='true'?tracks:welcome;
-  const other=target===tracks?welcome:tracks;
-  try{if(other.open)other.close();}catch(e){other.removeAttribute('open');}
-  if(!target.open){
-    target.removeAttribute('open');
-    try{target.showModal();}catch(e){target.setAttribute('open','');}
-  }
-}
-// Run on normal loads and on pages restored from the browser's back/forward cache.
-window.addEventListener('pageshow',()=>setTimeout(showEntryScreen,0));
-window.addEventListener('load',()=>setTimeout(showEntryScreen,0));
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')setTimeout(showEntryScreen,0);});
-$('#mpShareSubmit').onclick=async()=>{
-  const first=$('#mpFirstInitial').value.trim().toUpperCase(),last=$('#mpLastName').value.trim(),capid=$('#mpCapid').value.trim(),btn=$('#mpShareSubmit');
-  if(!/^[A-Z]$/.test(first)||!last||!/^[0-9]{6}$/.test(capid)){$('#mpShareError').textContent='Enter your first initial, last name, and 6-digit CAPID.';return;}
-  btn.disabled=true;$('#mpShareError').textContent='Creating your Mitchell Prep profile and syncing your progress…';
-  try{
-    const result=await createSyncProfile(first,last,capid);
-    localStorage.setItem('mp-welcome-v3','true');
-    await saveCloudProgress();
-    alert('Your Mitchell Prep sync code is: '+result.sync_code+'\\n\\nIt has been saved on this device and will not be displayed again. This code is only for Mitchell Prep.');
-    $('#mpWelcome').close();openDialogSafely($('#mpTracks'));
-  }catch(e){$('#mpShareError').textContent=e.message||'Could not create profile.';}
-  finally{btn.disabled=false;}
-};
-$('#mpTracks').addEventListener('cancel',e=>e.preventDefault());
-$('#mpLeadershipTrack').onclick=async()=>{
-  localStorage.setItem('mp-study-track','leadership');
-  await loadTrackDeck('leadership');
-  await loadTrackLibrary('leadership');
-  $('#mpTracks').close();
-  show('home');
-};
-$('#mpAerospaceTrack').onclick=async()=>{
-  localStorage.setItem('mp-study-track','aerospace');
-  await loadTrackDeck('aerospace');
-  await loadTrackLibrary('aerospace');
-  $('#mpTracks').close();
-  show('home');
-};
 function save(){try{localStorage.setItem(trackStorageKey('mp-deck'),JSON.stringify(deck))}catch(e){}hasLocal=true;drawList();}
 function drawSync(){
   const el=$('#sync');if(!el)return;
@@ -956,17 +907,42 @@ function applyTheme(){const t=themeNow(),d=THEMES.find(x=>x[0]===t)?t:'cap';docu
   const m=document.querySelector('meta[name=theme-color]');if(m)m.content=(THEMES.find(x=>x[0]===d)||THEMES[0])[3];}
 applyTheme();
 function drawSettings(){
-  const el=$('#settings'),qn=lsGet('mp-qn',20);
+  const el=$('#settings'),qn=lsGet('mp-qn',20),savedCode=syncCode(),track=localStorage.getItem('mp-study-track')==='leadership'?'leadership':'aerospace';
   let h='<div class="box"><h2>Settings</h2><p class="sub">Your preferences and study progress are saved on this device.</p></div>';
+  h+='<div class="box"><h2>Mitchell Prep profile &amp; sync</h2><p class="sub">Your Mitchell Prep profile is separate from WBprep. Your study progress syncs across devices when you use the same Mitchell Prep code.</p>';
+  if(savedCode){
+    h+='<p><b>Your Mitchell Prep sync code:</b></p><p><code style="font-size:1.1rem;letter-spacing:.06em">'+esc(savedCode)+'</code></p><p class="sub">Keep this code somewhere safe. Enter it in Settings on another device to load your profile and study progress.</p>';
+    h+='<p class="sub" id="syncStatus">'+(cloudReady?'Connected. Progress syncs automatically.':'Not currently connected. Your code and local progress are saved.')+'</p><button class="b alt" id="mpRetrySync">Retry cloud sync</button>';
+  }else{
+    h+='<h3>Create a Mitchell Prep profile</h3><label class="field">First initial<input id="mpFirstInitial" maxlength="1" placeholder="e.g. J" autocomplete="given-name"></label><label class="field">Last name<input id="mpLastName" maxlength="49" placeholder="Your last name" autocomplete="family-name"></label><label class="field">CAPID<input id="mpCapid" inputmode="numeric" maxlength="6" placeholder="6-digit CAPID" autocomplete="off"></label><button class="b" id="mpShareSubmit">Create profile &amp; get sync code</button>';
+    h+='<div class="divider"></div><h3>Already have a Mitchell Prep code?</h3><p class="sub">Enter your code to connect this device to your existing profile and restore your study progress.</p><div class="row"><input id="mpSyncCodeInput" type="text" placeholder="AB-1234-56789" autocomplete="off" aria-label="Mitchell Prep sync code"><button class="b alt" id="mpConnectCode">Connect</button></div>';
+    h+='<p class="sub" id="syncStatus">No Mitchell Prep profile is connected on this device.</p>';
+  }
+  h+='</div>';
+  h+='<div class="box"><h2>Study track</h2><p class="sub">Choose which Mitchell Award material you are studying.</p><div class="chips"><button class="chip'+(track==='aerospace'?' on':'')+'" id="mpAerospaceTrack">Aerospace</button><button class="chip'+(track==='leadership'?' on':'')+'" id="mpLeadershipTrack">Leadership</button></div></div>';
   if(modules().length)h+='<div class="box"><h2>Study module</h2><p class="sub">Flashcards and Memorize use the module you pick. The Practice Test always uses all modules.</p>'+chapBar()+'</div>';
   {const t=themeNow(),cur=THEMES.find(x=>x[0]===t)||THEMES[0];
    h+='<div class="box"><h2>Look of the site</h2><div class="chips" role="group" aria-label="Look of the site">'+THEMES.map(x=>'<button class="chip'+(x[0]===cur[0]?' on':'')+'" aria-pressed="'+(x[0]===cur[0])+'" onclick="setTheme(\''+x[0]+'\')"><span class="sw" style="background:'+x[3]+'"></span>'+x[1]+'</button>').join('')+'</div><p class="sub">'+cur[2]+' Saved on this device only.</p></div>';}
-  h+='<div class="box"><h2>Progress storage</h2><p class="sub">'+(syncCode()?(cloudReady?'Your Mitchell Prep profile is connected. Study progress is automatically synced as you work.':'Your Mitchell Prep profile is temporarily offline. Your saved sync code is being kept, and your local study progress is safe.'):'A shared Mitchell Prep profile is required to sync your study progress.')+'</p><p class="sub" id="syncStatus"></p><p class="sub">Your Mitchell Prep sync code is stored on this device. It is separate from your WBprep sync code.</p>'+(syncCode()?'<button class="b alt" id="mpRetrySync">Retry cloud sync now</button>':'')+'</div>';
   h+='<div class="box"><h2>Practice test length</h2><label class="field">Questions per test <select id="sqn">'+[10,20,30,40,50,0].map(n=>'<option value="'+n+'"'+(n===qn?' selected':'')+'>'+(n||'All')+'</option>').join('')+'</select></label><p class="sub">Each test pulls random questions. If there are fewer available, it uses all of them.</p></div>';
-  h+='<div class="box"><h2>Your progress</h2><div class="row">'+
-    '<button class="b alt" id="r1">Reset Memorize progress</button><button class="b alt" id="r2">Reset flashcard marks</button><button class="b alt" id="r3">Clear my misses list</button><button class="b alt" id="r4">Reset study streak</button></div></div>';
+  h+='<div class="box"><h2>Your progress</h2><div class="row"><button class="b alt" id="r1">Reset Memorize progress</button><button class="b alt" id="r2">Reset flashcard marks</button><button class="b alt" id="r3">Clear my misses list</button><button class="b alt" id="r4">Reset study streak</button></div></div>';
   el.innerHTML=h;
-  const retrySync=$('#mpRetrySync');if(retrySync)retrySync.onclick=async()=>{retrySync.disabled=true;setSyncStatus('Reconnecting to your Mitchell Prep profile…');const connected=await initCloudSync();if(connected){const saved=await saveCloudProgress();setSyncStatus(saved?'Your Mitchell Prep progress is synced.':'Connected, but progress could not be uploaded yet. Your local progress is safe.');drawSettings();}else{setSyncStatus('Could not reconnect. Your sync code was kept; try again when your connection is stable.');retrySync.disabled=false;}};
+  const create=$('#mpShareSubmit');if(create)create.onclick=async()=>{
+    const first=$('#mpFirstInitial').value.trim().toUpperCase(),last=$('#mpLastName').value.trim(),capid=$('#mpCapid').value.trim();
+    if(!/^[A-Z]$/.test(first)||!last||!/^[0-9]{6}$/.test(capid)){setSyncStatus('Enter one first initial, your full last name, and a 6-digit CAPID.');return;}
+    create.disabled=true;setSyncStatus('Creating your Mitchell Prep profile…');
+    try{await createSyncProfile(first,last,capid);localStorage.setItem('mp-welcome-v3','true');await saveCloudProgress();drawSettings();setSyncStatus('Profile created. Your sync code is shown above. Save it somewhere safe.');}
+    catch(e){setSyncStatus(e.message||'Could not create profile.');create.disabled=false;}
+  };
+  const connect=$('#mpConnectCode');if(connect)connect.onclick=async()=>{
+    const code=($('#mpSyncCodeInput').value||'').trim().toUpperCase();
+    if(!code){setSyncStatus('Enter your Mitchell Prep sync code.');return;}
+    connect.disabled=true;setSyncStatus('Connecting and restoring your study progress…');
+    try{const result=await sbRpc('connect_profile',{sync_code:code});setSyncCode(code);applyCloudProgress(result.profile?.progress||{});cloudReady=true;localStorage.setItem('mp-welcome-v3','true');const saved=await saveCloudProgress();drawSettings();setSyncStatus(saved?'Connected. Your study progress is synced.':'Connected. Your local progress is safe; cloud upload will retry.');}
+    catch(e){setSyncStatus(e.message||'Could not connect. Check the code and try again.');connect.disabled=false;}
+  };
+  const retrySync=$('#mpRetrySync');if(retrySync)retrySync.onclick=async()=>{retrySync.disabled=true;setSyncStatus('Reconnecting to your Mitchell Prep profile…');const connected=await initCloudSync();if(connected){const saved=await saveCloudProgress();drawSettings();setSyncStatus(saved?'Your Mitchell Prep progress is synced.':'Connected, but progress could not be uploaded yet.');}else{setSyncStatus('Could not reconnect. Your sync code was kept; try again when your connection is stable.');retrySync.disabled=false;}};
+  const aTrack=$('#mpAerospaceTrack');if(aTrack)aTrack.onclick=async()=>{localStorage.setItem('mp-study-track','aerospace');await loadTrackDeck('aerospace');await loadTrackLibrary('aerospace');drawSettings();};
+  const lTrack=$('#mpLeadershipTrack');if(lTrack)lTrack.onclick=async()=>{localStorage.setItem('mp-study-track','leadership');await loadTrackDeck('leadership');await loadTrackLibrary('leadership');drawSettings();};
   $('#sqn').onchange=e=>lsSet('mp-qn',+e.target.value);
   $('#r1').onclick=()=>wipe([LKEY],'Reset all Memorize progress?');
   $('#r2').onclick=()=>wipe(['mp-know'],'Reset all flashcard marks?');
