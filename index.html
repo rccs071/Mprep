@@ -1051,6 +1051,41 @@ function drawStats(){
   const learn=$('#statsLearn');if(learn)learn.onclick=()=>show('learn');
   const refresh=$('#staffStatsRefresh');if(refresh){refresh.onclick=loadInstructorDashboard;loadInstructorDashboard();}
 }
+
+function renderSquadronAnalysis(cadets,missKey,wrongKey,chapterLabel){
+  const rows=deck.map(card=>{
+    let misses=0,affected=0,choices={};
+    cadets.forEach(c=>{
+      const p=c.progress&&typeof c.progress==='object'?c.progress:{};
+      const n=Math.max(0,Number(((p[missKey]||{})[card.q])||0)||0);
+      if(n){misses+=n;affected++;}
+      const qChoices=((p[wrongKey]||{})[card.q]||{});
+      if(qChoices&&typeof qChoices==='object'&&!Array.isArray(qChoices)){
+        Object.entries(qChoices).forEach(([answer,count])=>{const v=Math.max(0,Number(count)||0);if(v)choices[answer]=(choices[answer]||0)+v;});
+      }
+    });
+    return {card,misses,affected,choices};
+  }).filter(x=>x.misses>0).sort((a,b)=>b.misses-a.misses||b.affected-a.affected);
+  const total=rows.reduce((n,x)=>n+x.misses,0);
+  const choiceEvents=rows.reduce((n,x)=>n+Object.values(x.choices).reduce((a,b)=>a+b,0),0);
+  const groups={};
+  rows.forEach(x=>{const label=x.card.ch?chapterLabel+' '+x.card.ch:'Uncategorized';groups[label]??={misses:0,questions:[]};groups[label].misses+=x.misses;groups[label].questions.push(x);});
+  const questionHtml=rows.slice(0,10).map((x,i)=>{
+    const common=Object.entries(x.choices).sort((a,b)=>b[1]-a[1])[0];
+    return '<div class="item"><div style="flex:1;min-width:220px"><b>'+(i+1)+'. '+esc(x.card.q)+'</b><div class="sub">'+esc(x.card.ch?chapterLabel+' '+x.card.ch:'Uncategorized')+' · '+x.misses+' miss events · '+x.affected+' cadets affected</div>'+
+      (common?'<p class="sub">Most-selected wrong answer: <b>'+esc(common[0])+'</b> ('+common[1]+' times)</p>':'<p class="sub">Specific wrong choices will appear as cadets answer this question again.</p>')+
+      '<p class="sub">Correct answer: <b>'+esc(x.card.a)+'</b></p>'+(x.card.e?'<p class="sub">Teaching point: '+esc(x.card.e)+'</p>':'')+'</div></div>';
+  }).join('')||'<p class="sub">No shared missed-question events have been recorded for this deck yet. New attempts will appear here.</p>';
+  const lessonHtml=Object.entries(groups).sort((a,b)=>b[1].misses-a[1].misses).slice(0,5).map(([label,g])=>{
+    const focus=g.questions.slice(0,4);
+    return '<div class="item"><div style="flex:1"><b>'+esc(label)+' · '+g.misses+' miss events</b><ul>'+focus.map(x=>'<li>'+esc(x.card.e||x.card.q)+'</li>').join('')+'</ul><p class="sub"><b>Suggested lesson:</b> Briefly reteach these concepts, model the correct reasoning, then have cadets answer the related questions again without notes.</p><p class="sub"><b>Check for understanding:</b> Ask cadets to explain why the correct answer is right and why the most common distractor is wrong.</p></div></div>';
+  }).join('')||'<p class="sub">Once cadets begin submitting answers, this section will group the weak questions into lesson topics.</p>';
+  return '<div class="box"><h2>Squadron Analysis</h2><p class="sub">Question-level trends across cadets who share study progress. Existing miss counts are included; specific wrong-answer choices are tracked from this update onward.</p>'+
+    '<div class="tiles"><div class="box"><p class="sub">Recorded miss events</p><div class="score">'+total+'</div></div><div class="box"><p class="sub">Questions missed</p><div class="score">'+rows.length+'</div></div><div class="box"><p class="sub">Wrong choices captured</p><div class="score">'+choiceEvents+'</div></div></div>'+
+    '<h3>Most-missed questions</h3>'+questionHtml+'<h3>Lesson planning summary</h3>'+lessonHtml+
+    '<p class="sub">Counts are attempts, not unique cadets. Cadet names are not shown in this squadron-wide analysis.</p></div>';
+}
+
 async function loadInstructorDashboard(){
   const outs=[$('#instructorReport'),$('#instructorReportAdmin')].filter(Boolean);
   if(!outs.length)return;
@@ -1080,6 +1115,7 @@ async function loadInstructorDashboard(){
     });
     const subjects=Object.entries(subjectMap).map(([subject,misses])=>({subject,misses})).sort((a,b)=>b.misses-a.misses);
     const attention=subjects.filter(x=>x.misses>0).slice(0,6);
+    const analysisHtml=renderSquadronAnalysis(cadets,'mp-'+ACTIVE_TRACK+'-miss','mp-'+ACTIVE_TRACK+'-wrong','Module');
     outs.forEach(out=>{
       const isAdmin=out.id==='instructorReportAdmin';
       const detailId=isAdmin?'cadetDetailAdmin':'cadetDetail';
@@ -1096,7 +1132,7 @@ async function loadInstructorDashboard(){
         '<div class="box"><p class="sub">Active in last 7 days</p><div class="score">'+active7+'</div><p class="sub">of '+cadets.length+' cadets</p></div></div>'+
         '<div class="box"><h2>Cadet overview</h2>'+(cadets.length?cadetRows:'<p class="sub">No cadets have enabled study-data sharing yet.</p>')+'</div>'+
         '<div class="box"><h2>Squad stats</h2><p>Average flashcard mastery: <b>'+avg+'%</b> · Recorded missed-question events: <b>'+totalMisses+'</b> · Combined study days: <b>'+studyDays+'</b></p><h3>Modules needing the most attention</h3>'+(attention.length?attention.map(x=>'<div class="activity-row"><b>'+esc(x.subject)+'</b><span>'+x.misses+' misses</span></div>').join(''):'<p class="sub">No missed-question trends have been recorded yet.</p>')+'</div>'+
-        '<div class="box"><h2>Activity monitoring</h2><p class="sub">Recent activity from flashcards, Memorize, practice tests, and audiobook listening. Older profiles may show a study date without an exact time.</p><p><b>'+active7+'</b> cadets active in the last 7 days · <b>'+withActivity+'</b> profiles with exact activity timestamps.</p>'+(recent.length?recent.map(x=>'<div class="activity-row"><div><b>'+esc((x.c.first_initial||'?')+'. '+(x.c.last_name||x.c.last_initial||'Cadet'))+'</b><div class="sub">'+esc(x.when)+'</div></div><span class="tag">'+(x.active?'Active · 7 days':x.lastMs?'No recent activity':'No activity')+'</span></div>').join(''):'<p class="sub">No activity to display yet.</p>')+'</div>'+
+        analysisHtml+'<div class="box"><h2>Activity monitoring</h2><p class="sub">Recent activity from flashcards, Memorize, practice tests, and audiobook listening. Older profiles may show a study date without an exact time.</p><p><b>'+active7+'</b> cadets active in the last 7 days · <b>'+withActivity+'</b> profiles with exact activity timestamps.</p>'+(recent.length?recent.map(x=>'<div class="activity-row"><div><b>'+esc((x.c.first_initial||'?')+'. '+(x.c.last_name||x.c.last_initial||'Cadet'))+'</b><div class="sub">'+esc(x.when)+'</div></div><span class="tag">'+(x.active?'Active · 7 days':x.lastMs?'No recent activity':'No activity')+'</span></div>').join(''):'<p class="sub">No activity to display yet.</p>')+'</div>'+
         '<div class="box" id="'+detailId+'"><p class="sub">Select a cadet to view an individual report.</p></div>';
     });
   }catch(e){
