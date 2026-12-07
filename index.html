@@ -592,7 +592,7 @@ function updateTrackNav(){
   const current=$('#mpCurrentTrack');if(current)current.textContent='Currently using: '+(track==='leadership'?'Leadership':'Aerospace');
   const a=$('#mpAerospaceTrack'),l=$('#mpLeadershipTrack');
   if(a){a.classList.toggle('selected-track',track==='aerospace');a.setAttribute('aria-pressed',String(track==='aerospace'));}
-  if(l){l.classList.toggle('selected-track',track==='leadership');l.setAttribute('aria-pressed',String(track==='leadership));}
+  if(l){l.classList.toggle('selected-track',track==='leadership');l.setAttribute('aria-pressed',String(track==='leadership'));}
 }
 $('#navAerospace').onclick=()=>chooseStudyTrack('aerospace');
 $('#navLeadership').onclick=()=>chooseStudyTrack('leadership');
