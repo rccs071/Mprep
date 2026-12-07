@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Aerospace Dimensions — Module 1",
+    "file": "AD1.pdf",
+    "module": 1
+  },
+  {
+    "title": "Aerospace Dimensions — Module 2",
+    "file": "AD2.pdf",
+    "module": 2
+  },
+  {
+    "title": "Aerospace Dimensions — Air Environment (Module 3)",
+    "file": "AD3.pdf",
+    "module": 3
+  },
+  {
+    "title": "Aerospace Dimensions — Rockets (Module 4)",
+    "file": "AD4.pdf",
+    "module": 4
+  },
+  {
+    "title": "Aerospace Dimensions — Space Environment (Module 5)",
+    "file": "AD5.pdf",
+    "module": 5
+  },
+  {
+    "title": "Aerospace Dimensions — Spacecraft (Module 6)",
+    "file": "AD6.pdf",
+    "module": 6
+  },
+  {
+    "title": "Aerospace Dimensions — Cyber Security (Module 7)",
+    "file": "AD7.pdf",
+    "module": 7
+  }
+]
