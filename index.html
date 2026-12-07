@@ -118,6 +118,7 @@ select,input[type=date],input[type=time]{font:inherit;color:var(--ink);backgroun
 /* computer: wider page, two-column home tiles, bigger cards */
 @media(min-width:900px){
   .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+  .home-tools{grid-template-columns:repeat(3,1fr)}
   .tiles .go{margin:0}
   .fc{min-height:320px;font-size:1.6rem}
   .grid .opt{min-height:84px}
@@ -315,7 +316,9 @@ nav#tabs .track-nav-group button.on{position:relative}
     <p class="sub">How to use it: read the book, learn the material with Flashcards and Memorize, then check yourself with a Practice Test.</p>
     <p class="sub" id="streak"></p>
   </div>
-  <div class="tiles">
+  <div class="tiles home-tools">
+  <button class="go" data-go="requirements"><b>Mitchell Promotion Checklist</b><span>Review and check off every promotion requirement.</span></button>
+  <button class="go" data-go="promotionProgress"><b>Promotion Progress</b><span>See what is complete and what you still need.</span></button>
   <button class="go" data-go="book"><b>Read</b><span>Open the study library and search module materials.</span></button>
   <button class="go" data-go="flash"><b>Flashcards</b><span>Flip through questions and answers at your own pace.</span></button>
   <button class="go" data-go="quiz"><b>Practice Test</b><span>Multiple-choice questions with a score at the end.</span></button>
@@ -331,6 +334,8 @@ nav#tabs .track-nav-group button.on{position:relative}
 <section id="book"></section>
 <section id="settings"></section>
 <section id="stats"></section>
+<section id="requirements"></section>
+<section id="promotionProgress"></section>
 <section id="admin">
   <div id="sync"></div>
   <div id="instructorAdminContent"></div>
@@ -520,11 +525,56 @@ function show(t){
   if(document.activeElement&&document.activeElement.matches&&document.activeElement.matches('#tabs button'))document.activeElement.blur();
   document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.t===t));
   document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===t));
-  if(t==='flash')startFlash(); if(t==='quiz')startQuiz(); if(t==='learn')startLearn(); if(t==='admin'){drawList();drawInstructorAdmin();} if(t==='book')drawBook(); if(t==='home')drawStreak(); if(t==='settings')drawSettings(); if(t==='stats')drawStats();
+  if(t==='flash')startFlash(); if(t==='quiz')startQuiz(); if(t==='learn')startLearn(); if(t==='admin'){drawList();drawInstructorAdmin();} if(t==='book')drawBook(); if(t==='home')drawStreak(); if(t==='settings')drawSettings(); if(t==='stats')drawStats(); if(t==='requirements')drawMitchellChecklist(); if(t==='promotionProgress')drawMitchellProgress();
   $('#cog').classList.toggle('on',t==='settings');
 }
 
 
+
+const MITCHELL_REQUIREMENTS=[
+  {id:'current',group:'General prerequisites',title:'Be a current CAP cadet in eServices',detail:'Your CAP membership must be current.'},
+  {id:'uniform',group:'General prerequisites',title:'Possess a CAP uniform and wear it properly',detail:'Be prepared to wear the uniform correctly for promotion activities.'},
+  {id:'oath',group:'General prerequisites',title:'Recite the Cadet Oath from memory',detail:'You must be able to recite the full Cadet Oath without reading it.'},
+  {id:'participation',group:'General prerequisites',title:'Participate actively in squadron meetings',detail:'Maintain active participation in your unit.'},
+  {id:'time',group:'General prerequisites',title:'Complete at least 8 weeks (56 days) in Achievement 8',detail:'JROTC accelerated-promotion eligibility may provide an exception.'},
+  {id:'leadership',group:'Written exams',title:'Pass the Learn to Lead, Volume 2 comprehensive exam with 80% or higher',detail:'Closed-book, administered by the squadron, with a 1-hour time limit.'},
+  {id:'aerospace',group:'Written exams',title:'Pass the Aerospace Dimensions comprehensive exam with 80% or higher',detail:'All modules are included, including Cyber. Closed-book, administered by the squadron, with a 1-hour time limit.'},
+  {id:'fitness',group:'Fitness',title:'Attain the Healthy Fitness Zone on the CPFT within the previous 180 days',detail:'Must meet the “run plus 2 out of 3” rule. Confirm the correct age/sex standards with your squadron fitness lead.'},
+  {id:'encampment',group:'Special requirement',title:'Graduate from an encampment or equivalent program',detail:'Completion is required before the Mitchell Award can be approved.'}
+];
+function getMitchellChecks(){
+  try{const x=JSON.parse(localStorage.getItem('mp-mitchell-checklist')||'{}');return x&&typeof x==='object'&&!Array.isArray(x)?x:{};}catch(e){return {};}
+}
+function setMitchellCheck(id,checked){
+  const x=getMitchellChecks();x[id]=!!checked;
+  try{localStorage.setItem('mp-mitchell-checklist',JSON.stringify(x));}catch(e){}
+  drawMitchellChecklist();drawMitchellProgress();
+}
+function mitchellDoneCount(){
+  const x=getMitchellChecks();return MITCHELL_REQUIREMENTS.filter(r=>x[r.id]===true).length;
+}
+function drawMitchellChecklist(){
+  const el=$('#requirements');if(!el)return;
+  const checks=getMitchellChecks(),done=mitchellDoneCount(),pct=Math.round(done/MITCHELL_REQUIREMENTS.length*100);
+  const groups=[...new Set(MITCHELL_REQUIREMENTS.map(x=>x.group))];
+  el.innerHTML='<div class="box"><div class="row"><div><h2>Mitchell Promotion Checklist</h2><p class="sub">Track the requirements for promotion to Cadet Second Lieutenant and the Brigadier General Billy Mitchell Award.</p></div><button class="b alt" data-go="promotionProgress">View progress</button></div><div class="bar" role="progressbar" aria-valuenow="'+pct+'" aria-valuemax="100" aria-label="Mitchell promotion requirements completed"><i style="width:'+pct+'%"></i></div><p><b>'+done+' of '+MITCHELL_REQUIREMENTS.length+'</b> requirements checked · '+pct+'%</p></div>'+
+  groups.map(group=>'<div class="box"><h3>'+esc(group)+'</h3>'+MITCHELL_REQUIREMENTS.filter(x=>x.group===group).map(x=>'<label class="item" style="display:flex;align-items:flex-start;gap:.75rem;cursor:pointer"><input type="checkbox" data-mitchell-check="'+x.id+'" '+(checks[x.id]?'checked':'')+' style="width:1.2rem;height:1.2rem;flex:0 0 auto;margin-top:.2rem"><span style="flex:1"><b>'+esc(x.title)+'</b><span class="sub" style="display:block">'+esc(x.detail)+'</span></span></label>').join('')+'</div>').join('')+
+  '<div class="box"><h3>Important notes</h3><p class="sub">CAP National Headquarters lists no separate Character requirement for the Mitchell Award. Leadership expectations are guidance for developing as a cadet officer, not an additional checkbox in the eligibility list.</p><p class="sub">This is a personal self-tracking checklist, not an official CAP record or promotion approval. Your squadron commander and eServices record determine official eligibility. Ask your chain of command to verify each item.</p><p class="sub">Checklist data is saved in this browser. It is included in the local site backup, but is not currently part of cloud progress sync.</p><p class="sub">Official source: <a href="https://www.gocivilairpatrol.com/programs/cadets/stripes-to-diamonds/mitchell" target="_blank" rel="noopener">CAP National Headquarters — Billy Mitchell Award requirements</a>.</p></div>';
+  el.querySelectorAll('[data-mitchell-check]').forEach(input=>input.addEventListener('change',()=>setMitchellCheck(input.dataset.mitchellCheck,input.checked)));
+  el.querySelectorAll('[data-go="promotionProgress"]').forEach(button=>button.addEventListener('click',()=>show('promotionProgress')));
+}
+function drawMitchellProgress(){
+  const el=$('#promotionProgress');if(!el)return;
+  const checks=getMitchellChecks(),done=mitchellDoneCount(),total=MITCHELL_REQUIREMENTS.length,pct=Math.round(done/total*100);
+  const remaining=MITCHELL_REQUIREMENTS.filter(x=>checks[x.id]!==true);
+  const completed=MITCHELL_REQUIREMENTS.filter(x=>checks[x.id]===true);
+  el.innerHTML='<div class="box"><div class="row"><div><h2>Promotion Progress</h2><p class="sub">Your personal checklist status for the Billy Mitchell Award.</p></div><button class="b alt" data-go="requirements">Edit checklist</button></div><div class="score">'+pct+'%</div><div class="bar" role="progressbar" aria-valuenow="'+pct+'" aria-valuemax="100" aria-label="Mitchell promotion progress"><i style="width:'+pct+'%"></i></div><p><b>'+done+' / '+total+'</b> requirements marked complete</p></div>'+
+  '<div class="tiles"><div class="box"><p class="sub">Completed</p><div class="score">'+done+'</div></div><div class="box"><p class="sub">Still to do</p><div class="score">'+remaining.length+'</div></div><div class="box"><p class="sub">Overall progress</p><div class="score">'+pct+'%</div></div></div>'+
+  '<div class="box"><h3>Still to complete</h3>'+(remaining.length?remaining.map(x=>'<div class="item"><b>'+esc(x.title)+'</b><span class="sub">'+esc(x.group)+'</span></div>').join(''):'<p class="pass">All checklist items are marked complete. Ask your squadron leadership to verify your official record and submit the promotion.</p>')+'</div>'+
+  '<div class="box"><h3>Marked complete</h3>'+(completed.length?completed.map(x=>'<div class="item"><b>'+esc(x.title)+'</b><span class="sub">Complete</span></div>').join(''):'<p class="sub">Nothing has been checked off yet. Open the checklist to get started.</p>')+'</div>'+
+  '<p class="sub">This percentage reflects only the boxes you checked; it does not verify CAP records, exam scores, fitness dates, or commander approval.</p>';
+  el.querySelectorAll('[data-go="requirements"]').forEach(button=>button.addEventListener('click',()=>show('requirements')));
+}
 
 function chooseStudyTrack(track){
   const selected=track==='leadership'?'leadership':'aerospace';
