@@ -216,6 +216,19 @@ html[data-theme=eservices] .box{overflow:hidden}
   .audio-controls{grid-template-columns:minmax(0,1fr)}
 }
 
+/* Make the active study track unmistakable in the navigation */
+nav#tabs .track-nav-group button.on{
+  background:#ffd166!important;
+  color:#10233f!important;
+  border:2px solid #fff!important;
+  font-weight:900;
+  box-shadow:0 0 0 2px rgba(255,209,102,.35),0 3px 10px rgba(0,0,0,.22);
+}
+nav#tabs .track-nav-group button.on::after{
+  content:" ✓";
+  font-weight:900;
+}
+
 /* Full-screen aerospace backdrop for the track selector only */
 #mpTracks{
   width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:1.5rem;
