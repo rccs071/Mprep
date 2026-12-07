@@ -1,0 +1,332 @@
+[
+  {
+    "q": "What is the primary purpose of customs and courtesies in the Air Force tradition?",
+    "a": "To show respect and maintain professional discipline",
+    "w": [
+      "To create unnecessary rules",
+      "To replace leadership judgment",
+      "To determine a person's technical skill"
+    ],
+    "e": "Customs and courtesies reinforce respect, professionalism, and unit cohesion.",
+    "ch": 1
+  },
+  {
+    "q": "What does the term 'chain of command' describe?",
+    "a": "The ordered line of authority and responsibility",
+    "w": [
+      "A list of every person in a squadron",
+      "The order of uniform inspections",
+      "A system for assigning awards"
+    ],
+    "e": "The chain of command clarifies who leads, supervises, and reports to whom.",
+    "ch": 1
+  },
+  {
+    "q": "Why are military customs and courtesies important to cadets?",
+    "a": "They help cadets practice respect, discipline, and professionalism",
+    "w": [
+      "They guarantee promotion",
+      "They eliminate the need for teamwork",
+      "They apply only to senior members"
+    ],
+    "e": "Cadets learn professional habits by practicing established courtesies.",
+    "ch": 1
+  },
+  {
+    "q": "What is the purpose of the salute?",
+    "a": "A formal sign of respect and recognition",
+    "w": [
+      "A greeting required between all cadets regardless of setting",
+      "A signal to begin drill",
+      "A way to request permission to leave"
+    ],
+    "e": "The salute is a military courtesy exchanged according to regulations and context.",
+    "ch": 1
+  },
+  {
+    "q": "What does 'service before self' emphasize?",
+    "a": "Putting legitimate service responsibilities ahead of personal convenience",
+    "w": [
+      "Ignoring personal safety",
+      "Always agreeing with everyone",
+      "Seeking recognition before helping"
+    ],
+    "e": "Service before self is one of the Air Force core values.",
+    "ch": 1
+  },
+  {
+    "q": "What are the three core values of the Air Force?",
+    "a": "Integrity First, Service Before Self, and Excellence In All We Do",
+    "w": [
+      "Courage, Honor, and Loyalty",
+      "Duty, Respect, and Teamwork",
+      "Integrity, Discipline, and Courage"
+    ],
+    "e": "These are the Air Force's three core values.",
+    "ch": 1
+  },
+  {
+    "q": "What does integrity mean in the context of leadership?",
+    "a": "Doing what is right, even when no one is watching",
+    "w": [
+      "Doing whatever is easiest",
+      "Following orders without thinking",
+      "Avoiding responsibility for mistakes"
+    ],
+    "e": "Integrity requires honesty and moral courage.",
+    "ch": 1
+  },
+  {
+    "q": "Why does a cadet leader need to set a good example?",
+    "a": "Followers often model the behavior they see from their leaders",
+    "w": [
+      "Leaders are exempt from standards",
+      "It makes communication unnecessary",
+      "It guarantees that no one will make mistakes"
+    ],
+    "e": "A leader's actions influence the team's standards and culture.",
+    "ch": 1
+  },
+  {
+    "q": "What is the purpose of military drill and ceremonies?",
+    "a": "To build discipline, teamwork, confidence, and respect for traditions",
+    "w": [
+      "To replace all classroom learning",
+      "To test physical strength only",
+      "To eliminate the need for leadership"
+    ],
+    "e": "Drill teaches coordinated action and disciplined response.",
+    "ch": 1
+  },
+  {
+    "q": "What is meant by 'excellence in all we do'?",
+    "a": "Striving to perform well and continually improve",
+    "w": [
+      "Expecting perfection without practice",
+      "Doing only the minimum required",
+      "Competing with teammates at all times"
+    ],
+    "e": "Excellence emphasizes high standards and continuous improvement.",
+    "ch": 1
+  },
+  {
+    "q": "What is followership?",
+    "a": "The ability to work effectively with and support a leader",
+    "w": [
+      "The act of avoiding responsibility",
+      "The process of giving orders",
+      "The refusal to question unsafe actions"
+    ],
+    "e": "Good teams need effective followers as well as effective leaders.",
+    "ch": 2
+  },
+  {
+    "q": "Why is teamwork important in a cadet unit?",
+    "a": "It allows people to combine skills and work toward shared goals",
+    "w": [
+      "It makes individual responsibility unnecessary",
+      "It prevents disagreements",
+      "It means everyone must perform identical tasks"
+    ],
+    "e": "Teams accomplish missions through coordinated contributions.",
+    "ch": 2
+  },
+  {
+    "q": "What should a cadet do when they do not understand an instruction?",
+    "a": "Ask a respectful clarifying question",
+    "w": [
+      "Guess and hope it is correct",
+      "Ignore the instruction",
+      "Tell others to decide"
+    ],
+    "e": "Clarifying instructions prevents avoidable mistakes.",
+    "ch": 2
+  },
+  {
+    "q": "What is the difference between a group and a team?",
+    "a": "A team coordinates individual efforts toward a shared goal",
+    "w": [
+      "A group always has more people",
+      "A team has no leader",
+      "A group cannot communicate"
+    ],
+    "e": "Teams depend on coordinated effort and shared purpose.",
+    "ch": 2
+  },
+  {
+    "q": "What is one responsibility of a good follower?",
+    "a": "Support the mission and communicate honestly",
+    "w": [
+      "Agree with every decision without thought",
+      "Avoid taking initiative",
+      "Hide problems from the leader"
+    ],
+    "e": "Effective followers are engaged, responsible, and candid.",
+    "ch": 2
+  },
+  {
+    "q": "How should a team handle a disagreement?",
+    "a": "Discuss the issue respectfully and focus on the mission",
+    "w": [
+      "Make it personal",
+      "Stop communicating",
+      "Let the disagreement disrupt the task"
+    ],
+    "e": "Respectful discussion helps teams reach sound decisions.",
+    "ch": 2
+  },
+  {
+    "q": "What does accountability mean?",
+    "a": "Taking responsibility for one's actions and duties",
+    "w": [
+      "Blaming others when things go wrong",
+      "Avoiding difficult tasks",
+      "Doing work only when watched"
+    ],
+    "e": "Accountability builds trust within a team.",
+    "ch": 2
+  },
+  {
+    "q": "Why is trust important on a team?",
+    "a": "It allows members to rely on one another",
+    "w": [
+      "It removes the need for standards",
+      "It means no one checks work",
+      "It guarantees every decision is correct"
+    ],
+    "e": "Trust supports cooperation, communication, and reliability.",
+    "ch": 2
+  },
+  {
+    "q": "What should a follower do if an order appears unsafe or unlawful?",
+    "a": "Raise the concern through the appropriate chain of command",
+    "w": [
+      "Carry it out without question",
+      "Post it online immediately",
+      "Ignore all future instructions"
+    ],
+    "e": "Responsible followers raise serious concerns respectfully and promptly.",
+    "ch": 2
+  },
+  {
+    "q": "What is a shared goal?",
+    "a": "An outcome that team members work together to achieve",
+    "w": [
+      "A personal reward for one member",
+      "A task unrelated to the mission",
+      "A rule that prevents cooperation"
+    ],
+    "e": "Shared goals align individual effort.",
+    "ch": 2
+  },
+  {
+    "q": "What does the 'art' of leadership involve?",
+    "a": "The human, interpersonal, and judgment aspects of leading",
+    "w": [
+      "Only memorizing regulations",
+      "Only using technical procedures",
+      "Avoiding decisions"
+    ],
+    "e": "Leadership involves applying knowledge to real people and situations.",
+    "ch": 3
+  },
+  {
+    "q": "What does the 'science' of leadership involve?",
+    "a": "The study of principles, concepts, and practices that can be learned",
+    "w": [
+      "Guessing what followers want",
+      "Relying only on personality",
+      "Avoiding feedback"
+    ],
+    "e": "Leadership science includes established concepts and methods.",
+    "ch": 3
+  },
+  {
+    "q": "Why is leadership described as both an art and a science?",
+    "a": "It combines learned principles with judgment and interpersonal skill",
+    "w": [
+      "It is based entirely on instinct",
+      "It requires no practice",
+      "It is only relevant to officers"
+    ],
+    "e": "Leaders apply knowledge while adapting to people and circumstances.",
+    "ch": 3
+  },
+  {
+    "q": "What is one way a cadet can develop leadership skills?",
+    "a": "Practice, seek feedback, and reflect on experience",
+    "w": [
+      "Wait until becoming an officer",
+      "Avoid challenging assignments",
+      "Copy others without understanding"
+    ],
+    "e": "Leadership develops through deliberate practice and learning.",
+    "ch": 3
+  },
+  {
+    "q": "Why should leaders know their own strengths and weaknesses?",
+    "a": "Self-awareness helps them improve and use team resources wisely",
+    "w": [
+      "It lets them avoid responsibility",
+      "It means they never need advice",
+      "It guarantees promotion"
+    ],
+    "e": "Self-awareness supports growth and better decisions.",
+    "ch": 3
+  },
+  {
+    "q": "What is constructive feedback?",
+    "a": "Specific information intended to help someone improve",
+    "w": [
+      "An insult about someone's personality",
+      "Praise with no details",
+      "A punishment without explanation"
+    ],
+    "e": "Constructive feedback focuses on behavior and improvement.",
+    "ch": 3
+  },
+  {
+    "q": "What should a leader do after making a mistake?",
+    "a": "Acknowledge it, correct it, and learn from it",
+    "w": [
+      "Hide it",
+      "Blame the newest team member",
+      "Pretend it did not happen"
+    ],
+    "e": "Owning mistakes builds credibility and improves performance.",
+    "ch": 3
+  },
+  {
+    "q": "What is the purpose of setting goals?",
+    "a": "To give effort direction and a way to measure progress",
+    "w": [
+      "To guarantee success without work",
+      "To eliminate flexibility",
+      "To replace communication"
+    ],
+    "e": "Clear goals help people focus and evaluate results.",
+    "ch": 3
+  },
+  {
+    "q": "Why should leaders adapt their approach to a situation?",
+    "a": "Different people and circumstances may require different methods",
+    "w": [
+      "Rules never matter",
+      "Consistency is always harmful",
+      "Leaders should avoid planning"
+    ],
+    "e": "Effective leadership balances consistency with situational judgment.",
+    "ch": 3
+  },
+  {
+    "q": "What is the value of reflection after an activity?",
+    "a": "It helps identify what worked and what should improve next time",
+    "w": [
+      "It assigns blame",
+      "It replaces preparation",
+      "It ensures the next activity is identical"
+    ],
+    "e": "Reflection turns experience into learning.",
+    "ch": 3
+  }
+]
