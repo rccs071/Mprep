@@ -397,7 +397,7 @@ async function saveCloudProgress(){if(!cloudReady||!syncCode())return;if(cloudBu
 async function createSyncProfile(first,last,capid){const result=await sbRpc('create_profile',{first_initial:first,last_name:last,capid});setSyncCode(result.sync_code);cloudReady=true;return result;}
 function setSyncCode(code){try{localStorage.setItem('mp-sync-code',code)}catch(e){}}
 function setSyncStatus(msg){const el=$('#syncStatus');if(el)el.textContent=msg;}
-async function initCloudSync(){cloudReady=!!syncCode();if(cloudReady){try{const r=await sbRpc('connect_profile',{sync_code:syncCode()});applyCloudProgress(r.profile.progress||{});cloudReady=true;localStorage.setItem('mp-welcome-v3','true');}catch(e){cloudReady=false;setSyncCode('');localStorage.removeItem('mp-welcome-v3');}}}
+async function initCloudSync(){cloudReady=!!syncCode();if(cloudReady){try{const r=await sbRpc('connect_profile',{sync_code:syncCode()});applyCloudProgress(r.profile.progress||{});cloudReady=true;localStorage.setItem('mp-welcome-v3','true');}catch(e){cloudReady=false;setSyncCode('');localStorage.removeItem('mp-welcome-v3');}}else{localStorage.removeItem('mp-welcome-v3');}}
 
 const cleanDeck=d=>(Array.isArray(d)?d:[]).filter(c=>c&&c.q&&c.a).map(c=>{const n=parseInt(c.ch!=null?c.ch:c.module,10);delete c.module;if(n>0)c.ch=n;else delete c.ch;return c;});
 let CH=lsGet('mp-ch',null);
