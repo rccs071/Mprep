@@ -881,8 +881,8 @@ function grade(ok,given){
 function override(){
   const idx=L.round[L.i];
   L.m[idx]=L.prev.m;L.tw[idx]=L.prev.tw;
-  const ok=!L.res.ok;
-  noteMiss(deck[idx].q,ok,L.res.given);noteMiss(deck[idx].q,ok,L.res.given); /* undo prior grade, then apply corrected grade */
+  const previousOk=L.res.ok,ok=!previousOk;
+  noteMiss(deck[idx].q,!previousOk);noteMiss(deck[idx].q,ok,L.res.given);
   applyResult(idx,ok);L.res.ok=ok;L.res.over=true;saveProg();drawLearn();
 }
 function norm(s){return s.toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();}
