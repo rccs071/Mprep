@@ -385,12 +385,12 @@ const trackDeckFile=()=>ACTIVE_TRACK==='leadership'?'ldeck.json':'aedeck.json';
 const trackStorageKey=k=>'mp-'+ACTIVE_TRACK+'-'+String(k).replace(/^mp-/,'');
 let deck=[],admin=false,pend=[];
 const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(trackStorageKey(k)));return v==null?d:v}catch(e){return d}};
-const lsSet=(k,v)=>{try{localStorage.setItem(trackStorageKey(k),JSON.stringify(v))}catch(e){};if(['mp-learn','mp-know','mp-miss','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab'].includes(k))scheduleCloudSave();};
+const lsSet=(k,v)=>{try{localStorage.setItem(trackStorageKey(k),JSON.stringify(v))}catch(e){};if(['mp-learn','mp-know','mp-miss','mp-wrong','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab'].includes(k))scheduleCloudSave();};
 
 /* Supabase progress sync. The publishable key is designed to be used in browser code. */
 const SB_URL='https://fbvwcdhxcicoqgajwivz.supabase.co';
 const SB_KEY='sb_publishable_rMmh3ajvtkb-2cnO3XWTag_QyuxQeHj';
-const SYNC_KEYS=['mp-learn','mp-know','mp-miss','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab'];
+const SYNC_KEYS=['mp-learn','mp-know','mp-miss','mp-wrong','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab'];
 let cloudReady=false,cloudTimer=null,cloudBusy=false,cloudQueued=false;
 let staffSession=localStorage.getItem('mp-staff-session')||'',instructorDashboardData=null;
 const STAFF_FUNCTION_URL=SB_URL+'/functions/v1/mitchell-access';
@@ -501,7 +501,7 @@ function drawStreak(){drawHome();
   const el=$('#streak');if(!el)return;const s=streakInfo();
   el.textContent=s.n?'Study streak: '+s.n+' day'+(s.n===1?'':'s')+' in a row. '+(s.today?'Nice work today.':'Study today to keep it going.'):'Study today to start a streak.';
 }
-function noteMiss(q,ok){const m=lsGet('mp-miss',{});m[q]=Math.max(0,(m[q]||0)+(ok?-1:1));if(!m[q])delete m[q];lsSet('mp-miss',m);}
+function noteMiss(q,ok,given){const m=lsGet('mp-miss',{});m[q]=Math.max(0,(m[q]||0)+(ok?-1:1));if(!m[q])delete m[q];lsSet('mp-miss',m);if(!ok&&given){const all=lsGet('mp-wrong',{}),choices=all[q]&&typeof all[q]==='object'?all[q]:{};const answer=String(given).slice(0,180);choices[answer]=Math.max(0,Number(choices[answer]||0))+1;all[q]=Object.fromEntries(Object.entries(choices).sort((a,b)=>b[1]-a[1]).slice(0,10));lsSet('mp-wrong',all);}}
 function missCount(){const m=lsGet('mp-miss',{});return qPool().filter(c=>m[c.q]).length;}
 
 /* tabs */
@@ -746,7 +746,7 @@ function quizMenu(total){
     '<p class="sub">You can change the number of questions in Settings. <span class="kb">On a computer, press 1 to 4 to answer.</span></p></div>';
 }
 function qAsk(){const c=Q.order[Q.i];Q.res=null;Q.opts=shuf([c.a,...shuf(c.w).slice(0,3)]);drawQuiz();}
-function qPick(k){const c=Q.order[Q.i],ok=Q.opts[k]===c.a;if(ok)Q.score++;else Q.missed.push({q:c.q,a:c.a,got:Q.opts[k],e:c.e});noteMiss(c.q,ok);markStudy();Q.res=null;qNext();}
+function qPick(k){const c=Q.order[Q.i],ok=Q.opts[k]===c.a;if(ok)Q.score++;else Q.missed.push({q:c.q,a:c.a,got:Q.opts[k],e:c.e});noteMiss(c.q,ok,Q.opts[k]);markStudy();Q.res=null;qNext();}
 function showMistakes(){Q.show=true;drawQuiz();}
 function qNext(){Q.i++;if(Q.i<Q.order.length)qAsk();else{if(Q.mode==='full'){const n=Q.order.length,pct=Math.round(Q.score/n*100),o=lsGet('mp-last',{});lsSet('mp-last',{pct,n,d:Date.now(),best:Math.max(o.best||0,pct)});}drawQuiz();}}
 function drawQuiz(){
@@ -805,7 +805,7 @@ function cramAsk(){
 function cramPick(k){
   if(C.res)return;
   const idx=C.queue[0],c=deck[idx],ok=C.opts[k]===c.a;
-  markStudy();noteMiss(c.q,ok);C.tries[idx]=(C.tries[idx]||0)+1;
+  markStudy();noteMiss(c.q,ok,C.opts[k]);C.tries[idx]=(C.tries[idx]||0)+1;
   const card=C.queue.shift();
   if(ok){if(C.tries[idx]===1)C.first++;}
   else{C.missed[idx]=1;C.queue.splice(Math.min(3,C.queue.length),0,card);}
@@ -875,14 +875,14 @@ function applyResult(idx,ok){
 function grade(ok,given){
   const idx=L.round[L.i];
   L.prev={m:L.m[idx],tw:L.tw[idx]};
-  noteMiss(deck[idx].q,ok);markStudy();
+  noteMiss(deck[idx].q,ok,given);markStudy();
   applyResult(idx,ok);L.res={ok,given};saveProg();drawLearn();
 }
 function override(){
   const idx=L.round[L.i];
   L.m[idx]=L.prev.m;L.tw[idx]=L.prev.tw;
   const ok=!L.res.ok;
-  noteMiss(deck[idx].q,ok);noteMiss(deck[idx].q,ok); /* first call undoes the old result, second records the new one */
+  noteMiss(deck[idx].q,ok,L.res.given);noteMiss(deck[idx].q,ok,L.res.given); /* undo prior grade, then apply corrected grade */
   applyResult(idx,ok);L.res.ok=ok;L.res.over=true;saveProg();drawLearn();
 }
 function norm(s){return s.toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();}
