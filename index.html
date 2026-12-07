@@ -667,7 +667,7 @@ function setLMode(m){lsSet('mp-lmode',m);startLearn();}
 function modeBar(){
   const m=lmode();
   return '<div class="chips" role="group" aria-label="Study mode">'+[['memorize','Memorize'],['cram','Cram']].map(p=>'<button class="chip'+(m===p[0]?' on':'')+'" aria-pressed="'+(m===p[0])+'" onclick="setLMode(\''+p[0]+'\')">'+p[1]+'</button>').join('')+'</div>'+
-    '<p class="sub">'+(m==='cram'?'<b>Cram:</b> a quick one-sitting review. Multiple choice only. Questions you miss come back until you get every one right. Nothing is saved.':'<b>Memorize:</b> learn it for good. Multiple choice first, then you type the answer. Your progress is saved on this device.')+'</p>';
+    '<p class="sub">'+(m==='cram'?'<b>Cram:</b> a quick one-sitting review. Multiple choice only. Questions you miss come back until you get every one right. Nothing is saved.':'<b>Memorize:</b> learn it for good in groups of 10 new questions. Typing questions from earlier groups are mixed in with new multiple-choice questions. Your progress is saved on this device.')+'</p>';
 }
 /* cram: one sitting, multiple choice only, misses come back soon until every card is cleared */
 let C=null;
@@ -720,15 +720,21 @@ function startLearn(fresh){
   if(lmode()==='cram'&&fresh!==true)return startCram();
   if(deck.length<2){$('#learn').innerHTML=modeBar()+'<div class="box"><p>Questions need to be added before you can use Memorize.</p></div>';L=null;return;}
   const p=fresh===true?{}:loadProg();
-  L={m:deck.map(c=>p[c.q]?p[c.q][0]:0),tw:deck.map(c=>p[c.q]?p[c.q][1]:0),pool:deck.map((_,i)=>i).filter(i=>inCh(deck[i])),round:[],i:0,res:null,cur:null,prev:null,done:false};
+  L={m:deck.map(c=>p[c.q]?p[c.q][0]:0),tw:deck.map(c=>p[c.q]?p[c.q][1]:0),pool:deck.map((_,i)=>i).filter(i=>inCh(deck[i])),remaining:[],active:[],round:[],group:0,newCount:0,reviewCount:0,i:0,res:null,cur:null,prev:null,done:false};
   if(!L.pool.length){$('#learn').innerHTML=modeBar()+chapBar()+'<div class="box"><p>No questions in this module yet.</p></div>';return;}
+  L.remaining=shuf(L.pool.filter(i=>L.m[i]<2));
   if(fresh===true)saveProg();
   nextRound();
 }
 function nextRound(){
-  const open=L.pool.filter(i=>L.m[i]<2);
-  if(!open.length){L.done=true;return drawLearn();}
-  L.round=shuf(open).slice(0,7);L.i=0;ask();
+  const review=L.active.filter(i=>L.m[i]<2);
+  const batch=L.remaining.splice(0,10);
+  L.active=review.concat(batch);
+  L.group+=batch.length?1:0;
+  L.newCount=batch.length;
+  L.reviewCount=review.length;
+  if(!L.active.length){L.done=true;return drawLearn();}
+  L.round=shuf(L.active);L.i=0;ask();
 }
 function ask(){
   const idx=L.round[L.i],c=deck[idx];L.res=null;L.prev=null;
@@ -787,7 +793,7 @@ function drawLearn(){
   const bar=modeBar()+chapBar()+'<div class="bar" role="progressbar" aria-valuenow="'+mast+'" aria-valuemax="'+tot+'"><i style="width:'+(mast/tot*100)+'%"></i></div><p class="sub">'+mast+' of '+tot+' mastered. Progress is saved on this device. <button class="tiny" style="margin:0" onclick="if(confirm(\'Reset all Memorize progress for every module?\'))startLearn(true)">Reset</button></p>';
   if(L.done){el.innerHTML=bar+'<div class="box"><h2>Every card mastered</h2><button class="b" onclick="startLearn(true)">Start over</button></div>';return;}
   const idx=L.round[L.i],c=deck[idx],r=L.res;
-  let h=bar+'<div class="box"><p class="sub">Question '+(L.i+1)+' of '+L.round.length+' in this round &middot; '+(L.cur.mode==='mc'?'Pick the answer<span class="kb"> (keys 1 to 4)</span>':'Type the answer (close is fine)')+'</p><h2>'+esc(c.q)+'</h2>';
+  let h=bar+'<div class="box"><p class="sub">Group '+L.group+' &middot; Question '+(L.i+1)+' of '+L.round.length+' &middot; '+L.newCount+' new MCQ'+(L.newCount===1?'':'s')+' + '+L.reviewCount+' review'+(L.reviewCount===1?'':'s')+'<br>'+(L.cur.mode==='mc'?'Pick the answer<span class="kb"> (keys 1 to 4)</span>':'Type the answer (close is fine)')+'</p><h2>'+esc(c.q)+'</h2>';
   if(L.cur.mode==='mc'){
     h+='<div class="grid">'+L.cur.opts.map((o,k)=>{
       let cls='';if(r){if(o===c.a)cls=' ok';else if(o===r.given)cls=' no';}
