@@ -208,19 +208,35 @@ html[data-theme=eservices] .box{overflow:hidden}
   .audio-controls{grid-template-columns:minmax(0,1fr)}
 }
 
-/* Mitchell Prep aerospace backdrop — decorative only; keeps all existing screens and track logic intact */
-body{
-  background-color:#071a32;
+/* Full-screen aerospace backdrop for the track selector only */
+#mpTracks{
+  width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:1.5rem;
+  border:0;border-radius:0;overflow:hidden;box-sizing:border-box;color:#f7fbff;
+  background-color:#071a35;
   background-image:
-    radial-gradient(circle at 12% 18%, rgba(255,255,255,.75) 0 1px, transparent 1.8px),
-    radial-gradient(circle at 78% 26%, rgba(255,255,255,.55) 0 1px, transparent 1.8px),
-    radial-gradient(circle at 42% 72%, rgba(255,255,255,.45) 0 1px, transparent 1.8px),
-    radial-gradient(ellipse at 85% 12%, rgba(233,120,0,.24), transparent 38%),
-    radial-gradient(ellipse at 8% 82%, rgba(41,111,173,.34), transparent 42%),
-    linear-gradient(145deg,#071a32 0%,#102d4b 48%,#07172d 100%);
-  background-attachment:fixed;
+    radial-gradient(ellipse at 16% 18%,rgba(38,119,177,.48),transparent 38%),
+    radial-gradient(ellipse at 86% 78%,rgba(225,112,0,.24),transparent 34%),
+    radial-gradient(circle at 18% 72%,rgba(255,255,255,.8) 0 1px,transparent 1.8px),
+    radial-gradient(circle at 78% 24%,rgba(255,255,255,.7) 0 1px,transparent 1.8px),
+    radial-gradient(circle at 64% 82%,rgba(255,255,255,.55) 0 1px,transparent 1.8px),
+    linear-gradient(145deg,#06152c 0%,#102d50 54%,#071a35 100%);
+  background-size:auto,auto,173px 151px,211px 187px,239px 203px,auto;
+  place-content:center;isolation:isolate
 }
-main{position:relative}
+#mpTracks::before,#mpTracks::after{content:"";position:absolute;z-index:-1;pointer-events:none;border:1px solid rgba(255,255,255,.13);border-radius:50%;width:min(110vw,900px);height:min(42vw,340px);transform:rotate(-24deg)}
+#mpTracks::before{top:8%;left:-24%}
+#mpTracks::after{right:-32%;bottom:4%;width:min(95vw,760px);height:min(36vw,290px);border-color:rgba(255,145,48,.24);transform:rotate(-24deg)}
+#mpTracks .track-panel{width:min(100%,540px);padding:clamp(1.5rem,5vw,2.6rem);border:1px solid rgba(255,255,255,.2);border-radius:22px;background:rgba(5,20,41,.78);box-shadow:0 24px 80px rgba(0,0,0,.38);backdrop-filter:blur(10px);text-align:center}
+#mpTracks .track-eyebrow{color:#ffad57;font-size:.75rem;font-weight:800;letter-spacing:.18em;margin-bottom:.9rem}
+#mpTracks h2{color:#fff;font-size:clamp(1.5rem,5vw,2.15rem);margin:.2rem 0 .65rem}
+#mpTracks p{color:#d5e3f2;margin:0 0 1.4rem}
+#mpTracks .track-options{justify-content:center}
+#mpTracks .track-options .b{flex:1;min-width:125px;margin:0;padding:.85rem 1.1rem;border-radius:10px;font-weight:700;background:#e97800;color:#fff;box-shadow:0 5px 18px rgba(0,0,0,.2)}
+#mpTracks .track-options #mpLeadershipTrack{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.55)}
+#mpTracks .track-options .b:hover{filter:brightness(1.12);transform:translateY(-1px)}
+#mpTracks::backdrop{background:transparent}
+@media(max-width:480px){#mpTracks{padding:1rem}#mpTracks .track-panel{padding:1.6rem 1.15rem}}
+
 </style>
 </head>
 <body>
@@ -252,11 +268,14 @@ main{position:relative}
   <button class="b" id="mpWelcomeContinue">Continue without sharing</button>
 </dialog>
 <dialog id="mpTracks" aria-labelledby="mpTracksTitle">
-  <h2 id="mpTracksTitle">Choose your Mitchell Award study track</h2>
-  <p>Select which part of the Mitchell Award you want to study.</p>
-  <div class="row" style="gap:.7rem;flex-wrap:wrap">
-    <button class="b" id="mpLeadershipTrack">Leadership</button>
-    <button class="b" id="mpAerospaceTrack">Aerospace</button>
+  <div class="track-panel">
+    <div class="track-eyebrow">MITCHELL AWARD PREPARATION</div>
+    <h2 id="mpTracksTitle">Choose your study track</h2>
+    <p>Select which part of the Mitchell Award you want to study.</p>
+    <div class="row track-options" style="gap:.7rem;flex-wrap:wrap">
+      <button class="b" id="mpLeadershipTrack">Leadership</button>
+      <button class="b" id="mpAerospaceTrack">Aerospace</button>
+    </div>
   </div>
 </dialog>
 <main>
