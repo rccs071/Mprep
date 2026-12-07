@@ -979,7 +979,7 @@ function drawSettings(){
   if(modules().length)h+='<div class="box"><h2>Study module</h2><p class="sub">Flashcards and Memorize use the module you pick. The Practice Test always uses all modules.</p>'+chapBar()+'</div>';
   {const t=themeNow(),cur=THEMES.find(x=>x[0]===t)||THEMES[0];
    h+='<div class="box"><h2>Look of the site</h2><div class="chips" role="group" aria-label="Look of the site">'+THEMES.map(x=>'<button class="chip'+(x[0]===cur[0]?' on':'')+'" aria-pressed="'+(x[0]===cur[0])+'" onclick="setTheme(\''+x[0]+'\')"><span class="sw" style="background:'+x[3]+'"></span>'+x[1]+'</button>').join('')+'</div><p class="sub">'+cur[2]+' Saved on this device only.</p></div>';}
-  h+='<div class="box"><h2>Progress storage</h2><p class="sub">'+(syncCode()?'Your study progress is syncing to your separate Mitchell Prep profile.':'Your progress is saved on this device only.')+'</p><p class="sub" id="syncStatus"></p>'+(syncCode()?'<p class="sub">Sync code: <b>'+esc(syncCode())+'</b></p><button class="b alt" id="mpWithdraw">Stop sharing and delete cloud profile</button>':'<button class="b alt" id="mpConnectSettings">Connect an existing sync code</button>')+'</div>';
+  h+='<div class="box"><h2>Progress storage</h2><p class="sub">'+(syncCode()?'Your study progress is syncing to your separate Mitchell Prep profile.':'Your progress is saved on this device only.')+'</p><p class="sub" id="syncStatus"></p>'+(syncCode()?'<p class="sub">Sync code: <b>'+esc(syncCode())+'</b></p><button class="b alt" id="mpWithdraw">Stop sharing and delete cloud profile</button>':'<button class="b alt" id="mpConnectSettings">Set up study-data sharing</button>')+'</div>';
   h+='<div class="box"><h2>Practice test length</h2><label class="field">Questions per test <select id="sqn">'+[10,20,30,40,50,0].map(n=>'<option value="'+n+'"'+(n===qn?' selected':'')+'>'+(n||'All')+'</option>').join('')+'</select></label><p class="sub">Each test pulls random questions. If there are fewer available, it uses all of them.</p></div>';
   h+='<div class="box"><h2>Your progress</h2><div class="row">'+
     '<button class="b alt" id="r1">Reset Memorize progress</button><button class="b alt" id="r2">Reset flashcard marks</button><button class="b alt" id="r3">Clear my misses list</button><button class="b alt" id="r4">Reset study streak</button></div></div>';
@@ -1074,8 +1074,8 @@ async function loadInstructorDashboard(){
     let active7=0,withActivity=0,totalMisses=0;
     const now=Date.now(),week=7*24*60*60*1000;
     const recent=cadets.map((c,i)=>{
-      const st=stats[i],raw=Number(c.progress?.['mp-activity']||0);
-      const days=Array.isArray(c.progress?.['mp-days'])?c.progress['mp-days']:[];
+      const st=stats[i],activityKey=trackStorageKey('mp-activity'),daysKey=trackStorageKey('mp-days'),raw=Number(c.progress?.[activityKey]||0);
+      const days=Array.isArray(c.progress?.[daysKey])?c.progress[daysKey]:[];
       const lastDay=days.slice().sort().at(-1)||'';
       const lastMs=raw>0?raw:dayStampMs(lastDay);
       const active=!!(lastMs&&now-lastMs<=week&&now-lastMs>=-60*60*1000);
