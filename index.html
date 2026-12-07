@@ -413,21 +413,29 @@ async function init(){
   requestAnimationFrame(showEntryScreen);
 }
 function openDialogSafely(el){
-  if(!el || el.open)return;
+  if(!el)return;
+  if(el.open)return;
   try{el.showModal();}catch(e){el.setAttribute('open','');}
 }
 function showEntryScreen(){
   const welcome=$('#mpWelcome'), tracks=$('#mpTracks');
-  if(localStorage.getItem('mp-welcome-v1')!=='true') openDialogSafely(welcome);
-  else openDialogSafely(tracks);
+  if(!welcome||!tracks)return;
+  // Reconcile any stale/non-modal open attribute left by mobile browser restoration.
+  const target=localStorage.getItem('mp-welcome-v1')==='true'?tracks:welcome;
+  const other=target===tracks?welcome:tracks;
+  try{if(other.open)other.close();}catch(e){other.removeAttribute('open');}
+  if(!target.open){
+    target.removeAttribute('open');
+    try{target.showModal();}catch(e){target.setAttribute('open','');}
+  }
 }
-window.addEventListener('pageshow',()=>{
-  // pageshow also fires when mobile browsers restore a page from their back/forward cache.
-  showEntryScreen();
-});
+// Run on normal loads and on pages restored from the browser's back/forward cache.
+window.addEventListener('pageshow',()=>setTimeout(showEntryScreen,0));
+window.addEventListener('load',()=>setTimeout(showEntryScreen,0));
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')setTimeout(showEntryScreen,0);});
 $('#mpWelcomeContinue').onclick=()=>{
   localStorage.setItem('mp-welcome-v1','true');
-  $('#mpWelcome').close();
+  try{$('#mpWelcome').close();}catch(e){$('#mpWelcome').removeAttribute('open');}
   openDialogSafely($('#mpTracks'));
 };
 $('#mpTracks').addEventListener('cancel',e=>e.preventDefault());
