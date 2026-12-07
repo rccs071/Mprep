@@ -274,7 +274,7 @@ html[data-theme=eservices] .box{overflow:hidden}
     <h2 id="mpTracksTitle">Choose your study track</h2>
     <p>Select which part of the Mitchell Award you want to study.</p>
     <div class="row track-options" style="gap:.7rem;flex-wrap:wrap">
-      <button class="b" id="mpLeadershipTrack">Leadership</button>
+      <a class="b" id="mpLeadershipTrack" href="./leadership.html" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none">Leadership</a>
       <button class="b" id="mpAerospaceTrack">Aerospace</button>
     </div>
   </div>
@@ -418,10 +418,9 @@ $('#mpWelcomeContinue').onclick=()=>{
   $('#mpTracks').showModal();
 };
 $('#mpTracks').addEventListener('cancel',e=>e.preventDefault());
-$('#mpLeadershipTrack').onclick=()=>{
+$('#mpLeadershipTrack').addEventListener('click',()=>{
   localStorage.setItem('mp-study-track','leadership');
-  location.href='leadership.html';
-};
+});
 $('#mpAerospaceTrack').onclick=()=>{
   localStorage.setItem('mp-study-track','aerospace');
   $('#mpTracks').close();
