@@ -409,13 +409,26 @@ async function init(){
   if(Array.isArray(lb)){book=lb;hasLocalBook=true;}else book=bookRemote||[];
   // Cloud sync remains disabled until the separate Mitchell Prep project is ready.
   show('home');
-  if(localStorage.getItem('mp-welcome-v1')!=='true') $('#mpWelcome').showModal();
-  else $('#mpTracks').showModal();
+  // Always restore the correct entry screen after a normal reload or bfcache restore.
+  requestAnimationFrame(showEntryScreen);
 }
+function openDialogSafely(el){
+  if(!el || el.open)return;
+  try{el.showModal();}catch(e){el.setAttribute('open','');}
+}
+function showEntryScreen(){
+  const welcome=$('#mpWelcome'), tracks=$('#mpTracks');
+  if(localStorage.getItem('mp-welcome-v1')!=='true') openDialogSafely(welcome);
+  else openDialogSafely(tracks);
+}
+window.addEventListener('pageshow',()=>{
+  // pageshow also fires when mobile browsers restore a page from their back/forward cache.
+  showEntryScreen();
+});
 $('#mpWelcomeContinue').onclick=()=>{
   localStorage.setItem('mp-welcome-v1','true');
   $('#mpWelcome').close();
-  $('#mpTracks').showModal();
+  openDialogSafely($('#mpTracks'));
 };
 $('#mpTracks').addEventListener('cancel',e=>e.preventDefault());
 $('#mpLeadershipTrack').addEventListener('click',()=>{
