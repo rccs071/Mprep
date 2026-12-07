@@ -229,6 +229,11 @@ nav#tabs .track-nav-group button.on::after{
   font-weight:900;
 }
 
+/* Make the active choice obvious on the track selector and after returning to it */
+#mpTracks .track-current{display:inline-block;margin:.15rem 0 1rem!important;padding:.45rem .85rem;border:1px solid rgba(255,209,102,.7);border-radius:999px;background:rgba(255,209,102,.13);color:#ffe2a0!important;font-weight:800}
+#mpTracks .track-options .b.selected-track{background:#ffd166!important;color:#10233f!important;border:2px solid #fff!important;box-shadow:0 0 0 3px rgba(255,209,102,.28),0 5px 18px rgba(0,0,0,.24);font-weight:900}
+#mpTracks .track-options .b.selected-track::after{content:"  ✓";font-weight:900}
+nav#tabs .track-nav-group button.on{position:relative}
 /* Full-screen aerospace backdrop for the track selector only */
 #mpTracks{
   width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:1.5rem;
@@ -294,7 +299,7 @@ nav#tabs .track-nav-group button.on::after{
   <div class="track-panel">
     <div class="track-eyebrow">MITCHELL AWARD PREPARATION</div>
     <h2 id="mpTracksTitle">Choose your study track</h2>
-    <p>Select which part of the Mitchell Award you want to study.</p>
+    <p>Select which part of the Mitchell Award you want to study.</p><p id="mpCurrentTrack" class="track-current" aria-live="polite">Currently using: Aerospace</p>
     <div class="row track-options" style="gap:.7rem;flex-wrap:wrap">
       <button class="b" id="mpLeadershipTrack">Leadership</button>
       <button class="b" id="mpAerospaceTrack">Aerospace</button>
@@ -532,6 +537,10 @@ function updateTrackNav(){
   const track=localStorage.getItem('mp-study-track')==='leadership'?'leadership':'aerospace';
   $('#navAerospace')?.classList.toggle('on',track==='aerospace');
   $('#navLeadership')?.classList.toggle('on',track==='leadership');
+  const current=$('#mpCurrentTrack');if(current)current.textContent='Currently using: '+(track==='leadership'?'Leadership':'Aerospace');
+  const a=$('#mpAerospaceTrack'),l=$('#mpLeadershipTrack');
+  if(a){a.classList.toggle('selected-track',track==='aerospace');a.setAttribute('aria-pressed',String(track==='aerospace'));}
+  if(l){l.classList.toggle('selected-track',track==='leadership');l.setAttribute('aria-pressed',String(track==='leadership));}
 }
 $('#navAerospace').onclick=()=>chooseStudyTrack('aerospace');
 $('#navLeadership').onclick=()=>chooseStudyTrack('leadership');
@@ -1132,9 +1141,10 @@ async function loadInstructorDashboard(){
         '<div class="box"><p class="sub">Average mastery</p><div class="score">'+avg+'%</div></div>'+ 
         '<div class="box"><p class="sub">Combined study days</p><div class="score">'+studyDays+'</div></div>'+ 
         '<div class="box"><p class="sub">Active in last 7 days</p><div class="score">'+active7+'</div><p class="sub">of '+cadets.length+' cadets</p></div></div>'+
+        analysisHtml+
         '<div class="box"><h2>Cadet overview</h2>'+(cadets.length?cadetRows:'<p class="sub">No cadets have enabled study-data sharing yet.</p>')+'</div>'+
         '<div class="box"><h2>Squad stats</h2><p>Average flashcard mastery: <b>'+avg+'%</b> · Recorded missed-question events: <b>'+totalMisses+'</b> · Combined study days: <b>'+studyDays+'</b></p><h3>Modules needing the most attention</h3>'+(attention.length?attention.map(x=>'<div class="activity-row"><b>'+esc(x.subject)+'</b><span>'+x.misses+' misses</span></div>').join(''):'<p class="sub">No missed-question trends have been recorded yet.</p>')+'</div>'+
-        analysisHtml+'<div class="box"><h2>Activity monitoring</h2><p class="sub">Recent activity from flashcards, Memorize, practice tests, and audiobook listening. Older profiles may show a study date without an exact time.</p><p><b>'+active7+'</b> cadets active in the last 7 days · <b>'+withActivity+'</b> profiles with exact activity timestamps.</p>'+(recent.length?recent.map(x=>'<div class="activity-row"><div><b>'+esc((x.c.first_initial||'?')+'. '+(x.c.last_name||x.c.last_initial||'Cadet'))+'</b><div class="sub">'+esc(x.when)+'</div></div><span class="tag">'+(x.active?'Active · 7 days':x.lastMs?'No recent activity':'No activity')+'</span></div>').join(''):'<p class="sub">No activity to display yet.</p>')+'</div>'+
+        '<div class="box"><h2>Activity monitoring</h2><p class="sub">Recent activity from flashcards, Memorize, practice tests, and audiobook listening. Older profiles may show a study date without an exact time.</p><p><b>'+active7+'</b> cadets active in the last 7 days · <b>'+withActivity+'</b> profiles with exact activity timestamps.</p>'+(recent.length?recent.map(x=>'<div class="activity-row"><div><b>'+esc((x.c.first_initial||'?')+'. '+(x.c.last_name||x.c.last_initial||'Cadet'))+'</b><div class="sub">'+esc(x.when)+'</div></div><span class="tag">'+(x.active?'Active · 7 days':x.lastMs?'No recent activity':'No activity')+'</span></div>').join(''):'<p class="sub">No activity to display yet.</p>')+'</div>'+
         '<div class="box" id="'+detailId+'"><p class="sub">Select a cadet to view an individual report.</p></div>';
     });
   }catch(e){
