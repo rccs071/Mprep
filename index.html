@@ -40,6 +40,11 @@ header h1{margin:0;font:700 1.6rem/1.2 var(--fh)}
 nav{display:flex;gap:var(--ngap);flex-wrap:wrap;margin:var(--nmt) 0 0;padding:0 1.5rem var(--npb);background:var(--navbg)}
 nav button{background:transparent;color:var(--navfg);border:var(--nbd);border-top:var(--nbt);padding:var(--npad);border-radius:var(--nrad);font:inherit;cursor:pointer;text-transform:var(--ntt)}
 nav button.on{background:var(--navon);color:var(--navontx);border-color:var(--navon);border-top-color:var(--navtop);font-weight:600}
+nav#tabs .track-nav-label{margin-left:auto;align-self:center;color:var(--navfg);font-size:.78rem;opacity:.8;white-space:nowrap}
+nav#tabs .track-nav-group{display:flex;gap:.3rem;margin-left:.15rem;align-items:center}
+nav#tabs .track-nav-group button{border:1px solid var(--gold);border-radius:7px;padding:.42rem .7rem;white-space:nowrap}
+nav#tabs .track-nav-group button.on{background:var(--gold);color:#14213d;border-color:var(--gold);font-weight:700}
+
 main{max-width:var(--w);margin:1.2rem 0;padding:0 1.5rem}
 section{display:none}section.on{display:block}
 h2{font:700 1.3rem var(--fh);color:var(--h);margin:.2rem 0 .6rem}
@@ -128,6 +133,9 @@ select,input[type=date],input[type=time]{font:inherit;color:var(--ink);backgroun
   nav#tabs{position:fixed;left:0;right:0;bottom:0;margin:0;max-width:none;z-index:20;flex-wrap:nowrap;gap:.25rem;
     background:var(--hs);border-top:3px solid var(--navtop);padding:.4rem .4rem calc(.4rem + env(safe-area-inset-bottom))}
   nav#tabs button{flex:1 1 0;min-width:0;padding:.45rem .1rem;font-size:.78rem;line-height:1.15;border:0;border-radius:8px;min-height:46px;text-transform:none}
+  nav#tabs .track-nav-label{display:none}
+  nav#tabs .track-nav-group{flex:0 0 auto;margin-left:.1rem;gap:.15rem}
+  nav#tabs .track-nav-group button{flex:0 0 auto;min-width:0;padding:.4rem .45rem;font-size:.68rem;border:1px solid var(--gold);min-height:40px}
   nav#tabs button.on{background:var(--navon);color:var(--navontx)}
   body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   main{margin:1rem 0;padding:0 .9rem}
@@ -254,6 +262,11 @@ html[data-theme=eservices] .box{overflow:hidden}
     <button data-t="learn">Memorize</button>
     <button data-t="book">Read</button>
     <button data-t="stats">Statistics</button>
+    <span class="track-nav-label">Study track</span>
+    <div class="track-nav-group" aria-label="Choose study track">
+      <button type="button" id="navAerospace">Aerospace</button>
+      <button type="button" id="navLeadership">Leadership</button>
+    </div>
   </nav>
 </header>
 <dialog id="pw">
@@ -264,6 +277,17 @@ html[data-theme=eservices] .box{overflow:hidden}
 </dialog>
 
 
+<dialog id="mpTracks" aria-labelledby="mpTracksTitle">
+  <div class="track-panel">
+    <div class="track-eyebrow">MITCHELL AWARD PREPARATION</div>
+    <h2 id="mpTracksTitle">Choose your study track</h2>
+    <p>Select which part of the Mitchell Award you want to study.</p>
+    <div class="row track-options" style="gap:.7rem;flex-wrap:wrap">
+      <button class="b" id="mpLeadershipTrack">Leadership</button>
+      <button class="b" id="mpAerospaceTrack">Aerospace</button>
+    </div>
+  </div>
+</dialog>
 <main>
 
 <section id="home" class="on">
@@ -422,8 +446,11 @@ async function init(){
   await loadTrackDeck(track);
   await loadTrackLibrary(track);
   await initCloudSync();
+  updateTrackNav();
   show('home');
-  // Account creation and sync-code connection are managed from Settings.
+  // The track selector is intentionally shown on every fresh page load/refresh.
+  const selector=$('#mpTracks');
+  if(selector&&!selector.open){try{selector.showModal();}catch(e){selector.setAttribute('open','');}}
 }
 function save(){try{localStorage.setItem(trackStorageKey('mp-deck'),JSON.stringify(deck))}catch(e){}hasLocal=true;drawList();}
 function drawSync(){
@@ -478,6 +505,25 @@ function show(t){
 }
 
 
+
+function chooseStudyTrack(track){
+  const selected=track==='leadership'?'leadership':'aerospace';
+  localStorage.setItem('mp-study-track',selected);
+  loadTrackDeck(selected).then(()=>loadTrackLibrary(selected)).then(()=>{
+    const dialog=$('#mpTracks');if(dialog?.open)dialog.close();
+    updateTrackNav();
+    show('home');
+  });
+}
+function updateTrackNav(){
+  const track=localStorage.getItem('mp-study-track')==='leadership'?'leadership':'aerospace';
+  $('#navAerospace')?.classList.toggle('on',track==='aerospace');
+  $('#navLeadership')?.classList.toggle('on',track==='leadership');
+}
+$('#navAerospace').onclick=()=>chooseStudyTrack('aerospace');
+$('#navLeadership').onclick=()=>chooseStudyTrack('leadership');
+$('#mpAerospaceTrack').onclick=()=>chooseStudyTrack('aerospace');
+$('#mpLeadershipTrack').onclick=()=>chooseStudyTrack('leadership');
 
 /* Admin and staff access are verified by the Supabase Edge Function. */
 $('#cog').onclick=()=>show('settings');
@@ -896,7 +942,7 @@ function drawSettings(){
     h+='<p class="sub" id="syncStatus">No Mitchell Prep profile is connected on this device.</p>';
   }
   h+='</div>';
-  h+='<div class="box"><h2>Study track</h2><p class="sub">Choose which Mitchell Award material you are studying.</p><div class="chips"><button class="chip'+(track==='aerospace'?' on':'')+'" id="mpAerospaceTrack">Aerospace</button><button class="chip'+(track==='leadership'?' on':'')+'" id="mpLeadershipTrack">Leadership</button></div></div>';
+
   if(modules().length)h+='<div class="box"><h2>Study module</h2><p class="sub">Flashcards and Memorize use the module you pick. The Practice Test always uses all modules.</p>'+chapBar()+'</div>';
   {const t=themeNow(),cur=THEMES.find(x=>x[0]===t)||THEMES[0];
    h+='<div class="box"><h2>Look of the site</h2><div class="chips" role="group" aria-label="Look of the site">'+THEMES.map(x=>'<button class="chip'+(x[0]===cur[0]?' on':'')+'" aria-pressed="'+(x[0]===cur[0])+'" onclick="setTheme(\''+x[0]+'\')"><span class="sw" style="background:'+x[3]+'"></span>'+x[1]+'</button>').join('')+'</div><p class="sub">'+cur[2]+' Saved on this device only.</p></div>';}
@@ -918,8 +964,6 @@ function drawSettings(){
     catch(e){setSyncStatus(e.message||'Could not connect. Check the code and try again.');connect.disabled=false;}
   };
   const retrySync=$('#mpRetrySync');if(retrySync)retrySync.onclick=async()=>{retrySync.disabled=true;setSyncStatus('Reconnecting to your Mitchell Prep profile…');const connected=await initCloudSync();if(connected){const saved=await saveCloudProgress();drawSettings();setSyncStatus(saved?'Your Mitchell Prep progress is synced.':'Connected, but progress could not be uploaded yet.');}else{setSyncStatus('Could not reconnect. Your sync code was kept; try again when your connection is stable.');retrySync.disabled=false;}};
-  const aTrack=$('#mpAerospaceTrack');if(aTrack)aTrack.onclick=async()=>{localStorage.setItem('mp-study-track','aerospace');await loadTrackDeck('aerospace');await loadTrackLibrary('aerospace');drawSettings();};
-  const lTrack=$('#mpLeadershipTrack');if(lTrack)lTrack.onclick=async()=>{localStorage.setItem('mp-study-track','leadership');await loadTrackDeck('leadership');await loadTrackLibrary('leadership');drawSettings();};
   $('#sqn').onchange=e=>lsSet('mp-qn',+e.target.value);
   $('#r1').onclick=()=>wipe([LKEY],'Reset all Memorize progress?');
   $('#r2').onclick=()=>wipe(['mp-know'],'Reset all flashcard marks?');
