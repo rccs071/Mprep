@@ -400,7 +400,7 @@ function setCh(v){CH=v;lsSet('mp-ch',v);const a=document.querySelector('section.
 const chOptions=(none,sel)=>(none?'<option value="">No module</option>':'')+[1,2,3,4,5,6,7].map(n=>'<option value="'+n+'"'+(sel===n?' selected':'')+'>Module '+n+'</option>').join('');
 document.querySelectorAll('select.chsel').forEach(x=>x.innerHTML=chOptions(!x.dataset.nonone));
 let remoteStr=null,remoteCount=0,hasLocal=false;
-let book=[],bookRemote=null,hasLocalBook=false;
+let book=[],bookRemote=null,hasLocalBook=false,bookTrack='aerospace';
 async function loadTrackDeck(track){
   ACTIVE_TRACK=track==='leadership'?'leadership':'aerospace';
   let remote=[];
@@ -411,11 +411,25 @@ async function loadTrackDeck(track){
   deck=hasLocal?cleanDeck(local):remote;
   drawHome();
 }
+async function loadTrackLibrary(track){
+  bookTrack=track==='leadership'?'leadership':'aerospace';
+  const files=bookTrack==='leadership'?['lbook.json','lbook-audio.json']:['book.json'];
+  const lists=await Promise.all(files.map(async file=>{
+    try{const r=await fetch(file,{cache:'no-store'});if(!r.ok)return [];const j=await r.json();return Array.isArray(j)?j.filter(x=>x&&x.title&&x.file):[];}catch(e){return [];}
+  }));
+  const merged=[],seen=new Set();
+  lists.flat().forEach(item=>{if(!seen.has(item.file)){seen.add(item.file);merged.push(item);}});
+  bookRemote=merged;
+  const local=lsGet('mp-book',null);
+  hasLocalBook=Array.isArray(local);
+  book=hasLocalBook?local:bookRemote.slice();
+  bmsg='';
+}
 async function init(){
-  await loadTrackDeck('aerospace');
-  try{const r=await fetch('book.json',{cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j))bookRemote=j.filter(x=>x&&x.title&&x.file);}}catch(e){}
-  const lb=lsGet('mp-book',null);
-  if(Array.isArray(lb)){book=lb;hasLocalBook=true;}else book=bookRemote||[];
+  const savedTrack=localStorage.getItem('mp-study-track');
+  const track=savedTrack==='leadership'?'leadership':'aerospace';
+  await loadTrackDeck(track);
+  await loadTrackLibrary(track);
   // Cloud sync remains disabled until the separate Mitchell Prep project is ready.
   show('home');
   // Always restore the correct entry screen after a normal reload or bfcache restore.
@@ -451,12 +465,14 @@ $('#mpTracks').addEventListener('cancel',e=>e.preventDefault());
 $('#mpLeadershipTrack').onclick=async()=>{
   localStorage.setItem('mp-study-track','leadership');
   await loadTrackDeck('leadership');
+  await loadTrackLibrary('leadership');
   $('#mpTracks').close();
   show('home');
 };
 $('#mpAerospaceTrack').onclick=async()=>{
   localStorage.setItem('mp-study-track','aerospace');
   await loadTrackDeck('aerospace');
+  await loadTrackLibrary('aerospace');
   $('#mpTracks').close();
   show('home');
 };
@@ -1218,13 +1234,14 @@ async function drawBook(){
   h+='<div class="box"><h2>Module materials</h2><p class="sub">Study files for each of the seven modules will appear here as they are added. Supported materials can include PDFs, notes, audio, and other resources.</p></div>';
   if(admin){
     const diff=hasLocalBook&&JSON.stringify(book)!==JSON.stringify(bookRemote||[]);
-    h+='<div class="box"><h2>Add files (admin)</h2><p class="sub">Add PDFs, text notes, Word documents, and images for the seven modules. Text files can be searched alongside the practice questions.</p>'+
+    const libraryJson=bookTrack==='leadership'?'lbook.json':'book.json';
+    h+='<div class="box"><h2>Add files (admin)</h2><p class="sub">Add PDFs, text notes, Word documents, images, and audiobooks for this study track. Text files can be searched alongside the practice questions.</p>'+
       '<input type="text" id="bt" placeholder="Title (optional, used when adding one file)" aria-label="Study file title">'+
       '<label class="field">Module <select id="bm">'+chOptions(true,null)+'</select></label>'+
       '<input type="file" id="bf" multiple accept=".pdf,.txt,.md,.doc,.docx,.png,.jpg,.jpeg,.mp3,.m4a,.wav,.ogg,.aac" aria-label="Module files">'+
-      '<button class="b" id="badd">Add files</button><button class="b alt" id="bexp">Export book.json</button><button class="b alt" id="brel">Reload from site</button>'+
-      '<p class="sub" id="bmsg">'+esc(bmsg||'To publish: export book.json, then upload it and the matching study files to the Mprep GitHub repository.')+'</p>'+
-      (diff?'<p class="sub"><b>Your list differs from the published book.json.</b> Cadets only see what is published.</p>':'')+'</div>';
+      '<button class="b" id="badd">Add files</button><button class="b alt" id="bexp">Export '+libraryJson+'</button><button class="b alt" id="brel">Reload from site</button>'+
+      '<p class="sub" id="bmsg">'+esc(bmsg||'To publish: export '+libraryJson+', then upload it and the matching study files to the Mprep GitHub repository.')+'</p>'+
+      (diff?'<p class="sub"><b>Your list differs from the published '+libraryJson+'.</b> Cadets only see what is published.</p>':'')+'</div>';
   }
   el.innerHTML=h;
   // Custom audiobook controls. Playback positions and speed are stored on this device only.
@@ -1264,13 +1281,13 @@ async function drawBook(){
       bmsg='Added '+fs.length+' file'+(fs.length===1?'':'s')+'. To publish, export book.json and upload it with the same file names to GitHub.';
       bkSave();drawBook();
     };
-    $('#bexp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(book,null,1)],{type:'application/json'}));a.download='book.json';a.click();};
+    $('#bexp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(book,null,1)],{type:'application/json'}));a.download=bookTrack==='leadership'?'lbook.json':'book.json';a.click();};
     $('#brel').onclick=async()=>{
-      if(!confirm('Discard changes made in this browser and reload book.json from the site?'))return;
-      try{localStorage.removeItem('mp-book')}catch(e){}
+      if(!confirm('Discard changes made in this browser and reload this study track library from the site?'))return;
+      try{localStorage.removeItem(trackStorageKey('mp-book'));}catch(e){}
       hasLocalBook=false;bmsg='';
-      try{const r=await fetch('book.json',{cache:'no-store'});const j=r.ok?await r.json():[];bookRemote=Array.isArray(j)?j.filter(x=>x&&x.title&&x.file):[];}catch(e){bookRemote=[];}
-      book=bookRemote.slice();drawBook();
+      await loadTrackLibrary(bookTrack);
+      drawBook();
     };
   }
 }
