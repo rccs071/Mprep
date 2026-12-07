@@ -274,7 +274,7 @@ html[data-theme=eservices] .box{overflow:hidden}
     <h2 id="mpTracksTitle">Choose your study track</h2>
     <p>Select which part of the Mitchell Award you want to study.</p>
     <div class="row track-options" style="gap:.7rem;flex-wrap:wrap">
-      <a class="b" id="mpLeadershipTrack" href="./leadership.html" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none">Leadership</a>
+      <button class="b" id="mpLeadershipTrack">Leadership</button>
       <button class="b" id="mpAerospaceTrack">Aerospace</button>
     </div>
   </div>
@@ -308,7 +308,7 @@ html[data-theme=eservices] .box{overflow:hidden}
   <div id="sync"></div>
   <div class="box">
     <div class="row"><h2 style="margin:0">Admin</h2><button class="b alt" id="lock">Lock</button></div>
-    <p class="sub">Changes are saved in this browser only. To publish them to every cadet, click Export deck.json and upload that file to the GitHub repo (Add file, then Upload files).</p>
+    <p class="sub">Changes are saved in this browser only. To publish them to every cadet, click Export current track deck and upload it to the GitHub repo (Add file, then Upload files).</p>
   </div>
   <div class="box" id="dataProtectionPanel">
     <h2>Data Protection & Backups</h2>
@@ -344,7 +344,7 @@ html[data-theme=eservices] .box{overflow:hidden}
   </div>
   <div class="box">
     <div class="row"><h2 id="count" style="margin:0">Deck</h2>
-      <button class="b alt" id="exp">Export deck.json</button>
+      <button class="b alt" id="exp">Export current track deck</button>
       <button class="b alt" id="reload">Reload from site</button>
       <button class="b alt" id="clear">Delete all</button></div>
     <div class="row"><span class="sub">Tag every untagged question as</span><select class="chsel" id="bulkch" data-nonone="1"></select><button class="b alt" id="bulkgo">Apply</button></div>
@@ -358,9 +358,12 @@ html[data-theme=eservices] .box{overflow:hidden}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);
+let ACTIVE_TRACK='aerospace';
+const trackDeckFile=()=>ACTIVE_TRACK==='leadership'?'ldeck.json':'aedeck.json';
+const trackStorageKey=k=>'mp-'+ACTIVE_TRACK+'-'+String(k).replace(/^mp-/,'');
 let deck=[],admin=false,pend=[];
-const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
-const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){};if(['mp-learn','mp-know','mp-miss','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab'].includes(k))scheduleCloudSave();};
+const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(trackStorageKey(k)));return v==null?d:v}catch(e){return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(trackStorageKey(k),JSON.stringify(v))}catch(e){};if(['mp-learn','mp-know','mp-miss','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab'].includes(k))scheduleCloudSave();};
 
 /* Supabase progress sync. The publishable key is designed to be used in browser code. */
 const SB_URL='';
@@ -398,12 +401,18 @@ const chOptions=(none,sel)=>(none?'<option value="">No module</option>':'')+[1,2
 document.querySelectorAll('select.chsel').forEach(x=>x.innerHTML=chOptions(!x.dataset.nonone));
 let remoteStr=null,remoteCount=0,hasLocal=false;
 let book=[],bookRemote=null,hasLocalBook=false;
-async function init(){
-  let remote=null;
-  try{const r=await fetch('deck.json',{cache:'no-store'});if(r.ok)remote=cleanDeck(await r.json());}catch(e){}
-  if(remote){remoteStr=JSON.stringify(remote);remoteCount=remote.length;}
+async function loadTrackDeck(track){
+  ACTIVE_TRACK=track==='leadership'?'leadership':'aerospace';
+  let remote=[];
+  try{const r=await fetch(trackDeckFile(),{cache:'no-store'});if(r.ok)remote=cleanDeck(await r.json());}catch(e){}
+  remoteStr=JSON.stringify(remote);remoteCount=remote.length;
   const local=lsGet('mp-deck',null);
-  if(Array.isArray(local)){deck=cleanDeck(local);hasLocal=true;}else deck=remote||[];
+  hasLocal=Array.isArray(local);
+  deck=hasLocal?cleanDeck(local):remote;
+  drawHome();
+}
+async function init(){
+  await loadTrackDeck('aerospace');
   try{const r=await fetch('book.json',{cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j))bookRemote=j.filter(x=>x&&x.title&&x.file);}}catch(e){}
   const lb=lsGet('mp-book',null);
   if(Array.isArray(lb)){book=lb;hasLocalBook=true;}else book=bookRemote||[];
@@ -439,19 +448,23 @@ $('#mpWelcomeContinue').onclick=()=>{
   openDialogSafely($('#mpTracks'));
 };
 $('#mpTracks').addEventListener('cancel',e=>e.preventDefault());
-$('#mpLeadershipTrack').addEventListener('click',()=>{
+$('#mpLeadershipTrack').onclick=async()=>{
   localStorage.setItem('mp-study-track','leadership');
-});
-$('#mpAerospaceTrack').onclick=()=>{
-  localStorage.setItem('mp-study-track','aerospace');
+  await loadTrackDeck('leadership');
   $('#mpTracks').close();
   show('home');
 };
-function save(){try{localStorage.setItem('mp-deck',JSON.stringify(deck))}catch(e){}hasLocal=true;drawList();}
+$('#mpAerospaceTrack').onclick=async()=>{
+  localStorage.setItem('mp-study-track','aerospace');
+  await loadTrackDeck('aerospace');
+  $('#mpTracks').close();
+  show('home');
+};
+function save(){try{localStorage.setItem(trackStorageKey('mp-deck'),JSON.stringify(deck))}catch(e){}hasLocal=true;drawList();}
 function drawSync(){
   const el=$('#sync');if(!el)return;
   const diff=hasLocal&&remoteStr!==null&&JSON.stringify(deck)!==remoteStr;
-  el.innerHTML=diff?'<div class="box" style="border-color:var(--gold)"><b>This browser shows different questions than the published site.</b><p class="sub">Visitors see the published deck.json ('+remoteCount+' questions). You see your own edits here ('+deck.length+' questions). If you just uploaded a new deck.json, the site can take a minute or two to update.</p><button class="b" id="usepub">Show what cadets see</button></div>':'';
+  el.innerHTML=diff?'<div class="box" style="border-color:var(--gold)"><b>This browser shows different questions than the published site.</b><p class="sub">Visitors see the published '+trackDeckFile()+' ('+remoteCount+' questions). You see your own edits here ('+deck.length+' questions). If you just uploaded the file, the site can take a minute or two to update.</p><button class="b" id="usepub">Show what cadets see</button></div>':'';
   const u=$('#usepub');if(u)u.onclick=()=>$('#reload').click();
 }
 
@@ -574,13 +587,13 @@ $('#bulkgo').onclick=()=>{const n=parseInt($('#bulkch').value,10);let k=0;deck.f
 $('#clear').onclick=()=>{if(confirm('Delete every question in this deck?')){deck=[];save();}};
 $('#exp').onclick=()=>{
   const a=document.createElement('a');
-  a.href=URL.createObjectURL(new Blob([JSON.stringify(deck,null,1)],{type:'application/json'}));a.download='deck.json';a.click();
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(deck,null,1)],{type:'application/json'}));a.download=trackDeckFile();a.click();
 };
 $('#reload').onclick=async()=>{
-  if(!confirm('Discard changes made in this browser and reload deck.json from the site?'))return;
-  try{localStorage.removeItem('mp-deck')}catch(e){}
+  if(!confirm("Discard changes made in this browser and reload the current track's question file from the site?"))return;
+  try{localStorage.removeItem(trackStorageKey('mp-deck'))}catch(e){}
   hasLocal=false;
-  try{const r=await fetch('deck.json',{cache:'no-store'});deck=r.ok?cleanDeck(await r.json()):[];}catch(e){deck=[];}
+  try{const r=await fetch(trackDeckFile(),{cache:'no-store'});deck=r.ok?cleanDeck(await r.json()):[];}catch(e){deck=[];}
   remoteStr=JSON.stringify(deck);remoteCount=deck.length;
   drawList();
 };
