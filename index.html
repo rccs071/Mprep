@@ -235,6 +235,7 @@ html[data-theme=eservices] .box{overflow:hidden}
 #mpTracks .track-options #mpLeadershipTrack{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.55)}
 #mpTracks .track-options .b:hover{filter:brightness(1.12);transform:translateY(-1px)}
 #mpTracks::backdrop{background:transparent}
+#mpTracks[open]{display:grid;place-items:center}
 @media(max-width:480px){#mpTracks{padding:1rem}#mpTracks .track-panel{padding:1.6rem 1.15rem}}
 
 </style>
@@ -409,7 +410,7 @@ async function init(){
   // Cloud sync remains disabled until the separate Mitchell Prep project is ready.
   show('home');
   if(localStorage.getItem('mp-welcome-v1')!=='true') $('#mpWelcome').showModal();
-  else if(!localStorage.getItem('mp-study-track')) $('#mpTracks').showModal();
+  else $('#mpTracks').showModal();
 }
 $('#mpWelcomeContinue').onclick=()=>{
   localStorage.setItem('mp-welcome-v1','true');
