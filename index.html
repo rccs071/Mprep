@@ -1008,10 +1008,11 @@ function streakForDays(days){
 }
 function statData(progress){
   const p=progress&&typeof progress==='object'?progress:{};
-  const learn=p['mp-learn']&&typeof p['mp-learn']==='object'?p['mp-learn']:{};
-  const know=p['mp-know']&&typeof p['mp-know']==='object'?p['mp-know']:{};
-  const miss=p['mp-miss']&&typeof p['mp-miss']==='object'?p['mp-miss']:{};
-  const days=Array.isArray(p['mp-days'])?p['mp-days']:[];
+  const value=k=>p[trackStorageKey(k)]??p[k];
+  const learn=value('mp-learn')&&typeof value('mp-learn')==='object'?value('mp-learn'):{};
+  const know=value('mp-know')&&typeof value('mp-know')==='object'?value('mp-know'):{};
+  const miss=value('mp-miss')&&typeof value('mp-miss')==='object'?value('mp-miss'):{};
+  const days=Array.isArray(value('mp-days'))?value('mp-days'):[];
   const total=deck.length;
   const learned=deck.filter(c=>{const v=learn[c.q];return Array.isArray(v)&&(Number(v[0])>0||Number(v[1])>0);}).length;
   const known=deck.filter(c=>know[c.q]===1).length;
