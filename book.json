@@ -5,9 +5,21 @@
     "module": 1
   },
   {
+    "title": "Aerospace Dimensions — Module 1 — Audiobook",
+    "file": "AD1.mp3",
+    "module": 1,
+    "type": "audio"
+  },
+  {
     "title": "Aerospace Dimensions — Module 2",
     "file": "AD2.pdf",
     "module": 2
+  },
+  {
+    "title": "Aerospace Dimensions — Module 2 — Audiobook",
+    "file": "AD2.mp3",
+    "module": 2,
+    "type": "audio"
   },
   {
     "title": "Aerospace Dimensions — Air Environment (Module 3)",
@@ -15,9 +27,21 @@
     "module": 3
   },
   {
+    "title": "Aerospace Dimensions — Air Environment (Module 3) — Audiobook",
+    "file": "AD3.mp3",
+    "module": 3,
+    "type": "audio"
+  },
+  {
     "title": "Aerospace Dimensions — Rockets (Module 4)",
     "file": "AD4.pdf",
     "module": 4
+  },
+  {
+    "title": "Aerospace Dimensions — Rockets (Module 4) — Audiobook",
+    "file": "AD4.mp3",
+    "module": 4,
+    "type": "audio"
   },
   {
     "title": "Aerospace Dimensions — Space Environment (Module 5)",
@@ -25,13 +49,31 @@
     "module": 5
   },
   {
+    "title": "Aerospace Dimensions — Space Environment (Module 5) — Audiobook",
+    "file": "AD5.mp3",
+    "module": 5,
+    "type": "audio"
+  },
+  {
     "title": "Aerospace Dimensions — Spacecraft (Module 6)",
     "file": "AD6.pdf",
     "module": 6
   },
   {
+    "title": "Aerospace Dimensions — Spacecraft (Module 6) — Audiobook",
+    "file": "AD6.mp3",
+    "module": 6,
+    "type": "audio"
+  },
+  {
     "title": "Aerospace Dimensions — Cyber Security (Module 7)",
     "file": "AD7.pdf",
     "module": 7
+  },
+  {
+    "title": "Aerospace Dimensions — Cyber Security (Module 7) — Audiobook",
+    "file": "AD7.mp3",
+    "module": 7,
+    "type": "audio"
   }
 ]
