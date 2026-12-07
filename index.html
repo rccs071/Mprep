@@ -208,40 +208,19 @@ html[data-theme=eservices] .box{overflow:hidden}
   .audio-controls{grid-template-columns:minmax(0,1fr)}
 }
 
-/* Mitchell Prep home-screen aerospace backdrop */
-#home{
-  position:relative;
-  isolation:isolate;
-  overflow:hidden;
-  padding:clamp(.65rem,2vw,1.25rem);
-  margin:0 0 1rem;
-  border-radius:20px;
-  background:
-    radial-gradient(1.5px 1.5px at 12% 16%,rgba(255,255,255,.9) 98%,transparent 100%),
-    radial-gradient(1px 1px at 28% 34%,rgba(255,255,255,.75) 98%,transparent 100%),
-    radial-gradient(2px 2px at 76% 13%,rgba(255,255,255,.85) 98%,transparent 100%),
-    radial-gradient(1px 1px at 88% 39%,rgba(255,255,255,.8) 98%,transparent 100%),
-    radial-gradient(1.5px 1.5px at 56% 23%,rgba(255,255,255,.65) 98%,transparent 100%),
-    radial-gradient(ellipse at 85% 5%,rgba(255,151,56,.32),transparent 35%),
-    linear-gradient(155deg,#071a33 0%,#123b61 47%,#285d7d 72%,#e9f2f7 100%);
+/* Mitchell Prep aerospace backdrop — decorative only; keeps all existing screens and track logic intact */
+body{
+  background-color:#071a32;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255,255,255,.75) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 78% 26%, rgba(255,255,255,.55) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 42% 72%, rgba(255,255,255,.45) 0 1px, transparent 1.8px),
+    radial-gradient(ellipse at 85% 12%, rgba(233,120,0,.24), transparent 38%),
+    radial-gradient(ellipse at 8% 82%, rgba(41,111,173,.34), transparent 42%),
+    linear-gradient(145deg,#071a32 0%,#102d4b 48%,#07172d 100%);
+  background-attachment:fixed;
 }
-#home::before{
-  content:"";
-  position:absolute;
-  z-index:-1;
-  width: min(78vw,620px);
-  height:min(78vw,620px);
-  right:-24%;
-  top:-30%;
-  border:1px solid rgba(255,255,255,.16);
-  border-radius:50%;
-  box-shadow:0 0 0 34px rgba(255,255,255,.035),0 0 0 82px rgba(255,255,255,.025),0 0 0 142px rgba(255,255,255,.02);
-  pointer-events:none;
-}
-#home > .box, #home > .tiles, #home > p{position:relative;z-index:1}
-#home > .box{box-shadow:0 8px 24px rgba(3,18,35,.13)}
-#home .go{box-shadow:0 7px 20px rgba(3,18,35,.14)}
-@media(max-width:600px){#home{padding:.55rem;border-radius:15px}}
+main{position:relative}
 </style>
 </head>
 <body>
@@ -265,6 +244,20 @@ html[data-theme=eservices] .box{overflow:hidden}
   <input type="password" id="pwi" autocomplete="off" aria-label="Staff password">
   <p class="badtxt" id="pwe"></p>
   <button class="b" id="pwok">Unlock</button><button class="b alt" id="pwx">Cancel</button>
+</dialog>
+<dialog id="mpWelcome" aria-labelledby="mpWelcomeTitle">
+  <h2 id="mpWelcomeTitle">Welcome to Mitchell Prep</h2>
+  <p>Study data sharing is temporarily unavailable while the squadron database is being prepared.</p>
+  <p>You can continue without entering any personal information. Sharing can be added later.</p>
+  <button class="b" id="mpWelcomeContinue">Continue without sharing</button>
+</dialog>
+<dialog id="mpTracks" aria-labelledby="mpTracksTitle">
+  <h2 id="mpTracksTitle">Choose your Mitchell Award study track</h2>
+  <p>Select which part of the Mitchell Award you want to study.</p>
+  <div class="row" style="gap:.7rem;flex-wrap:wrap">
+    <button class="b" id="mpLeadershipTrack">Leadership</button>
+    <button class="b" id="mpAerospaceTrack">Aerospace</button>
+  </div>
 </dialog>
 <main>
 
@@ -394,10 +387,26 @@ async function init(){
   try{const r=await fetch('book.json',{cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j))bookRemote=j.filter(x=>x&&x.title&&x.file);}}catch(e){}
   const lb=lsGet('mp-book',null);
   if(Array.isArray(lb)){book=lb;hasLocalBook=true;}else book=bookRemote||[];
-  // Cloud sync intentionally disabled until a separate Mitchell Prep Supabase project is configured.
+  // Cloud sync remains disabled until the separate Mitchell Prep project is ready.
   show('home');
-
+  if(localStorage.getItem('mp-welcome-v1')!=='true') $('#mpWelcome').showModal();
+  else if(!localStorage.getItem('mp-study-track')) $('#mpTracks').showModal();
 }
+$('#mpWelcomeContinue').onclick=()=>{
+  localStorage.setItem('mp-welcome-v1','true');
+  $('#mpWelcome').close();
+  $('#mpTracks').showModal();
+};
+$('#mpTracks').addEventListener('cancel',e=>e.preventDefault());
+$('#mpLeadershipTrack').onclick=()=>{
+  localStorage.setItem('mp-study-track','leadership');
+  location.href='leadership.html';
+};
+$('#mpAerospaceTrack').onclick=()=>{
+  localStorage.setItem('mp-study-track','aerospace');
+  $('#mpTracks').close();
+  show('home');
+};
 function save(){try{localStorage.setItem('mp-deck',JSON.stringify(deck))}catch(e){}hasLocal=true;drawList();}
 function drawSync(){
   const el=$('#sync');if(!el)return;
@@ -702,7 +711,7 @@ function setLMode(m){lsSet('mp-lmode',m);startLearn();}
 function modeBar(){
   const m=lmode();
   return '<div class="chips" role="group" aria-label="Study mode">'+[['memorize','Memorize'],['cram','Cram']].map(p=>'<button class="chip'+(m===p[0]?' on':'')+'" aria-pressed="'+(m===p[0])+'" onclick="setLMode(\''+p[0]+'\')">'+p[1]+'</button>').join('')+'</div>'+
-    '<p class="sub">'+(m==='cram'?'<b>Cram:</b> a quick one-sitting review. Multiple choice only. Questions you miss come back until you get every one right. Nothing is saved.':'<b>Memorize:</b> learn it for good in groups of 10 new questions. Typing questions from earlier groups are mixed in with new multiple-choice questions. Your progress is saved on this device.')+'</p>';
+    '<p class="sub">'+(m==='cram'?'<b>Cram:</b> a quick one-sitting review. Multiple choice only. Questions you miss come back until you get every one right. Nothing is saved.':'<b>Memorize:</b> learn it for good in groups of 10 new questions. Only questions you answer correctly as multiple choice move into typing practice in later groups, mixed with new multiple-choice questions. Your progress is saved on this device.')+'</p>';
 }
 /* cram: one sitting, multiple choice only, misses come back soon until every card is cleared */
 let C=null;
@@ -773,14 +782,14 @@ function nextRound(){
 }
 function ask(){
   const idx=L.round[L.i],c=deck[idx];L.res=null;L.prev=null;
-  if(L.m[idx]===0){
+  if(L.m[idx]!==1){
     const others=(c.w&&c.w.length?shuf(c.w):shuf([...new Set(deck.filter((_,j)=>j!==idx).map(x=>x.a).filter(a=>a!==c.a))])).slice(0,3);
     L.cur={mode:'mc',opts:shuf([c.a,...others])};
   }else L.cur={mode:'type'};
   drawLearn();
 }
 function applyResult(idx,ok){
-  if(L.m[idx]===0){ if(ok)L.m[idx]=1; }
+  if(L.m[idx]!==1){ if(ok)L.m[idx]=1; }
   else{
     if(ok){L.m[idx]=2;L.tw[idx]=0;}
     else{L.tw[idx]++;if(L.tw[idx]>=2){L.m[idx]=0;L.tw[idx]=0;}}
