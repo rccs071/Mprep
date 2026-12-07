@@ -1,0 +1,772 @@
+[
+  {
+    "q": "What are the four forces acting on an airplane in flight?",
+    "a": "Lift, weight, thrust, and drag",
+    "w": [
+      "Lift, gravity, speed, and pressure",
+      "Thrust, momentum, friction, and buoyancy",
+      "Weight, lift, acceleration, and torque"
+    ],
+    "e": "Lift opposes weight; thrust opposes drag.",
+    "ch": 1
+  },
+  {
+    "q": "Which force opposes an airplane's forward motion through the air?",
+    "a": "Drag",
+    "w": [
+      "Lift",
+      "Thrust",
+      "Weight"
+    ],
+    "e": "Drag is aerodynamic resistance.",
+    "ch": 1
+  },
+  {
+    "q": "Which force is produced by the aircraft's engines or propeller to move it forward?",
+    "a": "Thrust",
+    "w": [
+      "Lift",
+      "Weight",
+      "Drag"
+    ],
+    "e": "Thrust propels the aircraft forward.",
+    "ch": 1
+  },
+  {
+    "q": "What is the primary function of an airplane's wings?",
+    "a": "To produce lift",
+    "w": [
+      "To produce thrust",
+      "To steer on the ground",
+      "To reduce the aircraft's weight"
+    ],
+    "e": "The wings generate lift as air flows around them.",
+    "ch": 1
+  },
+  {
+    "q": "Which control surface primarily controls roll?",
+    "a": "Ailerons",
+    "w": [
+      "Elevator",
+      "Rudder",
+      "Flaps"
+    ],
+    "e": "Ailerons move oppositely to raise one wing and lower the other.",
+    "ch": 1
+  },
+  {
+    "q": "Which control surface primarily controls pitch?",
+    "a": "Elevator",
+    "w": [
+      "Ailerons",
+      "Rudder",
+      "Spoilers"
+    ],
+    "e": "The elevator changes the aircraft's nose-up or nose-down attitude.",
+    "ch": 1
+  },
+  {
+    "q": "Which control surface primarily controls yaw?",
+    "a": "Rudder",
+    "w": [
+      "Elevator",
+      "Ailerons",
+      "Flaps"
+    ],
+    "e": "The rudder moves the nose left or right around the vertical axis.",
+    "ch": 1
+  },
+  {
+    "q": "What does Bernoulli's principle describe?",
+    "a": "A relationship between fluid speed and pressure",
+    "w": [
+      "How gravity changes with altitude",
+      "How engines burn fuel",
+      "How metal expands when heated"
+    ],
+    "e": "In a simplified airflow model, faster-moving air is associated with lower static pressure.",
+    "ch": 1
+  },
+  {
+    "q": "What does Newton's third law state?",
+    "a": "For every action, there is an equal and opposite reaction",
+    "w": [
+      "An object remains at rest unless acted on by a force",
+      "Force equals mass times acceleration",
+      "Energy cannot be created or destroyed"
+    ],
+    "e": "This principle helps explain thrust and lift.",
+    "ch": 1
+  },
+  {
+    "q": "Why do gliders have long, slender wings?",
+    "a": "To reduce drag and improve lift-to-drag efficiency",
+    "w": [
+      "To carry more fuel",
+      "To make them accelerate faster",
+      "To eliminate the need for lift"
+    ],
+    "e": "Long, slender wings help gliders remain aloft efficiently.",
+    "ch": 1
+  },
+  {
+    "q": "What is the purpose of an aircraft's landing gear?",
+    "a": "To support the aircraft on the ground during taxi, takeoff, and landing",
+    "w": [
+      "To control pitch",
+      "To generate lift",
+      "To provide cabin pressurization"
+    ],
+    "e": "Landing gear supports ground operations and absorbs landing loads.",
+    "ch": 2
+  },
+  {
+    "q": "Which instrument indicates the aircraft's altitude above sea level when set to local pressure?",
+    "a": "Altimeter",
+    "w": [
+      "Airspeed indicator",
+      "Heading indicator",
+      "Turn coordinator"
+    ],
+    "e": "The altimeter uses air pressure to indicate altitude.",
+    "ch": 2
+  },
+  {
+    "q": "What does the airspeed indicator measure?",
+    "a": "The aircraft's speed through the surrounding air",
+    "w": [
+      "Its height above the ground",
+      "Its distance from the airport",
+      "Its engine temperature"
+    ],
+    "e": "The airspeed indicator uses pitot-static pressure.",
+    "ch": 2
+  },
+  {
+    "q": "What is the purpose of an aircraft's rudder pedals?",
+    "a": "To control the rudder and yaw",
+    "w": [
+      "To control the ailerons",
+      "To raise the landing gear",
+      "To adjust engine mixture"
+    ],
+    "e": "Rudder pedals move the rudder left or right.",
+    "ch": 2
+  },
+  {
+    "q": "What is a primary function of an aircraft's flaps?",
+    "a": "Increase lift and drag, especially at lower speeds",
+    "w": [
+      "Increase fuel capacity",
+      "Control yaw",
+      "Reduce the wing area"
+    ],
+    "e": "Flaps change wing shape to improve low-speed performance.",
+    "ch": 2
+  },
+  {
+    "q": "What does ATC stand for?",
+    "a": "Air Traffic Control",
+    "w": [
+      "Aircraft Tracking Center",
+      "Aviation Transport Command",
+      "Air Terminal Coordination"
+    ],
+    "e": "ATC helps maintain safe and orderly aircraft movement.",
+    "ch": 2
+  },
+  {
+    "q": "What is a runway used for?",
+    "a": "Aircraft takeoffs and landings",
+    "w": [
+      "Aircraft parking only",
+      "Helicopter maintenance only",
+      "Fuel storage"
+    ],
+    "e": "Runways provide the surface for takeoff and landing.",
+    "ch": 2
+  },
+  {
+    "q": "What does a windsock show?",
+    "a": "Wind direction and an approximate indication of wind speed",
+    "w": [
+      "Cloud ceiling",
+      "Runway length",
+      "Air temperature"
+    ],
+    "e": "The windsock points downwind, so wind comes from the opposite direction.",
+    "ch": 2
+  },
+  {
+    "q": "What is the purpose of an aircraft's alternator or generator?",
+    "a": "To supply electrical power and recharge the battery",
+    "w": [
+      "To pressurize the cabin",
+      "To produce lift",
+      "To steer the nose wheel"
+    ],
+    "e": "It supplies electrical energy while the engine operates.",
+    "ch": 2
+  },
+  {
+    "q": "What is the purpose of an aircraft's propeller?",
+    "a": "To convert engine power into thrust",
+    "w": [
+      "To control pitch directly",
+      "To measure airspeed",
+      "To generate electrical power only"
+    ],
+    "e": "A propeller accelerates air rearward, producing forward thrust.",
+    "ch": 2
+  },
+  {
+    "q": "Which layer of the atmosphere contains most weather phenomena?",
+    "a": "Troposphere",
+    "w": [
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "e": "Most clouds and weather occur in the troposphere.",
+    "ch": 3
+  },
+  {
+    "q": "What generally happens to air pressure as altitude increases?",
+    "a": "It decreases",
+    "w": [
+      "It increases",
+      "It stays constant",
+      "It becomes unrelated to altitude"
+    ],
+    "e": "There is less air above you at higher altitudes.",
+    "ch": 3
+  },
+  {
+    "q": "What is convection?",
+    "a": "Heat transfer through the movement of a fluid such as air",
+    "w": [
+      "Heat transfer only through direct contact",
+      "Reflection of sunlight",
+      "The formation of ice crystals"
+    ],
+    "e": "Warm air tends to rise and cooler air tends to sink.",
+    "ch": 3
+  },
+  {
+    "q": "What is a common cause of turbulence?",
+    "a": "Irregular air movement, including wind shear and convection",
+    "w": [
+      "A perfectly uniform airflow",
+      "The absence of wind",
+      "Low humidity alone"
+    ],
+    "e": "Turbulence is caused by disturbed or changing airflow.",
+    "ch": 3
+  },
+  {
+    "q": "What does a cold front form when?",
+    "a": "A colder air mass advances and replaces warmer air",
+    "w": [
+      "Warm air advances over colder air",
+      "Two air masses stop moving",
+      "A high-pressure system disappears"
+    ],
+    "e": "Cold, dense air pushes beneath warmer air.",
+    "ch": 3
+  },
+  {
+    "q": "What is humidity?",
+    "a": "The amount of water vapor in the air",
+    "w": [
+      "The amount of oxygen in the air",
+      "The speed of the wind",
+      "The weight of clouds"
+    ],
+    "e": "Humidity describes atmospheric water vapor.",
+    "ch": 3
+  },
+  {
+    "q": "What is the primary energy source that drives Earth's weather?",
+    "a": "The Sun",
+    "w": [
+      "The Moon",
+      "Earth's magnetic field",
+      "Ocean tides"
+    ],
+    "e": "Uneven solar heating drives many atmospheric motions.",
+    "ch": 3
+  },
+  {
+    "q": "What is wind?",
+    "a": "Air moving from areas of higher pressure toward lower pressure",
+    "w": [
+      "Air moving only upward",
+      "Water vapor changing into liquid",
+      "The rotation of Earth"
+    ],
+    "e": "Pressure differences drive wind, modified by other effects.",
+    "ch": 3
+  },
+  {
+    "q": "What is a thunderstorm commonly associated with?",
+    "a": "Cumulonimbus clouds",
+    "w": [
+      "Cirrus clouds",
+      "Stratus clouds",
+      "Fog"
+    ],
+    "e": "Cumulonimbus clouds can produce lightning, heavy rain, and severe turbulence.",
+    "ch": 3
+  },
+  {
+    "q": "Why is wind shear hazardous to aircraft?",
+    "a": "It can cause rapid changes in airspeed and performance",
+    "w": [
+      "It permanently changes the aircraft's weight",
+      "It stops the altimeter",
+      "It removes oxygen from the cabin"
+    ],
+    "e": "Sudden wind changes can be especially dangerous near takeoff and landing.",
+    "ch": 3
+  },
+  {
+    "q": "What principle allows a rocket to move in a vacuum?",
+    "a": "It expels mass in one direction and gains momentum in the opposite direction",
+    "w": [
+      "It pushes against the surrounding air",
+      "It uses wings to create lift",
+      "It relies on Earth's magnetic field"
+    ],
+    "e": "A rocket carries its own propellant and does not need air to push against.",
+    "ch": 4
+  },
+  {
+    "q": "What does a rocket engine expel to produce thrust?",
+    "a": "High-speed exhaust gases",
+    "w": [
+      "Outside air only",
+      "Water vapor from the atmosphere",
+      "Magnetic particles"
+    ],
+    "e": "The exhaust carries momentum in the direction opposite the rocket's motion.",
+    "ch": 4
+  },
+  {
+    "q": "What is the purpose of a rocket's payload section?",
+    "a": "To carry the mission's cargo or equipment",
+    "w": [
+      "To store launch tower fuel",
+      "To steer the launch vehicle on the ground",
+      "To create atmospheric oxygen"
+    ],
+    "e": "The payload is what the rocket is intended to deliver or operate.",
+    "ch": 4
+  },
+  {
+    "q": "What is a multistage rocket?",
+    "a": "A rocket that discards spent stages to reduce mass",
+    "w": [
+      "A rocket with multiple wings",
+      "A rocket powered only by solar panels",
+      "A rocket that launches several times without refueling"
+    ],
+    "e": "Discarding empty stages improves efficiency.",
+    "ch": 4
+  },
+  {
+    "q": "What is the difference between solid and liquid rocket propellants?",
+    "a": "Solid propellant is stored as a solid mixture; liquid propellants are stored separately as liquids",
+    "w": [
+      "Solid propellant needs no ignition",
+      "Liquid propellant cannot produce thrust",
+      "They are identical in storage and operation"
+    ],
+    "e": "The propellant type affects storage, control, and engine design.",
+    "ch": 4
+  },
+  {
+    "q": "What is escape velocity?",
+    "a": "The minimum speed needed to escape a body's gravitational field without further propulsion",
+    "w": [
+      "The speed needed to break the sound barrier",
+      "The speed of a satellite in low orbit",
+      "The maximum speed of an aircraft"
+    ],
+    "e": "Escape velocity depends on the body's gravity and distance from its center.",
+    "ch": 4
+  },
+  {
+    "q": "What is a launch vehicle?",
+    "a": "A rocket designed to carry a payload into space",
+    "w": [
+      "A ground vehicle that transports astronauts to training",
+      "An aircraft used only for weather research",
+      "A satellite communication antenna"
+    ],
+    "e": "Launch vehicles deliver payloads to their intended trajectories.",
+    "ch": 4
+  },
+  {
+    "q": "Why are rockets streamlined?",
+    "a": "To reduce aerodynamic drag while traveling through the atmosphere",
+    "w": [
+      "To create buoyancy",
+      "To increase the rocket's weight",
+      "To eliminate the need for propulsion"
+    ],
+    "e": "Streamlining reduces resistance during atmospheric flight.",
+    "ch": 4
+  },
+  {
+    "q": "What is the purpose of rocket fins during atmospheric flight?",
+    "a": "To help stabilize the rocket",
+    "w": [
+      "To generate electrical power",
+      "To store oxidizer",
+      "To increase payload capacity"
+    ],
+    "e": "Fins help keep a model or rocket pointed in a stable direction.",
+    "ch": 4
+  },
+  {
+    "q": "Why must a rocket carry an oxidizer?",
+    "a": "Space does not provide atmospheric oxygen for combustion",
+    "w": [
+      "Fuel cannot burn at high temperatures",
+      "Gravity prevents oxygen from entering the engine",
+      "Oxidizer is used only for cooling"
+    ],
+    "e": "Rocket propellants bring both fuel and oxidizer when needed.",
+    "ch": 4
+  },
+  {
+    "q": "What is the main reason astronauts and objects appear weightless in orbit?",
+    "a": "They are in continuous free fall around Earth",
+    "w": [
+      "There is no gravity in space",
+      "Earth's atmosphere supports them",
+      "The spacecraft cancels gravity with engines"
+    ],
+    "e": "Gravity still acts in orbit; the spacecraft and occupants fall together.",
+    "ch": 5
+  },
+  {
+    "q": "What causes the seasons on Earth?",
+    "a": "Earth's axial tilt as it orbits the Sun",
+    "w": [
+      "Earth's changing distance from the Sun alone",
+      "The Moon's orbit",
+      "Changes in the Sun's rotation"
+    ],
+    "e": "The tilt changes the angle and duration of sunlight in each hemisphere.",
+    "ch": 5
+  },
+  {
+    "q": "What is a light-year?",
+    "a": "The distance light travels in one year",
+    "w": [
+      "The time it takes Earth to orbit the Sun",
+      "The age of a star",
+      "The distance from Earth to the Moon"
+    ],
+    "e": "A light-year is a unit of distance, not time.",
+    "ch": 5
+  },
+  {
+    "q": "What is an eclipse?",
+    "a": "An event in which one celestial body blocks light from another or enters its shadow",
+    "w": [
+      "A planet changing its orbit",
+      "A star exploding",
+      "A comet entering the atmosphere"
+    ],
+    "e": "Eclipses occur when the Sun, Earth, and Moon align appropriately.",
+    "ch": 5
+  },
+  {
+    "q": "What is the asteroid belt?",
+    "a": "A region of many asteroids orbiting the Sun, mainly between Mars and Jupiter",
+    "w": [
+      "A ring around Earth",
+      "A cloud beyond the Milky Way",
+      "A region between Earth and the Moon"
+    ],
+    "e": "Most known main-belt asteroids orbit between Mars and Jupiter.",
+    "ch": 5
+  },
+  {
+    "q": "What is a comet primarily made of?",
+    "a": "Ice, dust, and rocky material",
+    "w": [
+      "Liquid iron only",
+      "Pure hydrogen gas",
+      "Solid carbon dioxide only"
+    ],
+    "e": "Comets contain volatile ices mixed with dust and rock.",
+    "ch": 5
+  },
+  {
+    "q": "What is the Sun?",
+    "a": "A star",
+    "w": [
+      "A planet",
+      "A moon",
+      "A comet"
+    ],
+    "e": "The Sun produces energy through nuclear fusion.",
+    "ch": 5
+  },
+  {
+    "q": "What is a galaxy?",
+    "a": "A large system of stars, gas, dust, and dark matter held together by gravity",
+    "w": [
+      "A single star and its planets",
+      "A group of moons orbiting a planet",
+      "A cloud in Earth's atmosphere"
+    ],
+    "e": "Galaxies contain vast numbers of stars and other matter.",
+    "ch": 5
+  },
+  {
+    "q": "Why does the Moon have phases?",
+    "a": "We see different portions of its sunlit half as it orbits Earth",
+    "w": [
+      "Earth's shadow covers it every night",
+      "The Moon changes shape",
+      "Clouds cover different parts of it"
+    ],
+    "e": "The Moon's phase depends on the relative positions of the Sun, Earth, and Moon.",
+    "ch": 5
+  },
+  {
+    "q": "What is the solar system?",
+    "a": "The Sun and the objects gravitationally bound to it",
+    "w": [
+      "Only the eight planets",
+      "All stars in the Milky Way",
+      "Earth and its natural satellite"
+    ],
+    "e": "The solar system includes planets, dwarf planets, moons, asteroids, comets, and other objects.",
+    "ch": 5
+  },
+  {
+    "q": "What is the primary function of a satellite's solar panels?",
+    "a": "Convert sunlight into electrical energy",
+    "w": [
+      "Provide propulsion by reflecting sunlight in all missions",
+      "Measure altitude",
+      "Protect the spacecraft from micrometeoroids"
+    ],
+    "e": "Solar arrays supply electrical power to spacecraft systems.",
+    "ch": 6
+  },
+  {
+    "q": "What is telemetry?",
+    "a": "The collection and transmission of spacecraft data to operators",
+    "w": [
+      "A method of launching rockets",
+      "A type of space suit",
+      "A system for producing oxygen"
+    ],
+    "e": "Telemetry lets ground controllers monitor spacecraft health and performance.",
+    "ch": 6
+  },
+  {
+    "q": "What is the purpose of a spacecraft's heat shield during atmospheric reentry?",
+    "a": "Protect it from intense heating",
+    "w": [
+      "Increase its speed",
+      "Generate radio signals",
+      "Create artificial gravity"
+    ],
+    "e": "Atmospheric friction and compression heat the vehicle during reentry.",
+    "ch": 6
+  },
+  {
+    "q": "What is the International Space Station?",
+    "a": "A crewed laboratory and spacecraft in low Earth orbit",
+    "w": [
+      "A telescope on the Moon",
+      "A launch facility in orbit",
+      "An unmanned probe beyond Neptune"
+    ],
+    "e": "The ISS supports research and international cooperation in orbit.",
+    "ch": 6
+  },
+  {
+    "q": "What is a space probe?",
+    "a": "An uncrewed spacecraft sent to explore space or another celestial body",
+    "w": [
+      "A crewed aircraft",
+      "A ground-based radio tower",
+      "A type of rocket fuel"
+    ],
+    "e": "Probes collect scientific data without carrying a human crew.",
+    "ch": 6
+  },
+  {
+    "q": "What is the purpose of a spacecraft's attitude-control system?",
+    "a": "Orient the spacecraft in the desired direction",
+    "w": [
+      "Increase its mass",
+      "Create oxygen",
+      "Change the laws of orbital motion"
+    ],
+    "e": "Attitude control points instruments, antennas, or engines as needed.",
+    "ch": 6
+  },
+  {
+    "q": "Why do spacecraft use insulation and thermal-control systems?",
+    "a": "To manage extreme temperature changes in space",
+    "w": [
+      "To create gravity",
+      "To block all radio signals",
+      "To eliminate the need for electrical power"
+    ],
+    "e": "Spacecraft must keep equipment within allowable temperature ranges.",
+    "ch": 6
+  },
+  {
+    "q": "What is a geostationary satellite?",
+    "a": "A satellite that orbits above the equator with a period matching Earth's rotation",
+    "w": [
+      "A satellite that remains fixed over the North Pole",
+      "A satellite that does not orbit",
+      "A satellite that circles Earth once per day at any inclination"
+    ],
+    "e": "Its orbit makes it appear nearly stationary over one point on the equator.",
+    "ch": 6
+  },
+  {
+    "q": "What is the purpose of a spacecraft antenna?",
+    "a": "To send and receive communications and data",
+    "w": [
+      "To generate thrust",
+      "To collect liquid water",
+      "To provide landing support"
+    ],
+    "e": "Antennas connect spacecraft with ground stations and other systems.",
+    "ch": 6
+  },
+  {
+    "q": "What is an unmanned aerial or space vehicle?",
+    "a": "A vehicle that operates without a person aboard",
+    "w": [
+      "A vehicle that cannot be controlled",
+      "A vehicle that uses no energy",
+      "A vehicle that must remain on the ground"
+    ],
+    "e": "Uncrewed vehicles can be remotely operated or autonomous.",
+    "ch": 6
+  },
+  {
+    "q": "What is cybersecurity?",
+    "a": "The practice of protecting systems, networks, and data from digital attacks or unauthorized access",
+    "w": [
+      "The study of aircraft navigation only",
+      "The physical security of airport fences only",
+      "The process of designing computer hardware"
+    ],
+    "e": "Cybersecurity protects confidentiality, integrity, and availability of information.",
+    "ch": 7
+  },
+  {
+    "q": "What is a strong password practice?",
+    "a": "Use a long, unique password for each account",
+    "w": [
+      "Reuse one short password everywhere",
+      "Use your name and birth year",
+      "Share passwords with teammates"
+    ],
+    "e": "Unique passwords limit damage if one account is compromised.",
+    "ch": 7
+  },
+  {
+    "q": "What is phishing?",
+    "a": "A deceptive attempt to trick someone into revealing information or clicking a malicious link",
+    "w": [
+      "A method of encrypting files",
+      "A type of computer backup",
+      "A routine software update"
+    ],
+    "e": "Phishing often uses fake messages or websites to steal credentials or deliver malware.",
+    "ch": 7
+  },
+  {
+    "q": "What should you do with a suspicious email attachment?",
+    "a": "Do not open it; report it through the proper channel",
+    "w": [
+      "Open it to see what it contains",
+      "Forward it to friends",
+      "Disable antivirus and inspect it"
+    ],
+    "e": "Unexpected attachments can contain malware.",
+    "ch": 7
+  },
+  {
+    "q": "What does multi-factor authentication do?",
+    "a": "Requires two or more different forms of verification",
+    "w": [
+      "Makes a password shorter",
+      "Removes the need for account security",
+      "Automatically encrypts every file"
+    ],
+    "e": "A second factor makes stolen passwords less useful to attackers.",
+    "ch": 7
+  },
+  {
+    "q": "Why are software updates important for security?",
+    "a": "They often fix known vulnerabilities",
+    "w": [
+      "They always make passwords unnecessary",
+      "They prevent every possible cyberattack",
+      "They replace the need for backups"
+    ],
+    "e": "Updates frequently include security patches.",
+    "ch": 7
+  },
+  {
+    "q": "What is malware?",
+    "a": "Software designed to harm, disrupt, or gain unauthorized access to systems",
+    "w": [
+      "Any software that connects to the internet",
+      "A legitimate operating system update",
+      "A secure password manager"
+    ],
+    "e": "Viruses, worms, ransomware, and spyware are examples of malware.",
+    "ch": 7
+  },
+  {
+    "q": "What is ransomware?",
+    "a": "Malware that blocks access to data or systems, often demanding payment",
+    "w": [
+      "A tool for encrypting routine backups",
+      "A type of firewall",
+      "A method of verifying identity"
+    ],
+    "e": "Ransomware commonly encrypts files or locks systems.",
+    "ch": 7
+  },
+  {
+    "q": "What is the safest response if you suspect an account has been compromised?",
+    "a": "Report it promptly and follow the organization's incident-response steps",
+    "w": [
+      "Ignore it unless money is lost",
+      "Delete all security alerts",
+      "Post the details publicly"
+    ],
+    "e": "Prompt reporting helps contain an incident and protect other accounts.",
+    "ch": 7
+  },
+  {
+    "q": "What is a backup?",
+    "a": "A separate copy of data that can be used to restore it",
+    "w": [
+      "A second password",
+      "A type of computer virus",
+      "A way to bypass authentication"
+    ],
+    "e": "Backups help recover from data loss, hardware failure, or ransomware.",
+    "ch": 7
+  }
+]
