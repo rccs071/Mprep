@@ -477,7 +477,7 @@ $('#mpShareSubmit').onclick=async()=>{
     const result=await createSyncProfile(first,last,capid);
     localStorage.setItem('mp-welcome-v3','true');
     await saveCloudProgress();
-    alert('Your Mitchell Prep sync code is: '+result.sync_code+'\\n\\nIt has been saved on this device. Write it down if you may need to restore this profile on another device. This code is only for Mitchell Prep.');
+    alert('Your Mitchell Prep sync code is: '+result.sync_code+'\\n\\nIt has been saved on this device and will not be displayed again. This code is only for Mitchell Prep.');
     $('#mpWelcome').close();openDialogSafely($('#mpTracks'));
   }catch(e){$('#mpShareError').textContent=e.message||'Could not create profile.';}
   finally{btn.disabled=false;}
