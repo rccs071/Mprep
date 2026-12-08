@@ -768,5 +768,775 @@
     ],
     "e": "Backups help recover from data loss, hardware failure, or ransomware.",
     "ch": 7
+  },
+  {
+    "q": "What is the angle of attack?",
+    "a": "The angle between an airfoil's chord line and the relative wind",
+    "w": [
+      "The angle between the wings and the horizon",
+      "The angle between the aircraft's nose and its flight path",
+      "The angle between the propeller and engine"
+    ],
+    "e": "Angle of attack describes how the wing meets the oncoming airflow; it is not the same as pitch attitude.",
+    "ch": 1
+  },
+  {
+    "q": "What happens when a wing exceeds its critical angle of attack?",
+    "a": "The airflow separates significantly and the wing stalls",
+    "w": [
+      "The aircraft automatically accelerates",
+      "Lift increases without limit",
+      "The aircraft enters orbit"
+    ],
+    "e": "A stall is caused by exceeding the critical angle of attack, not simply by flying too slowly.",
+    "ch": 1
+  },
+  {
+    "q": "What is an airfoil?",
+    "a": "A shape designed to produce a useful aerodynamic force as air flows around it",
+    "w": [
+      "A type of aircraft engine",
+      "A device used only to measure wind",
+      "A material used in landing gear"
+    ],
+    "e": "Wings and propeller blades use airfoil shapes to interact with airflow.",
+    "ch": 1
+  },
+  {
+    "q": "What is the chord line of a wing?",
+    "a": "An imaginary straight line from the leading edge to the trailing edge",
+    "w": [
+      "A line from wingtip to wingtip",
+      "The path the aircraft follows",
+      "The centerline of the fuselage"
+    ],
+    "e": "The chord line provides a reference for describing an airfoil and its angle of attack.",
+    "ch": 1
+  },
+  {
+    "q": "What is induced drag most closely associated with?",
+    "a": "The production of lift by a finite wing",
+    "w": [
+      "The friction of air against the fuselage only",
+      "The landing gear while retracted",
+      "The aircraft's electrical system"
+    ],
+    "e": "Lift-related pressure differences create wingtip vortices and induced drag.",
+    "ch": 1
+  },
+  {
+    "q": "Why do wingtip vortices form?",
+    "a": "Higher-pressure air beneath the wing flows toward lower-pressure air above it around the wingtips",
+    "w": [
+      "The engines rotate the air around the fuselage",
+      "The rudder pushes air over the wings",
+      "The aircraft's weight pulls air downward"
+    ],
+    "e": "The pressure difference around a finite wing produces swirling wake vortices.",
+    "ch": 1
+  },
+  {
+    "q": "What is the purpose of a horizontal stabilizer?",
+    "a": "To contribute to longitudinal stability and pitch control",
+    "w": [
+      "To control roll",
+      "To provide engine thrust",
+      "To support the aircraft while parked"
+    ],
+    "e": "The horizontal tail helps manage pitching moments and longitudinal stability.",
+    "ch": 1
+  },
+  {
+    "q": "What is the purpose of a vertical stabilizer?",
+    "a": "To help provide directional stability",
+    "w": [
+      "To increase lift during takeoff",
+      "To control the aircraft's roll",
+      "To reduce the aircraft's weight"
+    ],
+    "e": "The vertical tail helps the aircraft resist unwanted yaw.",
+    "ch": 1
+  },
+  {
+    "q": "What does a swept wing generally help reduce at high speeds?",
+    "a": "The effects of compressibility and drag rise",
+    "w": [
+      "The need for lift",
+      "The aircraft's weight",
+      "The force of gravity"
+    ],
+    "e": "Wing sweep delays important compressibility effects as aircraft speed approaches the transonic range.",
+    "ch": 1
+  },
+  {
+    "q": "What is a stall warning system designed to do?",
+    "a": "Alert the pilot that the wing is approaching a stall",
+    "w": [
+      "Automatically land the aircraft",
+      "Measure fuel quantity",
+      "Prevent all turbulence"
+    ],
+    "e": "A warning gives the pilot time to respond before or as the stall develops.",
+    "ch": 1
+  },
+  {
+    "q": "What does the magnetic compass indicate?",
+    "a": "Direction relative to magnetic north",
+    "w": [
+      "Altitude above sea level",
+      "Rate of climb",
+      "Engine revolutions per minute"
+    ],
+    "e": "A magnetic compass aligns with Earth's magnetic field and indicates magnetic heading.",
+    "ch": 2
+  },
+  {
+    "q": "What does the attitude indicator display?",
+    "a": "The aircraft's pitch and bank relative to the horizon",
+    "w": [
+      "Airspeed and altitude",
+      "Fuel pressure and temperature",
+      "Distance to the nearest airport"
+    ],
+    "e": "The attitude indicator provides a visual reference for the aircraft's orientation.",
+    "ch": 2
+  },
+  {
+    "q": "What does the vertical speed indicator show?",
+    "a": "The rate at which the aircraft is climbing or descending",
+    "w": [
+      "Its groundspeed",
+      "Its heading",
+      "Its fuel remaining"
+    ],
+    "e": "The VSI indicates rate of altitude change, usually in feet per minute.",
+    "ch": 2
+  },
+  {
+    "q": "What is the purpose of the pitot tube?",
+    "a": "To sense total pressure used in determining airspeed",
+    "w": [
+      "To measure outside temperature only",
+      "To provide engine fuel",
+      "To measure magnetic heading"
+    ],
+    "e": "The pitot system senses ram air pressure, which is compared with static pressure.",
+    "ch": 2
+  },
+  {
+    "q": "What is the purpose of the static port?",
+    "a": "To sense ambient atmospheric pressure",
+    "w": [
+      "To measure engine exhaust pressure",
+      "To provide electrical power",
+      "To measure runway friction"
+    ],
+    "e": "Static pressure is used by instruments such as the altimeter, VSI, and airspeed indicator.",
+    "ch": 2
+  },
+  {
+    "q": "What is a checklist used for in aviation?",
+    "a": "To help ensure important actions and configurations are not overlooked",
+    "w": [
+      "To replace pilot training",
+      "To guarantee that equipment never fails",
+      "To eliminate the need for judgment"
+    ],
+    "e": "Checklists support consistent procedures and reduce memory-related omissions.",
+    "ch": 2
+  },
+  {
+    "q": "What is a NOTAM?",
+    "a": "A notice containing information about conditions or changes important to flight operations",
+    "w": [
+      "A routine aircraft maintenance log",
+      "A weather instrument",
+      "A type of flight control"
+    ],
+    "e": "NOTAMs alert pilots to information such as runway closures or navigation outages.",
+    "ch": 2
+  },
+  {
+    "q": "What is the purpose of a transponder?",
+    "a": "To transmit aircraft identification and related information to radar systems",
+    "w": [
+      "To control the landing gear",
+      "To measure wing loading",
+      "To produce lift"
+    ],
+    "e": "A transponder replies to interrogation signals and can provide identification and altitude information.",
+    "ch": 2
+  },
+  {
+    "q": "What is the main purpose of an airport control tower?",
+    "a": "To provide air traffic control services for aircraft operating in its area",
+    "w": [
+      "To perform all aircraft maintenance",
+      "To design flight plans for every pilot",
+      "To store aviation fuel"
+    ],
+    "e": "Tower controllers help coordinate runway use and aircraft movement in controlled airport areas.",
+    "ch": 2
+  },
+  {
+    "q": "Why should pilots obtain a weather briefing before flight?",
+    "a": "To understand conditions and hazards along the planned route and at the destination",
+    "w": [
+      "To guarantee the weather will remain unchanged",
+      "To replace checking aircraft condition",
+      "To avoid using navigation charts"
+    ],
+    "e": "Weather information supports go/no-go decisions and in-flight planning.",
+    "ch": 2
+  },
+  {
+    "q": "What is the difference between weather and climate?",
+    "a": "Weather describes short-term atmospheric conditions; climate describes long-term patterns",
+    "w": [
+      "Weather is measured only at sea; climate only on land",
+      "Climate changes hourly; weather changes over centuries",
+      "They mean exactly the same thing"
+    ],
+    "e": "Climate summarizes typical conditions and variability over long periods.",
+    "ch": 3
+  },
+  {
+    "q": "What is the dew point?",
+    "a": "The temperature to which air must cool for saturation to occur",
+    "w": [
+      "The temperature at which water always freezes",
+      "The highest temperature of the day",
+      "The temperature inside a cloud"
+    ],
+    "e": "When air cools to its dew point, condensation may begin if sufficient nuclei are present.",
+    "ch": 3
+  },
+  {
+    "q": "What is relative humidity?",
+    "a": "The amount of water vapor in the air compared with the maximum it could hold at that temperature",
+    "w": [
+      "The total weight of the atmosphere",
+      "The percentage of oxygen in the air",
+      "The speed at which clouds move"
+    ],
+    "e": "Relative humidity depends on both water vapor content and temperature.",
+    "ch": 3
+  },
+  {
+    "q": "What kind of cloud is commonly associated with steady, widespread precipitation?",
+    "a": "Nimbostratus",
+    "w": [
+      "Cirrus",
+      "Cumulus humilis",
+      "Altocumulus lenticularis"
+    ],
+    "e": "Nimbostratus clouds are layered clouds associated with prolonged precipitation.",
+    "ch": 3
+  },
+  {
+    "q": "What is a warm front?",
+    "a": "The boundary where advancing warm air moves over cooler air",
+    "w": [
+      "A boundary where cold air always replaces warm air rapidly",
+      "A line marking the center of a hurricane",
+      "A region with no temperature difference"
+    ],
+    "e": "Warm air generally rises gradually over the cooler, denser air ahead of the front.",
+    "ch": 3
+  },
+  {
+    "q": "What is an occluded front?",
+    "a": "A front formed when a faster-moving cold front overtakes a warm front",
+    "w": [
+      "A front that forms only over oceans",
+      "A boundary between two equally warm air masses",
+      "A front with no clouds or precipitation"
+    ],
+    "e": "Occlusion lifts the warm air from the surface and often produces complex weather.",
+    "ch": 3
+  },
+  {
+    "q": "Why can fog form near the ground?",
+    "a": "Air near the surface cools to its dew point and water vapor condenses",
+    "w": [
+      "The ground creates oxygen",
+      "Wind always stops at night",
+      "Air pressure becomes zero"
+    ],
+    "e": "Fog is essentially a cloud at or near the surface.",
+    "ch": 3
+  },
+  {
+    "q": "What is atmospheric stability?",
+    "a": "The tendency of air to resist or enhance vertical motion",
+    "w": [
+      "The ability of an aircraft to hold a heading",
+      "The strength of Earth's magnetic field",
+      "The amount of oxygen in a fuel tank"
+    ],
+    "e": "Stable air resists vertical displacement; unstable air tends to continue rising or sinking.",
+    "ch": 3
+  },
+  {
+    "q": "What is wind shear?",
+    "a": "A change in wind speed or direction over a relatively short distance",
+    "w": [
+      "A steady wind from one direction",
+      "A cloud formation over mountains",
+      "The rotation of an aircraft's propeller"
+    ],
+    "e": "Wind shear can be horizontal or vertical and can rapidly change an aircraft's performance.",
+    "ch": 3
+  },
+  {
+    "q": "Why is icing hazardous to aircraft?",
+    "a": "It can add weight and disrupt airflow over lifting surfaces",
+    "w": [
+      "It increases engine efficiency",
+      "It makes instruments more accurate",
+      "It eliminates drag"
+    ],
+    "e": "Ice can alter airfoil shape, increase drag, reduce lift, and interfere with controls or engines.",
+    "ch": 3
+  },
+  {
+    "q": "What is the purpose of a rocket's combustion chamber?",
+    "a": "To burn propellants and produce high-pressure, high-temperature gas",
+    "w": [
+      "To store the payload after launch",
+      "To measure the rocket's altitude",
+      "To deploy parachutes"
+    ],
+    "e": "Combustion creates energetic gases that expand through the nozzle to produce thrust.",
+    "ch": 4
+  },
+  {
+    "q": "What does a rocket nozzle do?",
+    "a": "Accelerates exhaust gases to produce directed thrust",
+    "w": [
+      "Stores liquid propellant",
+      "Separates the rocket stages",
+      "Measures atmospheric pressure"
+    ],
+    "e": "The nozzle converts thermal and pressure energy into exhaust velocity.",
+    "ch": 4
+  },
+  {
+    "q": "What is specific impulse a measure of?",
+    "a": "How effectively a rocket engine uses propellant to produce thrust",
+    "w": [
+      "The total mass of the rocket",
+      "The maximum altitude of a launch tower",
+      "The temperature of the payload"
+    ],
+    "e": "Specific impulse is a measure of propulsion efficiency, commonly expressed in seconds.",
+    "ch": 4
+  },
+  {
+    "q": "Why are liquid rocket engines often capable of being throttled?",
+    "a": "Propellant flow rates can be adjusted during operation",
+    "w": [
+      "Their nozzles change into wings",
+      "They use the atmosphere as fuel",
+      "They do not require an oxidizer"
+    ],
+    "e": "Controlling propellant flow can change thrust, though engine limits and design matter.",
+    "ch": 4
+  },
+  {
+    "q": "What is a solid rocket motor's main operational limitation?",
+    "a": "Once ignited, it generally cannot be shut down or throttled easily",
+    "w": [
+      "It cannot produce thrust in space",
+      "It requires outside air for combustion",
+      "It cannot be stored before launch"
+    ],
+    "e": "Most conventional solid motors burn according to their grain design once ignited.",
+    "ch": 4
+  },
+  {
+    "q": "What is staging intended to accomplish?",
+    "a": "Discard empty structure so the remaining rocket can accelerate more efficiently",
+    "w": [
+      "Increase the rocket's payload weight after burnout",
+      "Reduce the exhaust velocity to zero",
+      "Keep all spent fuel tanks attached"
+    ],
+    "e": "Dropping empty stages reduces mass that no longer contributes to propulsion.",
+    "ch": 4
+  },
+  {
+    "q": "What is the role of a launch pad's hold-down system?",
+    "a": "Keep the rocket secured until the engines reach the required launch conditions",
+    "w": [
+      "Guide the rocket throughout orbit",
+      "Provide the rocket's navigation data",
+      "Recover the payload after landing"
+    ],
+    "e": "Hold-down systems restrain the vehicle until release is commanded.",
+    "ch": 4
+  },
+  {
+    "q": "What is a sounding rocket primarily used for?",
+    "a": "Carrying scientific instruments on a suborbital flight",
+    "w": [
+      "Transporting passengers between airports",
+      "Maintaining geostationary satellites",
+      "Landing astronauts on the Moon"
+    ],
+    "e": "Sounding rockets collect data in the upper atmosphere and near-space environment.",
+    "ch": 4
+  },
+  {
+    "q": "What is the difference between an orbital and a suborbital flight?",
+    "a": "An orbital flight achieves a path around a body; a suborbital flight does not complete an orbit",
+    "w": [
+      "Suborbital flight always travels farther",
+      "Orbital flight occurs only within the atmosphere",
+      "There is no difference"
+    ],
+    "e": "A suborbital vehicle follows a trajectory that returns without entering a sustained orbit.",
+    "ch": 4
+  },
+  {
+    "q": "Why is a rocket's center of pressure important?",
+    "a": "Its location relative to the center of gravity affects aerodynamic stability",
+    "w": [
+      "It determines the payload's electrical voltage",
+      "It controls the engine's fuel mixture",
+      "It measures the rocket's orbital period"
+    ],
+    "e": "For a stable rocket in atmospheric flight, aerodynamic forces should tend to restore alignment.",
+    "ch": 4
+  },
+  {
+    "q": "What is an astronomical unit (AU)?",
+    "a": "The average distance between Earth and the Sun",
+    "w": [
+      "The distance light travels in one second",
+      "The distance from Earth to the Moon",
+      "The diameter of the Milky Way"
+    ],
+    "e": "The AU is a convenient unit for describing distances within the solar system.",
+    "ch": 5
+  },
+  {
+    "q": "Why does the Moon keep roughly the same face toward Earth?",
+    "a": "Its rotation period matches its orbital period",
+    "w": [
+      "It does not rotate",
+      "Earth's atmosphere holds it in place",
+      "The Sun illuminates only one side"
+    ],
+    "e": "This synchronous rotation is also called tidal locking.",
+    "ch": 5
+  },
+  {
+    "q": "What is a lunar eclipse?",
+    "a": "An event in which Earth passes between the Sun and Moon and its shadow falls on the Moon",
+    "w": [
+      "The Moon passes between Earth and the Sun",
+      "The Moon moves behind Mars",
+      "The Sun passes behind the Moon"
+    ],
+    "e": "A lunar eclipse can occur only near a full moon when the alignment is right.",
+    "ch": 5
+  },
+  {
+    "q": "What is a solar eclipse?",
+    "a": "An event in which the Moon passes between Earth and the Sun",
+    "w": [
+      "Earth passes between the Sun and Moon",
+      "Mars blocks sunlight from Earth",
+      "The Sun moves behind Jupiter"
+    ],
+    "e": "The Moon blocks some or all of the Sun from a limited area of Earth.",
+    "ch": 5
+  },
+  {
+    "q": "What is the Kuiper Belt?",
+    "a": "A region beyond Neptune containing many icy small bodies",
+    "w": [
+      "A ring of rocks between Earth and Mars",
+      "The region inside the Sun",
+      "A layer of Earth's atmosphere"
+    ],
+    "e": "The Kuiper Belt is home to many trans-Neptunian objects, including Pluto.",
+    "ch": 5
+  },
+  {
+    "q": "What is a dwarf planet?",
+    "a": "A body that orbits the Sun and is nearly round but has not cleared its orbital neighborhood",
+    "w": [
+      "A small moon orbiting Earth",
+      "Any planet with fewer than two moons",
+      "A star that has stopped shining"
+    ],
+    "e": "The International Astronomical Union's definition distinguishes dwarf planets from the eight planets.",
+    "ch": 5
+  },
+  {
+    "q": "What causes the apparent retrograde motion of a planet?",
+    "a": "The changing viewing geometry as Earth and the planet move in their orbits",
+    "w": [
+      "The planet actually reverses its orbit",
+      "The planet stops rotating",
+      "The Sun pulls the planet backward"
+    ],
+    "e": "Retrograde motion is an apparent change in direction against the background stars.",
+    "ch": 5
+  },
+  {
+    "q": "What is a nebula?",
+    "a": "A cloud of gas and dust in space",
+    "w": [
+      "A type of asteroid orbit",
+      "A planet with rings",
+      "A solar flare"
+    ],
+    "e": "Nebulae can be regions where stars form or material left by dying stars.",
+    "ch": 5
+  },
+  {
+    "q": "What is a supernova?",
+    "a": "A powerful explosion associated with the death of certain stars",
+    "w": [
+      "The birth of a small asteroid",
+      "A planet's normal seasonal cycle",
+      "A solar eclipse"
+    ],
+    "e": "A supernova can briefly outshine an entire galaxy and distribute elements into space.",
+    "ch": 5
+  },
+  {
+    "q": "What is the Milky Way?",
+    "a": "The galaxy that contains our solar system",
+    "w": [
+      "The closest planet to Earth",
+      "A cluster of satellites",
+      "A nebula inside the Sun"
+    ],
+    "e": "Our solar system lies in one of the Milky Way's spiral arms.",
+    "ch": 5
+  },
+  {
+    "q": "What is a spacecraft bus?",
+    "a": "The main structure and supporting systems that carry and operate the payload",
+    "w": [
+      "A vehicle used to transport astronauts to a launch pad",
+      "A communications-only satellite",
+      "A type of rocket engine"
+    ],
+    "e": "The bus commonly includes power, communications, command, thermal, and attitude-control systems.",
+    "ch": 6
+  },
+  {
+    "q": "What is a payload on a spacecraft?",
+    "a": "The instrument or equipment that performs the mission's primary task",
+    "w": [
+      "The empty rocket stage",
+      "The launch tower",
+      "The ground crew"
+    ],
+    "e": "A payload might be a camera, scientific instrument, or communications package.",
+    "ch": 6
+  },
+  {
+    "q": "What is a reaction wheel used for?",
+    "a": "Changing a spacecraft's orientation by exchanging angular momentum",
+    "w": [
+      "Generating oxygen",
+      "Changing the spacecraft's orbit directly",
+      "Shielding the spacecraft from radiation"
+    ],
+    "e": "Reaction wheels rotate internally to turn the spacecraft without expelling propellant.",
+    "ch": 6
+  },
+  {
+    "q": "What is a spacecraft's command and data handling system responsible for?",
+    "a": "Processing commands and managing onboard data",
+    "w": [
+      "Producing all propulsion",
+      "Providing the launch vehicle's lift",
+      "Absorbing solar radiation"
+    ],
+    "e": "This system coordinates onboard computing, stored commands, and instrument data.",
+    "ch": 6
+  },
+  {
+    "q": "Why do spacecraft need radiation protection or radiation-tolerant electronics?",
+    "a": "Space radiation can damage components and corrupt electronic operation",
+    "w": [
+      "Radiation creates all spacecraft thrust",
+      "It prevents solar panels from collecting sunlight",
+      "It keeps spacecraft from entering orbit"
+    ],
+    "e": "Radiation can cause temporary errors or permanent damage to sensitive systems.",
+    "ch": 6
+  },
+  {
+    "q": "What is a ground station?",
+    "a": "A facility that communicates with spacecraft using radio links",
+    "w": [
+      "A spacecraft's landing gear",
+      "A launch vehicle's upper stage",
+      "A laboratory located on the Moon"
+    ],
+    "e": "Ground stations send commands and receive telemetry and mission data.",
+    "ch": 6
+  },
+  {
+    "q": "What is an orbit's inclination?",
+    "a": "The angle between the orbital plane and a reference plane, commonly Earth's equator",
+    "w": [
+      "The height of the spacecraft above Earth",
+      "The time required to complete one orbit",
+      "The spacecraft's mass"
+    ],
+    "e": "Inclination describes the tilt of an orbit's plane.",
+    "ch": 6
+  },
+  {
+    "q": "What is low Earth orbit (LEO)?",
+    "a": "An orbit relatively close to Earth, commonly used by crewed stations and many satellites",
+    "w": [
+      "An orbit beyond Neptune",
+      "A path that never circles Earth",
+      "A point on Earth's surface"
+    ],
+    "e": "LEO satellites travel quickly and complete many orbits each day.",
+    "ch": 6
+  },
+  {
+    "q": "Why do satellites in low Earth orbit experience atmospheric drag?",
+    "a": "A thin upper atmosphere remains and slows them over time",
+    "w": [
+      "Earth's magnetic field pushes them downward",
+      "Their solar panels act as parachutes",
+      "The Moon pulls them into the atmosphere"
+    ],
+    "e": "Even at orbital altitudes, residual atmospheric particles create drag and can lower an orbit.",
+    "ch": 6
+  },
+  {
+    "q": "What is a reentry vehicle designed to do?",
+    "a": "Return through an atmosphere while protecting its contents from intense heating and forces",
+    "w": [
+      "Remain in a stable orbit indefinitely",
+      "Generate radio signals only",
+      "Launch another rocket from the ground"
+    ],
+    "e": "Reentry design manages heat, deceleration, and structural loads.",
+    "ch": 6
+  },
+  {
+    "q": "What is the purpose of encryption?",
+    "a": "To make data unreadable to people who do not have the required key",
+    "w": [
+      "To delete all copies of a file",
+      "To make a computer run faster",
+      "To guarantee a device cannot be infected"
+    ],
+    "e": "Encryption protects the confidentiality of information when properly implemented.",
+    "ch": 7
+  },
+  {
+    "q": "What is the CIA triad in cybersecurity?",
+    "a": "Confidentiality, integrity, and availability",
+    "w": [
+      "Control, inspection, and authorization",
+      "Connectivity, identity, and access",
+      "Computers, internet, and applications"
+    ],
+    "e": "The CIA triad is a common model for describing core information-security goals.",
+    "ch": 7
+  },
+  {
+    "q": "What does data integrity mean?",
+    "a": "Information remains accurate and has not been improperly altered",
+    "w": [
+      "Everyone can view the information",
+      "The information is always public",
+      "The information is stored only on paper"
+    ],
+    "e": "Integrity protects data from unauthorized or accidental modification.",
+    "ch": 7
+  },
+  {
+    "q": "What is social engineering?",
+    "a": "Manipulating people into revealing information or taking unsafe actions",
+    "w": [
+      "Repairing computer hardware",
+      "Writing secure software",
+      "Encrypting a network connection"
+    ],
+    "e": "Attackers often exploit trust, urgency, or authority rather than a technical flaw.",
+    "ch": 7
+  },
+  {
+    "q": "Why should users avoid connecting to unknown USB devices?",
+    "a": "They may contain malware or perform unwanted actions when connected",
+    "w": [
+      "They always erase the operating system",
+      "They prevent all network access",
+      "They permanently damage every computer"
+    ],
+    "e": "Untrusted removable devices can introduce malware or act as malicious input devices.",
+    "ch": 7
+  },
+  {
+    "q": "What is a firewall designed to do?",
+    "a": "Monitor and control network traffic according to security rules",
+    "w": [
+      "Cool the computer's processor",
+      "Create passwords for every user",
+      "Back up files automatically"
+    ],
+    "e": "Firewalls help restrict unwanted network connections but are not a complete security solution.",
+    "ch": 7
+  },
+  {
+    "q": "What is the principle of least privilege?",
+    "a": "Give users only the access needed to perform their tasks",
+    "w": [
+      "Give every user administrator access",
+      "Share one account across a team",
+      "Remove all access controls"
+    ],
+    "e": "Limiting permissions reduces the damage that mistakes or compromised accounts can cause.",
+    "ch": 7
+  },
+  {
+    "q": "Why are backups best protected from ordinary network access?",
+    "a": "To make them harder for malware or attackers to alter or encrypt",
+    "w": [
+      "To make them impossible to restore",
+      "To increase the size of files",
+      "To prevent routine software updates"
+    ],
+    "e": "Offline or otherwise isolated backups can help recover after ransomware or destructive incidents.",
+    "ch": 7
+  },
+  {
+    "q": "What is a software vulnerability?",
+    "a": "A weakness that could be exploited to compromise a system",
+    "w": [
+      "A normal feature in an application",
+      "A type of password",
+      "A secure backup copy"
+    ],
+    "e": "Vulnerabilities may exist in software design, code, or configuration.",
+    "ch": 7
+  },
+  {
+    "q": "What should a cadet do before sharing a photo that includes sensitive information?",
+    "a": "Check for private details and get appropriate permission before sharing",
+    "w": [
+      "Post it immediately if it looks interesting",
+      "Assume uniforms and screens never reveal information",
+      "Share it only with strangers"
+    ],
+    "e": "Photos can reveal names, CAPIDs, locations, schedules, screens, or other sensitive details.",
+    "ch": 7
   }
 ]
