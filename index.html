@@ -952,7 +952,7 @@ function quizMenu(total){
     '<button class="b alt" '+(k?'':'disabled')+' onclick="startQuiz(\'misses\')">Practice my misses ('+k+')</button>'+
     '<p class="sub">You can change the number of questions in Settings. <span class="kb">On a computer, press 1 to 4 to answer.</span></p></div>';
   const timeChoice=$('#quizTimeChoice');if(timeChoice)timeChoice.onchange=()=>{lsSet('mp-qtime',Number(timeChoice.value));quizMenu(total);};
-  const countChoice=$('#quizQuestionCount');if(countChoice)countChoice.onchange=()=>{const n=Math.max(1,Math.min(total,Math.floor(Number(countChoice.value)||50)));lsSet('mp-qn',n);countChoice.value=n;};
+  const countChoice=$('#quizQuestionCount');if(countChoice)countChoice.onchange=()=>{const n=Math.max(1,Math.min(total,Math.floor(Number(countChoice.value)||50)));lsSet('mp-qn',n);quizMenu(total);};
 }
 function isBookmarked(q){return lsGet('mp-bookmarks',[]).includes(q);}
 function toggleBookmarkCurrent(){if(!Q||!Q.order[Q.i])return;const q=Q.order[Q.i].q,list=lsGet('mp-bookmarks',[]),next=list.includes(q)?list.filter(x=>x!==q):list.concat(q);lsSet('mp-bookmarks',next);drawQuiz();}
