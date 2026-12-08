@@ -406,6 +406,18 @@ nav#tabs .track-nav-group button.on::after{
     </div>
   </div>
 </dialog>
+<dialog id="mpCadetWelcome" aria-labelledby="mpCadetWelcomeTitle">
+  <h2 id="mpCadetWelcomeTitle">Welcome to Mitchell Prep</h2>
+  <p>Before continuing, enter your first initial, full last name, and CAPID. By continuing, you agree to share these identifiers and your study progress with approved squadron staff.</p>
+  <div class="row">
+    <label class="field">First initial <input id="mpWelcomeFirst" maxlength="1" autocomplete="given-name" autocapitalize="characters" aria-label="First initial"></label>
+    <label class="field">Last name <input id="mpWelcomeLast" maxlength="80" autocomplete="family-name" autocapitalize="words" aria-label="Last name"></label>
+    <label class="field">CAPID <input id="mpWelcomeCapid" inputmode="numeric" maxlength="6" autocomplete="off" aria-label="CAPID" placeholder="6-digit CAPID"></label>
+  </div>
+  <p class="sub">Sharing includes your first initial, full last name, CAPID, study progress, missed questions/topics, study activity, and practice-test results. Sharing is required to use this study site. Only approved squadron staff can view your individual profile.</p>
+  <p class="badtxt" id="mpWelcomeError" role="alert"></p>
+  <button class="b" id="mpWelcomeContinue">Allow Study Data Sharing &amp; Continue</button>
+</dialog>
 <main>
 
 <section id="home" class="on">
@@ -524,6 +536,26 @@ function scheduleCloudSave(){if(!cloudReady||!syncCode())return;clearTimeout(clo
 async function saveCloudProgress(){if(!cloudReady||!syncCode())return false;if(cloudBusy){cloudQueued=true;return false;}cloudBusy=true;let saved=false;try{await sbRpc('save_progress',{sync_code:syncCode(),progress:cloudSnapshot()});setSyncStatus('Progress synced to your Mitchell Prep profile.');saved=true;}catch(e){setSyncStatus('Could not sync right now. Your progress is still saved on this device.');}finally{cloudBusy=false;if(cloudQueued){cloudQueued=false;scheduleCloudSave();}}return saved;}
 async function createSyncProfile(first,last,capid){const result=await sbRpc('create_profile',{first_initial:first,last_name:last,capid});setSyncCode(result.sync_code);cloudReady=true;return result;}
 function setSyncCode(code){try{localStorage.setItem('mp-sync-code',code)}catch(e){}}
+async function completeMpCadetWelcome(){
+  const first=($('#mpWelcomeFirst')?.value||'').trim().toUpperCase();
+  const last=($('#mpWelcomeLast')?.value||'').trim().replace(/\\s+/g,' ');
+  const capid=($('#mpWelcomeCapid')?.value||'').trim();
+  const err=$('#mpWelcomeError'),btn=$('#mpWelcomeContinue');
+  if(!/^[A-Z]$/.test(first)){err.textContent='Enter one letter for your first initial.';return;}
+  if(!last||last.length>80||!/^[\\p{L}][\\p{L}' -]*$/u.test(last)){err.textContent='Enter your full last name using letters, spaces, apostrophes, or hyphens.';return;}
+  if(!/^[0-9]{6}$/.test(capid)){err.textContent='Enter your 6-digit CAPID.';return;}
+  btn.disabled=true;err.textContent='Setting up your shared study profile…';
+  try{
+    await createSyncProfile(first,last,capid);
+    localStorage.setItem('mp-welcome-v3','true');
+    await saveCloudProgress();
+    $('#mpCadetWelcome').close();
+    const selector=$('#mpTracks');
+    if(selector&&!selector.open){try{selector.showModal();}catch(e){selector.setAttribute('open','');}}
+  }catch(e){err.textContent=e.message||'Could not finish setup. Check your internet connection and try again.';}
+  finally{btn.disabled=false;}
+}
+$('#mpWelcomeContinue')?.addEventListener('click',completeMpCadetWelcome);
 function setSyncStatus(msg){const el=$('#syncStatus');if(el)el.textContent=msg;}
 async function initCloudSync(){const code=syncCode();cloudReady=!!code;if(!code){localStorage.removeItem('mp-welcome-v3');return false;}try{const r=await sbRpc('connect_profile',{sync_code:code});applyCloudProgress(r.profile.progress||{});cloudReady=true;localStorage.setItem('mp-welcome-v3','true');return true;}catch(e){cloudReady=false;localStorage.setItem('mp-welcome-v3','true');return false;}}
 
@@ -574,6 +606,13 @@ async function init(){
   await initCloudSync();
   updateTrackNav();
   show('home');
+  // First-time cadets must complete the study-data sharing opt-in before choosing a track.
+  const welcome=$('#mpCadetWelcome');
+  if(welcome&&localStorage.getItem('mp-welcome-v3')!=='true'){
+    try{welcome.showModal();}catch(e){welcome.setAttribute('open','');}
+    $('#mpWelcomeFirst')?.focus();
+    return;
+  }
   // The track selector is intentionally shown on every fresh page load/refresh.
   const selector=$('#mpTracks');
   if(selector&&!selector.open){try{selector.showModal();}catch(e){selector.setAttribute('open','');}}
