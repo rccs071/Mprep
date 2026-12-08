@@ -43,7 +43,8 @@ nav button.on{background:var(--navon);color:var(--navontx);border-color:var(--na
 nav#tabs .track-nav-label{margin-left:auto;align-self:center;color:var(--navfg);font-size:.78rem;opacity:.8;white-space:nowrap}
 nav#tabs .track-nav-group{display:flex;gap:.3rem;margin-left:.15rem;align-items:center}
 nav#tabs .track-nav-group button{border:1px solid var(--gold);border-radius:7px;padding:.42rem .7rem;white-space:nowrap}
-nav#tabs .track-nav-group button.on{background:var(--gold);color:#14213d;border-color:var(--gold);font-weight:700}
+nav#tabs .track-nav-group button.on{background:var(--gold);color:#14213d;border:2px solid #fff;box-shadow:0 0 0 2px rgba(255,209,102,.35);font-weight:900}
+nav#tabs .track-nav-group button.on::after{content:"  ✓";font-weight:900}
 
 main{max-width:var(--w);margin:1.2rem 0;padding:0 1.5rem}
 section{display:none}section.on{display:block}
@@ -231,10 +232,7 @@ nav#tabs .track-nav-group button.on::after{
 }
 
 /* Make the active choice obvious on the track selector and after returning to it */
-#mpTracks .track-current{display:inline-block;margin:.15rem 0 1rem!important;padding:.45rem .85rem;border:1px solid rgba(255,209,102,.7);border-radius:999px;background:rgba(255,209,102,.13);color:#ffe2a0!important;font-weight:800}
-#mpTracks .track-options .b.selected-track{background:#ffd166!important;color:#10233f!important;border:2px solid #fff!important;box-shadow:0 0 0 3px rgba(255,209,102,.28),0 5px 18px rgba(0,0,0,.24);font-weight:900}
-#mpTracks .track-options .b.selected-track::after{content:"  ✓";font-weight:900}
-nav#tabs .track-nav-group button.on{position:relative}
+#mpTracks nav#tabs .track-nav-group button.on{position:relative}
 /* Full-screen aerospace backdrop for the track selector only */
 #mpTracks{
   width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:1.5rem;
@@ -300,7 +298,7 @@ nav#tabs .track-nav-group button.on{position:relative}
   <div class="track-panel">
     <div class="track-eyebrow">MITCHELL AWARD PREPARATION</div>
     <h2 id="mpTracksTitle">Choose your study track</h2>
-    <p>Select which part of the Mitchell Award you want to study.</p><p id="mpCurrentTrack" class="track-current" aria-live="polite">Currently using: Aerospace</p>
+    <p>Select which part of the Mitchell Award you want to study.</p>
     <div class="row track-options" style="gap:.7rem;flex-wrap:wrap">
       <button class="b" id="mpLeadershipTrack">Leadership</button>
       <button class="b" id="mpAerospaceTrack">Aerospace</button>
@@ -587,12 +585,9 @@ function chooseStudyTrack(track){
 }
 function updateTrackNav(){
   const track=localStorage.getItem('mp-study-track')==='leadership'?'leadership':'aerospace';
-  $('#navAerospace')?.classList.toggle('on',track==='aerospace');
-  $('#navLeadership')?.classList.toggle('on',track==='leadership');
-  const current=$('#mpCurrentTrack');if(current)current.textContent='Currently using: '+(track==='leadership'?'Leadership':'Aerospace');
-  const a=$('#mpAerospaceTrack'),l=$('#mpLeadershipTrack');
-  if(a){a.classList.toggle('selected-track',track==='aerospace');a.setAttribute('aria-pressed',String(track==='aerospace'));}
-  if(l){l.classList.toggle('selected-track',track==='leadership');l.setAttribute('aria-pressed',String(track==='leadership'));}
+  const a=$('#navAerospace'),l=$('#navLeadership');
+  if(a){a.classList.toggle('on',track==='aerospace');a.setAttribute('aria-pressed',String(track==='aerospace'));}
+  if(l){l.classList.toggle('on',track==='leadership');l.setAttribute('aria-pressed',String(track==='leadership'));}
 }
 $('#navAerospace').onclick=()=>chooseStudyTrack('aerospace');
 $('#navLeadership').onclick=()=>chooseStudyTrack('leadership');
