@@ -928,7 +928,7 @@ function startQuizClock(){
 }
 function finishQuiz(timedOut=false){
   if(!Q)return;
-  stopQuizClock();Q.timedOut=timedOut;Q.i=Q.order.length;
+  stopQuizClock();Q.timedOut=timedOut;if(Q.mode==='full'){for(let j=Q.answers.length;j<Q.order.length;j++){const c=Q.order[j];Q.answers.push({q:c.q,a:c.a,got:'Not answered',e:c.e,ok:false,unanswered:true});}}Q.i=Q.order.length;
   if(Q.mode==='full'){const n=Q.order.length,pct=Math.round(Q.score/n*100),d=Date.now(),o=lsGet('mp-last',{}),history=lsGet('mp-test-history',[]);lsSet('mp-last',{pct,n,d,best:Math.max(o.best||0,pct),timedOut});history.push({pct,n,d,timedOut});lsSet('mp-test-history',history.slice(-30));}
   drawQuiz();
 }
@@ -940,7 +940,7 @@ function startQuiz(mode,topic){
   if(!pool.length){Q=null;return quizMenu(all.length);}
   const n=qLen();if(mode==='full'&&n&&n<pool.length)pool=pool.slice(0,n);
   const minutes=qTime();
-  Q={mode,order:pool,i:0,score:0,res:null,opts:null,missed:[],duration:minutes?minutes*60*1000:0,startedAt:Date.now(),timedOut:false};qAsk();
+  Q={mode,order:pool,i:0,score:0,res:null,opts:null,missed:[],answers:[],review:false,duration:minutes?minutes*60*1000:0,startedAt:Date.now(),timedOut:false};qAsk();
 }
 function quizMenu(total){
   const k=missCount(),n=qLen(),len=n?Math.min(n,total):total,need=Math.ceil(len*0.8);
@@ -958,8 +958,9 @@ function isBookmarked(q){return lsGet('mp-bookmarks',[]).includes(q);}
 function toggleBookmarkCurrent(){if(!Q||!Q.order[Q.i])return;const q=Q.order[Q.i].q,list=lsGet('mp-bookmarks',[]),next=list.includes(q)?list.filter(x=>x!==q):list.concat(q);lsSet('mp-bookmarks',next);drawQuiz();}
 function removeBookmark(i){const list=lsGet('mp-bookmarks',[]);list.splice(i,1);lsSet('mp-bookmarks',list);drawStats();}
 function qAsk(){const c=Q.order[Q.i];Q.res=null;Q.opts=shuf([c.a,...shuf(c.w).slice(0,3)]);drawQuiz();}
-function qPick(k){const c=Q.order[Q.i],ok=Q.opts[k]===c.a;if(ok)Q.score++;else Q.missed.push({q:c.q,a:c.a,got:Q.opts[k],e:c.e});noteMiss(c.q,ok,Q.opts[k]);markStudy();Q.res={ok,k,given:Q.opts[k]};drawQuiz();}
+function qPick(k){const c=Q.order[Q.i],ok=Q.opts[k]===c.a;if(ok)Q.score++;else Q.missed.push({q:c.q,a:c.a,got:Q.opts[k],e:c.e});noteMiss(c.q,ok,Q.opts[k]);markStudy();if(Q.mode==='full'){Q.answers.push({q:c.q,a:c.a,got:Q.opts[k],e:c.e,ok});Q.i++;if(Q.i<Q.order.length)qAsk();else finishQuiz(false);return;}Q.res={ok,k,given:Q.opts[k]};drawQuiz();}
 function showMistakes(){Q.show=true;drawQuiz();}
+function showTestReview(){Q.review=!Q.review;drawQuiz();}
 function qNext(){Q.i++;if(Q.i<Q.order.length)qAsk();else finishQuiz(false);}
 function drawQuiz(){
   const el=$('#quiz');
@@ -971,16 +972,16 @@ function drawQuiz(){
       (full?'<p class="'+(pass?'good':'badtxt')+'">'+(Q.timedOut?'The time limit expired. Unanswered questions count as incorrect. ': '')+(pass?'PASS: You scored 80% or higher. You are ready for the Mitchell exam. Keep reviewing so it stays fresh.'
         :'NOT YET: You need 80% to pass. Use Show mistakes to review what you missed, then try again.')+'</p>'
          :(Q.mode==='misses'?'<p class="sub">Questions you got right are off your misses list now.</p>':'') )+
-      (Q.missed.length&&!Q.show?'<button class="b alt" onclick="showMistakes()">Show mistakes ('+Q.missed.length+')</button>':'')+'<button class="b" onclick="startQuiz(\''+Q.mode+'\')">Try again</button><button class="b alt" onclick="startQuiz()">Back to menu</button></div>'+
-      (Q.missed.length&&Q.show?'<div class="box"><h2>Mistakes</h2>'+Q.missed.map(m=>'<div class="miss"><b>'+esc(m.q)+'</b><div class="badtxt">Your answer: '+esc(m.got)+'</div><div class="good">Correct: '+esc(m.a)+'</div>'+(m.e?'<div class="expl"><b>Why:</b> '+esc(m.e)+'</div>':'')+'</div>').join('')+'</div>':'');
+      (full?'<button class="b alt" onclick="showTestReview()">'+(Q.review?'Hide test review':'Review all answers ('+Q.answers.length+')')+'</button>':(Q.missed.length&&!Q.show?'<button class="b alt" onclick="showMistakes()">Show mistakes ('+Q.missed.length+')</button>':''))+'<button class="b" onclick="startQuiz(\''+Q.mode+'\')">Try again</button><button class="b alt" onclick="startQuiz()">Back to menu</button></div>'+
+      (full&&Q.review?'<div class="box"><h2>Test review</h2>'+Q.answers.map((m,i)=>'<div class="miss"><b>Question '+(i+1)+': '+esc(m.q)+'</b><div class="'+(m.ok?'good':'badtxt')+'">'+(m.unanswered?'Not answered':m.ok?'Correct':'Incorrect')+'</div><div>Your answer: '+esc(m.got)+'</div><div class="good">Correct answer: '+esc(m.a)+'</div>'+(m.e?'<div class="expl"><b>Explanation:</b> '+esc(m.e)+'</div>':'')+'</div>').join('')+'</div>':(Q.missed.length&&Q.show?'<div class="box"><h2>Mistakes</h2>'+Q.missed.map(m=>'<div class="miss"><b>'+esc(m.q)+'</b><div class="badtxt">Your answer: '+esc(m.got)+'</div><div class="good">Correct: '+esc(m.a)+'</div>'+(m.e?'<div class="expl"><b>Why:</b> '+esc(m.e)+'</div>':'')+'</div>').join('')+'</div>':''));
     return;
   }
   const c=Q.order[Q.i],r=Q.res;
   el.innerHTML='<div class="box">'+(Q.duration?'<p class="sub" style="text-align:right">Time remaining: <b id="quizTimer">'+formatQuizTime(quizRemaining())+'</b></p>':'')+'<p class="sub">Question '+(Q.i+1)+' of '+Q.order.length+'</p><h2>'+esc(c.q)+'</h2><div class="grid">'+
-    Q.opts.map((o,k)=>{let cls='';if(r){if(o===c.a)cls=' ok';else if(k===r.k)cls=' no';}
+    Q.opts.map((o,k)=>{let cls='';if(r&&Q.mode!=='full'){if(o===c.a)cls=' ok';else if(k===r.k)cls=' no';}
       return '<button class="opt'+cls+'" '+(r?'disabled':'onclick="qPick('+k+')"')+'>'+esc(o)+'</button>';}).join('')+'</div>'+
     '<div class="row" style="justify-content:space-between;margin-top:.65rem"><button class="b alt" onclick="toggleBookmarkCurrent()">'+(isBookmarked(c.q)?'★ Saved':'☆ Bookmark question')+'</button></div>'+
-    (r?'<p class="'+(r.ok?'good':'badtxt')+'">'+(r.ok?'Correct':'Not quite')+'</p>'+(c.e?'<p class="expl"><b>Explanation:</b> '+esc(c.e)+'</p>':'')+'<button class="b" id="qn" onclick="qNext()">'+(Q.i+1<Q.order.length?'Next question':'See score')+'</button>':'')+'</div>';
+    (r&&Q.mode!=='full'?'<p class="'+(r.ok?'good':'badtxt')+'">'+(r.ok?'Correct':'Not quite')+'</p>'+(c.e?'<p class="expl"><b>Explanation:</b> '+esc(c.e)+'</p>':'')+'<button class="b" id="qn" onclick="qNext()">'+(Q.i+1<Q.order.length?'Next question':'See score')+'</button>':'')+'</div>';
   const n=$('#qn');if(n)n.focus();
   if(Q.duration)startQuizClock();
 }
