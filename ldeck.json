@@ -1978,5 +1978,544 @@
     ],
     "e": "The chapter emphasizes clear communication that is appropriate for the audience.",
     "ch": 8
+  },
+  {
+    "q": "What is the purpose of the team environment in Chapter 4?",
+    "a": "To create conditions that help members work together to accomplish the mission",
+    "w": [
+      "To let each member pursue separate goals",
+      "To remove the need for standards",
+      "To ensure the leader performs every task"
+    ],
+    "e": "The chapter describes a team environment as the setting in which members work toward shared goals.",
+    "ch": 4
+  },
+  {
+    "q": "What is one characteristic of a high-performing team environment?",
+    "a": "Mutual respect among team members",
+    "w": [
+      "Favoritism by the leader",
+      "Unclear expectations",
+      "Avoidance of responsibility"
+    ],
+    "e": "The chapter emphasizes mutual respect, clear expectations, and fair conflict resolution.",
+    "ch": 4
+  },
+  {
+    "q": "Why is morale especially important in a volunteer organization such as CAP?",
+    "a": "Members may choose to leave if morale becomes poor",
+    "w": [
+      "Volunteers are required to remain regardless of morale",
+      "Morale determines a cadet's grade",
+      "Poor morale automatically changes the chain of command"
+    ],
+    "e": "The chapter notes that volunteers can decide to stop participating when morale declines.",
+    "ch": 4
+  },
+  {
+    "q": "Which condition is listed as supporting high cadet morale?",
+    "a": "Opportunities to fly and participate in exciting activities",
+    "w": [
+      "Long periods without activities",
+      "A lack of recognition",
+      "No opportunities to lead"
+    ],
+    "e": "The chapter lists opportunities to fly, activities, freedom to lead, recognition, and camaraderie as morale factors.",
+    "ch": 4
+  },
+  {
+    "q": "What is the purpose of a learning objective for a trainer?",
+    "a": "To describe the specific result the student should achieve",
+    "w": [
+      "To list the instructor's preferred activities",
+      "To guarantee a particular test score",
+      "To describe the student's personality"
+    ],
+    "e": "A learning objective identifies what the student should know, feel, or be able to do at the end of a lesson.",
+    "ch": 4
+  },
+  {
+    "q": "Why should a leader monitor team morale?",
+    "a": "To identify problems that could reduce commitment and mission effectiveness",
+    "w": [
+      "To replace performance standards with popularity",
+      "To ensure every member receives the same duty",
+      "To avoid speaking with team members"
+    ],
+    "e": "Monitoring morale helps leaders notice conditions that may weaken a volunteer team.",
+    "ch": 4
+  },
+  {
+    "q": "What does the chapter suggest about the NCO's relationship with officers?",
+    "a": "NCOs remain accountable to superiors while leading their own teams",
+    "w": [
+      "NCOs operate outside the chain of command",
+      "Officers have no leadership responsibilities",
+      "NCOs and officers have identical roles"
+    ],
+    "e": "The chapter reinforces that everyone has a boss and that leaders remain accountable within the chain of command.",
+    "ch": 4
+  },
+  {
+    "q": "Why should a leader correct a safety hazard immediately?",
+    "a": "Protecting team members is part of the NCO's responsibility",
+    "w": [
+      "Safety concerns are only the commander's responsibility",
+      "A safety hazard should be corrected only after the activity",
+      "Correcting hazards weakens team discipline"
+    ],
+    "e": "The chapter says NCOs must speak up when they spot safety hazards.",
+    "ch": 4
+  },
+  {
+    "q": "What does the chapter mean by 'lead by example'?",
+    "a": "Demonstrate through personal conduct the standards expected of the team",
+    "w": [
+      "Tell others what to do without doing it yourself",
+      "Delegate every difficult task",
+      "Use rank to avoid following team rules"
+    ],
+    "e": "The leader's own actions are described as the most important standard.",
+    "ch": 4
+  },
+  {
+    "q": "What is a key purpose of the L.E.A.D. model in team leadership?",
+    "a": "Provide a framework for understanding and guiding team development",
+    "w": [
+      "Calculate the team's budget",
+      "Determine a member's military rank",
+      "Replace all team communication"
+    ],
+    "e": "The chapter introduces L.E.A.D. as a model connected to team dynamics and the team's life cycle.",
+    "ch": 4
+  },
+  {
+    "q": "What is the difference between inductive and deductive reasoning?",
+    "a": "Inductive reasoning moves from specific observations toward a general conclusion; deductive reasoning applies general principles to specific cases",
+    "w": [
+      "Inductive reasoning uses emotions; deductive reasoning uses facts",
+      "Inductive reasoning is always invalid; deductive reasoning is always correct",
+      "Inductive reasoning studies history; deductive reasoning studies science"
+    ],
+    "e": "The chapter examines different modes of thinking as part of critical thinking.",
+    "ch": 5
+  },
+  {
+    "q": "What is an analogy used for in reasoning?",
+    "a": "Explaining an idea by comparing it with a similar situation",
+    "w": [
+      "Proving a claim without evidence",
+      "Replacing a conclusion with a question",
+      "Identifying a person's learning style"
+    ],
+    "e": "Analogies can help make unfamiliar ideas understandable, although the comparison must be relevant.",
+    "ch": 5
+  },
+  {
+    "q": "What is the ad hominem fallacy?",
+    "a": "Attacking the person making an argument instead of addressing the argument itself",
+    "w": [
+      "Assuming one event caused another because it happened first",
+      "Claiming a conclusion is true because many people believe it",
+      "Using an unrelated example to support a claim"
+    ],
+    "e": "An ad hominem argument shifts attention from the claim to the person presenting it.",
+    "ch": 5
+  },
+  {
+    "q": "What is the bandwagon fallacy?",
+    "a": "Assuming an idea is correct because many people believe it",
+    "w": [
+      "Rejecting an idea because it is unfamiliar",
+      "Attacking the person instead of the argument",
+      "Assuming sequence proves causation"
+    ],
+    "e": "Popularity alone does not establish that a claim is true.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of a pros-and-cons list?",
+    "a": "Compare advantages and disadvantages of possible choices",
+    "w": [
+      "Record only the preferred option",
+      "Replace the need to define a problem",
+      "Determine the emotional intelligence of a team"
+    ],
+    "e": "The chapter includes structured tools to help leaders examine alternatives.",
+    "ch": 5
+  },
+  {
+    "q": "Why is creativity valuable in leadership?",
+    "a": "It can help leaders find better solutions when familiar approaches are ineffective",
+    "w": [
+      "It eliminates the need for standards",
+      "It guarantees that every new idea will work",
+      "It prevents people from questioning decisions"
+    ],
+    "e": "The chapter connects creative thinking with problem solving and organizational improvement.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of a trainer's evaluation?",
+    "a": "Determine whether the learner achieved the objective and identify what needs improvement",
+    "w": [
+      "Determine whether the learner enjoyed the instructor",
+      "Assign a permanent learning style to the student",
+      "Replace feedback with a final grade only"
+    ],
+    "e": "Evaluation checks the results of instruction and helps improve future learning.",
+    "ch": 5
+  },
+  {
+    "q": "What should a leader do when a decision produces an unexpected result?",
+    "a": "Review the decision and learn from the outcome",
+    "w": [
+      "Ignore the result if the decision was popular",
+      "Blame the team without reviewing the process",
+      "Repeat the same decision automatically"
+    ],
+    "e": "Critical thinking includes reflecting on results and improving future decisions.",
+    "ch": 5
+  },
+  {
+    "q": "What does the chapter's discussion of 'unappreciated geniuses' illustrate?",
+    "a": "Creative ideas may be overlooked or rejected before their value is recognized",
+    "w": [
+      "Only famous people can develop useful ideas",
+      "Every rejected idea is automatically correct",
+      "Creativity is unrelated to leadership"
+    ],
+    "e": "The chapter explores how creative contributions can be undervalued when they challenge familiar thinking.",
+    "ch": 5
+  },
+  {
+    "q": "Why should a leader be cautious about relying on assumptions?",
+    "a": "Assumptions may be inaccurate and can distort judgment",
+    "w": [
+      "Assumptions are always more reliable than evidence",
+      "Assumptions eliminate the need for questions",
+      "Assumptions are required for every conclusion"
+    ],
+    "e": "Critical thinkers examine assumptions rather than allowing them to go untested.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of the Johari Window's blind area?",
+    "a": "It represents information others know about a person that the person does not recognize",
+    "w": [
+      "It represents information known to everyone",
+      "It represents information known only to the person",
+      "It represents information unknown to both the person and others"
+    ],
+    "e": "The blind area is one of the four areas in the Johari Window model.",
+    "ch": 6
+  },
+  {
+    "q": "What is the hidden area of the Johari Window?",
+    "a": "Information known to the individual but not known to others",
+    "w": [
+      "Information known to everyone",
+      "Information known to others but not the individual",
+      "Information unknown to everyone"
+    ],
+    "e": "The hidden area contains information a person has not shared with others.",
+    "ch": 6
+  },
+  {
+    "q": "What is the unknown area of the Johari Window?",
+    "a": "Information not known to the individual or to others",
+    "w": [
+      "Information known only to the individual",
+      "Information known only to others",
+      "Information known to both the individual and others"
+    ],
+    "e": "The unknown area represents aspects of a person that neither the individual nor others have discovered.",
+    "ch": 6
+  },
+  {
+    "q": "How can feedback help expand the open area of the Johari Window?",
+    "a": "It can help a person learn things others have observed about them",
+    "w": [
+      "It prevents the person from learning about themselves",
+      "It hides information from teammates",
+      "It eliminates the need for self-awareness"
+    ],
+    "e": "Feedback can reduce the blind area by making information known to the individual.",
+    "ch": 6
+  },
+  {
+    "q": "What is one limitation of using personality categories to understand people?",
+    "a": "Categories cannot capture every detail or complexity of an individual",
+    "w": [
+      "Personality categories are always scientifically exact",
+      "Categories eliminate the effects of experience",
+      "Every person in a category behaves identically"
+    ],
+    "e": "The chapter presents personality models as ways to understand people, not perfect descriptions of every individual.",
+    "ch": 6
+  },
+  {
+    "q": "What does the chapter's discussion of emotional expression suggest to leaders?",
+    "a": "A leader's emotions can affect how peers and followers experience the team",
+    "w": [
+      "Emotions are invisible to other people",
+      "Leaders should never express any emotion",
+      "Only negative emotions influence relationships"
+    ],
+    "e": "The chapter explains that people communicate much of their personality through emotions.",
+    "ch": 6
+  },
+  {
+    "q": "Why is recognizing stress important for a leader?",
+    "a": "Unrecognized stress can affect judgment, behavior, and relationships",
+    "w": [
+      "Stress always improves performance",
+      "Stress has no effect on leadership",
+      "Recognizing stress eliminates every conflict"
+    ],
+    "e": "The chapter connects self-understanding and emotional awareness with stable leadership.",
+    "ch": 6
+  },
+  {
+    "q": "What does the chapter say about firstborn children and birth order theory?",
+    "a": "Some advocates argue firstborns may have an advantage in developing leadership skills",
+    "w": [
+      "All firstborns become effective leaders",
+      "Birth order determines a person's career",
+      "Firstborns are always less independent"
+    ],
+    "e": "The chapter discusses research and claims about birth order while also presenting arguments against the theory.",
+    "ch": 6
+  },
+  {
+    "q": "What is one reason the chapter discusses diversity in the military and CAP?",
+    "a": "Leaders must understand and value people from different backgrounds",
+    "w": [
+      "Diversity means standards should differ by individual",
+      "Diversity eliminates the need for teamwork",
+      "Only leaders need to respect differences"
+    ],
+    "e": "The chapter's goals include defending diversity as a strength and addressing prejudice.",
+    "ch": 6
+  },
+  {
+    "q": "What is the leader's role when a team member is targeted by prejudice?",
+    "a": "Protect the person's dignity and address the prejudicial behavior",
+    "w": [
+      "Ask the targeted person to solve the issue alone",
+      "Ignore the behavior if the mission continues",
+      "Treat the prejudice as a normal team tradition"
+    ],
+    "e": "The chapter emphasizes that leaders should challenge hatred and teach tolerance.",
+    "ch": 6
+  },
+  {
+    "q": "What is inspirational motivation intended to create among followers?",
+    "a": "Commitment to a shared vision and confidence in the team's goals",
+    "w": [
+      "Dependence on the leader for every action",
+      "Fear of punishment for mistakes",
+      "Competition for individual rewards only"
+    ],
+    "e": "Inspirational motivation is one of the four transformational leadership components.",
+    "ch": 7
+  },
+  {
+    "q": "What is individualized consideration intended to provide?",
+    "a": "Support and development tailored to each follower's needs",
+    "w": [
+      "Identical instructions regardless of experience",
+      "Rewards based only on rank",
+      "Less communication between leader and follower"
+    ],
+    "e": "The leader recognizes that followers have different needs and abilities.",
+    "ch": 7
+  },
+  {
+    "q": "What is coercive power?",
+    "a": "Influence based on the ability to punish or impose negative consequences",
+    "w": [
+      "Influence based on knowledge and skill",
+      "Influence based on admiration",
+      "Influence based on formal position only"
+    ],
+    "e": "Coercive power is one of the sources of power discussed in organizational leadership.",
+    "ch": 7
+  },
+  {
+    "q": "What is reward power?",
+    "a": "Influence based on the ability to provide valued rewards",
+    "w": [
+      "Influence based on specialized expertise",
+      "Influence based on personal admiration",
+      "Influence based on punishment"
+    ],
+    "e": "Reward power comes from controlling rewards or benefits valued by others.",
+    "ch": 7
+  },
+  {
+    "q": "What does a shared vision help members of an organization do?",
+    "a": "Align their efforts around a future they want to create together",
+    "w": [
+      "Compete for unrelated individual goals",
+      "Avoid learning from other team members",
+      "Follow a plan without understanding its purpose"
+    ],
+    "e": "A shared vision helps create common direction and commitment.",
+    "ch": 7
+  },
+  {
+    "q": "Why are mental models important to leadership?",
+    "a": "They influence how people interpret situations and make decisions",
+    "w": [
+      "They are diagrams of the organization's chain of command",
+      "They measure a person's emotional intelligence",
+      "They replace the need for evidence"
+    ],
+    "e": "The chapter explains that mental models shape perceptions and behavior.",
+    "ch": 7
+  },
+  {
+    "q": "What is a key feature of transformational leadership?",
+    "a": "It seeks to inspire and develop followers beyond simple exchanges of rewards",
+    "w": [
+      "It focuses only on correcting mistakes",
+      "It avoids communicating a vision",
+      "It relies exclusively on formal authority"
+    ],
+    "e": "Transformational leadership uses role modeling, inspiration, intellectual stimulation, and individual consideration.",
+    "ch": 7
+  },
+  {
+    "q": "What is the central idea behind the Leadership Grid's concern for people?",
+    "a": "The degree to which a leader considers team members' needs and relationships",
+    "w": [
+      "The number of people assigned to a work group",
+      "The amount of money spent on personnel",
+      "The leader's level of technical expertise"
+    ],
+    "e": "The Leadership Grid compares concern for people with concern for production.",
+    "ch": 7
+  },
+  {
+    "q": "How does situational leadership differ from using a single fixed leadership style?",
+    "a": "It adjusts the leader's approach to the follower's readiness and the situation",
+    "w": [
+      "It requires the leader to avoid giving direction",
+      "It bases leadership solely on seniority",
+      "It uses rewards instead of communication"
+    ],
+    "e": "The chapter presents situational leadership as an approach that adapts to follower development.",
+    "ch": 7
+  },
+  {
+    "q": "What should a writer do before drafting an essay?",
+    "a": "Clarify the purpose, consider the audience, and organize the ideas",
+    "w": [
+      "Write the conclusion before choosing a topic",
+      "Collect quotations without deciding the main point",
+      "Choose a font and page layout first"
+    ],
+    "e": "The chapter's communication fundamentals emphasize purpose, audience, and organization.",
+    "ch": 8
+  },
+  {
+    "q": "What is the purpose of a transition between essay paragraphs?",
+    "a": "Show how one idea connects to the next",
+    "w": [
+      "Introduce an unrelated argument",
+      "Replace evidence with an opinion",
+      "Repeat the paragraph's topic sentence"
+    ],
+    "e": "Transitions help readers follow the relationships among ideas.",
+    "ch": 8
+  },
+  {
+    "q": "What is a topic sentence?",
+    "a": "A sentence that states the main idea of a paragraph",
+    "w": [
+      "The final sentence of the entire essay",
+      "A quotation that must appear in every paragraph",
+      "A sentence that introduces the writer's biography"
+    ],
+    "e": "A topic sentence tells the reader what the paragraph will discuss.",
+    "ch": 8
+  },
+  {
+    "q": "What is the purpose of refuting an objection in an argument?",
+    "a": "Explain why a reasonable opposing point does not overturn the writer's position",
+    "w": [
+      "Avoid acknowledging opposing views",
+      "Change the subject to a different issue",
+      "Repeat the writer's opinion without support"
+    ],
+    "e": "Anticipating and refuting objections can strengthen an argument by addressing alternative views.",
+    "ch": 8
+  },
+  {
+    "q": "What is a résumé intended to do?",
+    "a": "Present an applicant's relevant qualifications to a potential employer",
+    "w": [
+      "Provide a complete autobiography",
+      "Replace the need for an interview",
+      "List every personal interest regardless of relevance"
+    ],
+    "e": "The chapter treats a résumé as a professional communication tool for career opportunities.",
+    "ch": 8
+  },
+  {
+    "q": "Why should a speaker prepare an outline?",
+    "a": "To organize main points and supporting ideas before delivering the speech",
+    "w": [
+      "To avoid knowing the subject",
+      "To replace all audience analysis",
+      "To ensure the speech is delivered word for word"
+    ],
+    "e": "An outline helps speakers organize information and maintain a clear structure.",
+    "ch": 8
+  },
+  {
+    "q": "What is a professional email expected to communicate?",
+    "a": "A clear message using appropriate and respectful language",
+    "w": [
+      "A casual message with unexplained abbreviations",
+      "A long message with several unrelated topics",
+      "A message that assumes the reader knows the context"
+    ],
+    "e": "The chapter connects email with professionalism and the need for clear, appropriate communication.",
+    "ch": 8
+  },
+  {
+    "q": "Why should a conclusion avoid introducing major new arguments?",
+    "a": "The conclusion should bring the existing argument together rather than open a new one",
+    "w": [
+      "New arguments are required in every conclusion",
+      "The conclusion should be longer than the body",
+      "The conclusion should avoid mentioning the main point"
+    ],
+    "e": "A conclusion provides closure by reinforcing the ideas already developed.",
+    "ch": 8
+  },
+  {
+    "q": "What is one purpose of a job interview?",
+    "a": "Allow the employer and applicant to assess whether the applicant fits the position",
+    "w": [
+      "Guarantee employment before qualifications are discussed",
+      "Replace the need for a résumé",
+      "Test the applicant's ability to memorize a speech"
+    ],
+    "e": "The chapter discusses interviews as a two-way career communication process.",
+    "ch": 8
+  },
+  {
+    "q": "Why should a person consider their digital footprint when using social media?",
+    "a": "Online activity can affect how others view their character and professionalism",
+    "w": [
+      "Online posts disappear permanently after a short time",
+      "Only friends can ever see a post",
+      "Social media activity cannot affect career opportunities"
+    ],
+    "e": "The chapter identifies social media as an important part of communicating for career and life.",
+    "ch": 8
   }
 ]
