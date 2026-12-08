@@ -1428,5 +1428,555 @@
     ],
     "e": "Supported communication uses logic and evidence to make its point.",
     "ch": 8
+  },
+  {
+    "q": "Which seven major responsibilities of an NCO are listed in Chapter 4?",
+    "a": "Epitomize the Core Values; guide, instruct, and mentor; support the leader; reward people; correct people; career counsel; and keep learning",
+    "w": [
+      "Plan, budget, recruit, inspect, promote, discipline, and report",
+      "Train, command, deploy, evaluate, award, schedule, and certify",
+      "Lead, follow, communicate, organize, delegate, negotiate, and inspect"
+    ],
+    "e": "The chapter presents these seven responsibilities as a summary of the NCO's role.",
+    "ch": 4
+  },
+  {
+    "q": "What does it mean for an NCO to support the leader?",
+    "a": "Enthusiastically support, explain, and promote the leader's decisions",
+    "w": [
+      "Silently disagree with decisions in front of junior cadets",
+      "Make independent policy that replaces the commander's decisions",
+      "Avoid explaining decisions to the team"
+    ],
+    "e": "NCOs support their leaders by helping the team understand and carry out decisions.",
+    "ch": 4
+  },
+  {
+    "q": "What should an NCO do when they catch a team member doing something right?",
+    "a": "Praise the person and point to them as a role model",
+    "w": [
+      "Ignore the action so the person does not become overconfident",
+      "Immediately assign the person additional duties",
+      "Wait until the end of the year to recognize it"
+    ],
+    "e": "The chapter says NCOs should reward people by recognizing good work and highlighting positive examples.",
+    "ch": 4
+  },
+  {
+    "q": "What is military bearing?",
+    "a": "How people in uniform carry themselves, including posture, attitude, and customs and courtesies",
+    "w": [
+      "The ability to carry heavy equipment",
+      "A person's authority to issue orders",
+      "A record of military awards and decorations"
+    ],
+    "e": "The chapter defines military bearing broadly, including physical posture and mental attitude.",
+    "ch": 4
+  },
+  {
+    "q": "What is the main purpose of career counseling by an NCO?",
+    "a": "Help team members understand opportunities and activities that support their goals",
+    "w": [
+      "Choose a cadet's future career without asking them",
+      "Guarantee a promotion after a set period",
+      "Replace formal counseling by adult leaders"
+    ],
+    "e": "NCOs use experience to explain opportunities and guide people toward development.",
+    "ch": 4
+  },
+  {
+    "q": "What is the primary difference between a servant and a servile person?",
+    "a": "A servant chooses to help others, while a servile person is treated like a slave",
+    "w": [
+      "A servant is always junior in rank, while a servile person is senior",
+      "A servant avoids responsibility, while a servile person accepts command",
+      "A servant is paid, while a servile person volunteers"
+    ],
+    "e": "The chapter distinguishes voluntary service from being subjected to degrading treatment.",
+    "ch": 4
+  },
+  {
+    "q": "Why does the chapter caution leaders against 'pulling rank' as a routine approach?",
+    "a": "It is often a lazy, immature, and counterproductive way to lead",
+    "w": [
+      "It is prohibited in every military organization",
+      "It prevents leaders from issuing lawful orders",
+      "It makes standards impossible to enforce"
+    ],
+    "e": "The chapter encourages leaders to rely on service and care rather than using rank as their default tool.",
+    "ch": 4
+  },
+  {
+    "q": "What does the chapter say is the goal of servant leadership?",
+    "a": "Enhance individual growth and increase teamwork and personal involvement",
+    "w": [
+      "Increase the leader's personal authority",
+      "Reduce the need for training and supervision",
+      "Ensure that followers never make mistakes"
+    ],
+    "e": "Servant leadership is focused on the growth of people and the success of the team.",
+    "ch": 4
+  },
+  {
+    "q": "Which three broad areas does the chapter compare when discussing NCO and officer responsibilities?",
+    "a": "Focus, enforcing or establishing standards, and training or assigning people",
+    "w": [
+      "Uniforms, physical fitness, and aerospace knowledge",
+      "Budgeting, recruiting, and public relations",
+      "Awards, ceremonies, and inspections"
+    ],
+    "e": "The chapter's comparison shows NCOs focus on immediate team needs and training, while officers focus on broader needs and policy.",
+    "ch": 4
+  },
+  {
+    "q": "What does the chapter identify as a key morale factor in a volunteer organization?",
+    "a": "Camaraderie and opportunities for cadets to lead and participate",
+    "w": [
+      "A guaranteed paycheck for every member",
+      "Eliminating all standards and expectations",
+      "Limiting activities to classroom instruction"
+    ],
+    "e": "The chapter lists friendships, hands-on activities, opportunities to fly, freedom to lead, and recognition among factors that support morale.",
+    "ch": 4
+  },
+  {
+    "q": "What does the intellectual standard of clarity ask a thinker to do?",
+    "a": "Make the meaning of an idea understandable and free from confusion",
+    "w": [
+      "Prove that an idea is popular",
+      "Ensure that an idea is emotionally appealing",
+      "Make an argument as long as possible"
+    ],
+    "e": "Clarity is one of the standards used to judge the quality of reasoning.",
+    "ch": 5
+  },
+  {
+    "q": "Why should a critical thinker examine the accuracy of information?",
+    "a": "To determine whether the information is true and reliable",
+    "w": [
+      "To determine whether the information agrees with personal preferences",
+      "To make sure the information is recent even if irrelevant",
+      "To avoid considering other evidence"
+    ],
+    "e": "Critical thinking requires checking whether claims are supported by accurate information.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of relevance when evaluating an argument?",
+    "a": "To determine whether the information relates to the issue being considered",
+    "w": [
+      "To determine whether the argument is entertaining",
+      "To determine whether the speaker has seniority",
+      "To determine whether the argument uses technical vocabulary"
+    ],
+    "e": "Relevant information directly bears on the question or decision.",
+    "ch": 5
+  },
+  {
+    "q": "What does the intellectual standard of depth emphasize?",
+    "a": "Recognizing and addressing the complexities of an issue",
+    "w": [
+      "Using as few facts as possible",
+      "Considering only the easiest part of a problem",
+      "Avoiding difficult questions"
+    ],
+    "e": "Depth requires going beyond surface-level treatment of complicated issues.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of a decision-making tool such as a flow chart?",
+    "a": "Show steps or decision paths in a process visually",
+    "w": [
+      "Replace all evidence with pictures",
+      "Record the history of a team's leadership positions",
+      "Measure a person's learning style"
+    ],
+    "e": "The chapter includes flow charts among tools that can help structure thinking and problem solving.",
+    "ch": 5
+  },
+  {
+    "q": "What does a 'monument to the status quo' represent in the chapter's creativity discussion?",
+    "a": "A familiar practice or system that resists change",
+    "w": [
+      "A memorial honoring an aviation pioneer",
+      "A formal award for creative performance",
+      "A new idea that has not been tested"
+    ],
+    "e": "The chapter explores how established habits and resistance to change can block creative solutions.",
+    "ch": 5
+  },
+  {
+    "q": "Why should a teacher or trainer use measurable learning objectives?",
+    "a": "They provide a clear way to determine whether students learned what was intended",
+    "w": [
+      "They allow the instructor to skip evaluation",
+      "They guarantee every student will learn at the same speed",
+      "They describe only the instructor's preferred teaching style"
+    ],
+    "e": "The chapter connects specific, measurable objectives with evaluating learning.",
+    "ch": 5
+  },
+  {
+    "q": "What should an instructor do before selecting a teaching method?",
+    "a": "Identify the learning objective and consider the learners and material",
+    "w": [
+      "Choose the most entertaining activity regardless of the objective",
+      "Select a method based only on the instructor's preference",
+      "Write the test before deciding what students should learn"
+    ],
+    "e": "Teaching methods should support the objective and fit the learning task.",
+    "ch": 5
+  },
+  {
+    "q": "What is one reason to assess students during or after instruction?",
+    "a": "To check whether they can demonstrate the intended knowledge or skill",
+    "w": [
+      "To determine which students deserve leadership positions",
+      "To avoid changing the lesson in the future",
+      "To compare students' personalities"
+    ],
+    "e": "Evaluation gives the instructor evidence of whether the learning objective has been achieved.",
+    "ch": 5
+  },
+  {
+    "q": "What is a key lesson of the chapter's discussion of critical thinking?",
+    "a": "Leaders can improve their thinking through deliberate study and practice",
+    "w": [
+      "Critical thinking is an inborn ability that cannot be developed",
+      "Leaders should avoid complex questions",
+      "Only formal education can produce good decisions"
+    ],
+    "e": "The chapter states that everyone can develop better critical thinking skills.",
+    "ch": 5
+  },
+  {
+    "q": "What is birth order theory concerned with?",
+    "a": "How a person's position among siblings may relate to personality and behavior",
+    "w": [
+      "How age determines military rank",
+      "How birth dates determine intelligence with certainty",
+      "How families choose a person's career"
+    ],
+    "e": "The chapter discusses birth order as one proposed influence on personality, while noting that it has critics.",
+    "ch": 6
+  },
+  {
+    "q": "What is one criticism of birth order theory described in Chapter 6?",
+    "a": "Other life events and family circumstances may explain personality better than birth order",
+    "w": [
+      "It has been proven to explain every personality trait",
+      "It applies only to identical twins",
+      "It ignores the effect of genetics entirely"
+    ],
+    "e": "The chapter notes that critics point to other influences, such as moves and economic shocks.",
+    "ch": 6
+  },
+  {
+    "q": "What does the Myers-Briggs Type Indicator attempt to describe?",
+    "a": "Preferences in how people perceive information and make decisions",
+    "w": [
+      "A person's intelligence score",
+      "A person's level of physical fitness",
+      "A person's place in the chain of command"
+    ],
+    "e": "The chapter includes the Myers-Briggs Type Indicator as one framework for describing personality preferences.",
+    "ch": 6
+  },
+  {
+    "q": "What is a defense mechanism?",
+    "a": "A way the mind may protect itself from anxiety or uncomfortable feelings",
+    "w": [
+      "A formal procedure for defending a military installation",
+      "A technique for persuading an audience",
+      "A method for measuring team morale"
+    ],
+    "e": "The chapter examines defense mechanisms in its discussion of motivation, behavior, and conflict.",
+    "ch": 6
+  },
+  {
+    "q": "Why should a leader avoid assuming that every disagreement is personal hostility?",
+    "a": "Conflict can arise from different needs, views, or circumstances",
+    "w": [
+      "All conflict is caused by deliberate disrespect",
+      "Disagreements are always signs of disloyalty",
+      "Conflict can be resolved only by punishment"
+    ],
+    "e": "The chapter explains that conflict is a normal part of working with people.",
+    "ch": 6
+  },
+  {
+    "q": "What does the chapter encourage leaders to do when they encounter prejudice?",
+    "a": "Challenge it and teach tolerance",
+    "w": [
+      "Ignore it to avoid making the team uncomfortable",
+      "Treat it as acceptable if it is expressed privately",
+      "Remove the person targeted by the prejudice"
+    ],
+    "e": "The chapter emphasizes the leader's responsibility to confront prejudice and help eliminate ignorance.",
+    "ch": 6
+  },
+  {
+    "q": "What is one way leaders can fight hate identified in the chapter?",
+    "a": "Teach tolerance",
+    "w": [
+      "Encourage stereotypes to be openly debated as facts",
+      "Avoid discussing differences among team members",
+      "Allow hateful conduct if it is intended as a joke"
+    ],
+    "e": "Teaching tolerance is one of the chapter's listed approaches for fighting hate.",
+    "ch": 6
+  },
+  {
+    "q": "What does the chapter's discussion of the Hawthorne studies emphasize about people at work?",
+    "a": "Social attention and group conditions can influence behavior",
+    "w": [
+      "Workers are motivated only by physical surroundings",
+      "People always work harder when they are ignored",
+      "Pay is the only influence on performance"
+    ],
+    "e": "The Hawthorne studies are included in the chapter's examination of motivation and behavior.",
+    "ch": 6
+  },
+  {
+    "q": "Why should leaders understand the effects of obedience to authority?",
+    "a": "People may follow authority even when they should question an instruction",
+    "w": [
+      "Authority figures are always correct",
+      "Followers should never question any instruction",
+      "Obedience eliminates the need for ethical judgment"
+    ],
+    "e": "The chapter's discussion of the Milgram experiment highlights the influence of authority on behavior.",
+    "ch": 6
+  },
+  {
+    "q": "How does understanding individual differences help a leader?",
+    "a": "It helps the leader communicate with and support team members more effectively",
+    "w": [
+      "It allows the leader to use one approach with everyone",
+      "It removes the need to set common standards",
+      "It guarantees that conflict will never occur"
+    ],
+    "e": "The chapter stresses that people are unique and that understanding them is central to leadership.",
+    "ch": 6
+  },
+  {
+    "q": "What is self-motivation in the emotional intelligence model?",
+    "a": "Using personal drive and goals to guide oneself toward action",
+    "w": [
+      "Relying on others to provide every instruction",
+      "Avoiding difficult tasks to protect confidence",
+      "Motivating followers through rank alone"
+    ],
+    "e": "Self-motivation is one of the five components of emotional intelligence in Chapter 7.",
+    "ch": 7
+  },
+  {
+    "q": "What is management by exception—active?",
+    "a": "The leader watches for deviations and takes corrective action when problems arise",
+    "w": [
+      "The leader waits until the entire mission fails before acting",
+      "The leader avoids monitoring performance",
+      "The leader rewards every action regardless of results"
+    ],
+    "e": "The chapter's transactional leadership discussion includes management by exception as a way of responding to departures from standards.",
+    "ch": 7
+  },
+  {
+    "q": "What is management by exception—passive?",
+    "a": "The leader waits until problems become serious before intervening",
+    "w": [
+      "The leader continuously coaches each follower",
+      "The leader gives rewards for meeting agreed goals",
+      "The leader encourages followers to challenge assumptions"
+    ],
+    "e": "Passive management by exception involves delayed intervention after problems become apparent.",
+    "ch": 7
+  },
+  {
+    "q": "What is personal mastery in a learning organization?",
+    "a": "An individual's ongoing commitment to learning and developing their capabilities",
+    "w": [
+      "A leader's control over every team member",
+      "A system for measuring an organization's finances",
+      "A method of assigning people to tasks"
+    ],
+    "e": "Personal mastery is one of the five disciplines associated with learning organizations.",
+    "ch": 7
+  },
+  {
+    "q": "What is team learning?",
+    "a": "A process in which members develop their ability to think and learn together",
+    "w": [
+      "A system where each member studies alone",
+      "A competition in which only one person can succeed",
+      "A method of training based only on memorization"
+    ],
+    "e": "Team learning is one of Senge's five disciplines for building a learning organization.",
+    "ch": 7
+  },
+  {
+    "q": "What does the path-goal model ask a leader to do?",
+    "a": "Clarify goals, help followers find a path, and remove obstacles",
+    "w": [
+      "Set goals without explaining them",
+      "Use the same behavior regardless of follower needs",
+      "Focus only on the leader's personal objectives"
+    ],
+    "e": "The model emphasizes leader actions that make it easier for followers to achieve goals.",
+    "ch": 7
+  },
+  {
+    "q": "What does the Leadership Grid compare?",
+    "a": "A leader's concern for production and concern for people",
+    "w": [
+      "A leader's age and years of service",
+      "A team's size and budget",
+      "A follower's knowledge and physical ability"
+    ],
+    "e": "The Leadership Grid is presented as a way to compare task and people concerns.",
+    "ch": 7
+  },
+  {
+    "q": "What is legitimate power?",
+    "a": "Influence that comes from a person's formal position or role",
+    "w": [
+      "Influence based on specialized knowledge",
+      "Influence based on personal admiration",
+      "Influence based on the ability to provide rewards"
+    ],
+    "e": "Legitimate power is associated with a recognized position in an organization.",
+    "ch": 7
+  },
+  {
+    "q": "What is expert power?",
+    "a": "Influence that comes from knowledge or specialized skill",
+    "w": [
+      "Influence that comes only from rank",
+      "Influence based on fear of punishment",
+      "Influence based on control of rewards"
+    ],
+    "e": "Expert power comes from a person's competence and knowledge.",
+    "ch": 7
+  },
+  {
+    "q": "What is referent power?",
+    "a": "Influence based on others' respect, admiration, or identification with a person",
+    "w": [
+      "Influence based on a formal regulation",
+      "Influence based on technical knowledge alone",
+      "Influence based on the ability to punish"
+    ],
+    "e": "Referent power comes from personal qualities that lead others to identify with or admire the leader.",
+    "ch": 7
+  },
+  {
+    "q": "What is the goal of an effective essay's opening paragraph?",
+    "a": "Introduce the subject and establish the direction or main point of the essay",
+    "w": [
+      "Present every supporting detail",
+      "Repeat the conclusion before the argument",
+      "List all objections without stating a position"
+    ],
+    "e": "The chapter treats the opening paragraph as the introduction to the essay's purpose and argument.",
+    "ch": 8
+  },
+  {
+    "q": "What is the purpose of a conclusion in an essay or speech?",
+    "a": "Bring the main ideas together and leave the audience with a clear final message",
+    "w": [
+      "Introduce several unrelated new topics",
+      "Repeat every sentence from the opening",
+      "Provide all supporting evidence for the first time"
+    ],
+    "e": "The conclusion should reinforce the central message and provide a sense of completion.",
+    "ch": 8
+  },
+  {
+    "q": "What is brainstorming intended to help a writer overcome?",
+    "a": "Difficulty generating ideas or getting started",
+    "w": [
+      "A lack of grammar rules",
+      "An inability to cite sources",
+      "A problem with the final paragraph only"
+    ],
+    "e": "The chapter describes brainstorming as a technique for generating ideas when beginning a writing task.",
+    "ch": 8
+  },
+  {
+    "q": "What is a staff study designed to provide?",
+    "a": "A structured analysis of a problem with recommendations for a decision",
+    "w": [
+      "A casual summary of a meeting",
+      "A record of a cadet's attendance",
+      "A personal biography of the commander"
+    ],
+    "e": "The chapter includes the staff study as a written method for recommending change.",
+    "ch": 8
+  },
+  {
+    "q": "Which speaking method involves delivering a speech from a complete written text?",
+    "a": "Manuscript speaking",
+    "w": [
+      "Impromptu speaking",
+      "Extemporaneous speaking",
+      "Memorized speaking"
+    ],
+    "e": "Manuscript speaking involves reading a prepared text rather than relying on memory or brief notes.",
+    "ch": 8
+  },
+  {
+    "q": "Which speaking method involves speaking with little or no preparation?",
+    "a": "Impromptu speaking",
+    "w": [
+      "Manuscript speaking",
+      "Memorized speaking",
+      "Extemporaneous speaking"
+    ],
+    "e": "Impromptu speaking is delivered with little or no advance preparation.",
+    "ch": 8
+  },
+  {
+    "q": "Why should a speaker use signposts?",
+    "a": "They help the audience follow the organization and transitions of the speech",
+    "w": [
+      "They replace the need for an outline",
+      "They provide a way to avoid answering questions",
+      "They are used only to introduce quotations"
+    ],
+    "e": "Signposts are verbal cues that guide listeners through the presentation.",
+    "ch": 8
+  },
+  {
+    "q": "What should a job applicant do before an interview?",
+    "a": "Prepare by learning about the position and organizing examples of relevant qualifications",
+    "w": [
+      "Avoid reviewing the job description",
+      "Memorize answers without understanding them",
+      "Wait until the interview to learn about the organization"
+    ],
+    "e": "The chapter discusses interview preparation as an important career communication skill.",
+    "ch": 8
+  },
+  {
+    "q": "What is one reason a résumé should emphasize relevant accomplishments?",
+    "a": "It helps an employer see how the applicant's experience fits the position",
+    "w": [
+      "It makes the résumé longer regardless of relevance",
+      "It avoids describing the applicant's skills",
+      "It guarantees that the applicant will be hired"
+    ],
+    "e": "A résumé is a focused document that presents qualifications relevant to an opportunity.",
+    "ch": 8
+  },
+  {
+    "q": "Why should professional communication avoid unnecessary jargon?",
+    "a": "It can make the message harder for the audience to understand",
+    "w": [
+      "Jargon always makes writing more accurate",
+      "Jargon is required in every formal document",
+      "It prevents the audience from asking questions"
+    ],
+    "e": "The chapter emphasizes clear communication that is appropriate for the audience.",
+    "ch": 8
   }
 ]
