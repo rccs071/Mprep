@@ -2308,5 +2308,753 @@
     ],
     "e": "The chapter lists respecting passwords, avoiding malware, and respecting copyright among basic cyber ethics practices.",
     "ch": 7
+  },
+  {
+    "q": "What does an airfoil's aspect ratio compare?",
+    "a": "Its wingspan with its average chord",
+    "w": [
+      "Its weight with its lift",
+      "Its length with its height",
+      "Its speed with its angle of attack"
+    ],
+    "e": "Aspect ratio is the relationship between wing span and chord; long, narrow glider wings have high aspect ratios.",
+    "ch": 1
+  },
+  {
+    "q": "What do dive brakes or spoilers on a glider create when deployed?",
+    "a": "Additional drag",
+    "w": [
+      "Additional thrust",
+      "A stronger updraft",
+      "A reduction in weight"
+    ],
+    "e": "The study guide identifies deployed spoilers as creating drag, helping the glider descend.",
+    "ch": 1
+  },
+  {
+    "q": "Why is a small weight such as a penny added ahead of a foam glider's center of gravity?",
+    "a": "To move the center of gravity forward and improve balance",
+    "w": [
+      "To increase the wing area",
+      "To reduce the glider's aspect ratio",
+      "To create additional thrust"
+    ],
+    "e": "The study guide's glider exercise describes adding weight ahead of the center of gravity.",
+    "ch": 1
+  },
+  {
+    "q": "What is the heat source used to fill a hot-air balloon's envelope called?",
+    "a": "The burner",
+    "w": [
+      "The gondola",
+      "The parachute valve",
+      "The venturi"
+    ],
+    "e": "The burner heats the air inside the envelope to provide buoyancy.",
+    "ch": 1
+  },
+  {
+    "q": "Which fuel does the study guide identify as commonly used in hot-air balloon burners?",
+    "a": "Propane",
+    "w": [
+      "Gasoline",
+      "Diesel",
+      "Liquid hydrogen"
+    ],
+    "e": "The guide identifies propane as the lightweight, low-carbon fuel used by hot-air balloon burners.",
+    "ch": 1
+  },
+  {
+    "q": "What is the main fabric body of a hot-air balloon called?",
+    "a": "The envelope",
+    "w": [
+      "The gondola",
+      "The burner",
+      "The basket frame"
+    ],
+    "e": "The envelope is the large fabric portion that contains the heated air.",
+    "ch": 1
+  },
+  {
+    "q": "What device inside a hot-air balloon's envelope allows the pilot to release hot air to descend?",
+    "a": "The parachute valve",
+    "w": [
+      "The burner nozzle",
+      "The ballast ring",
+      "The venturi valve"
+    ],
+    "e": "The parachute valve allows heated air to escape from the envelope.",
+    "ch": 1
+  },
+  {
+    "q": "How can a hot-air balloon pilot influence horizontal direction despite having no direct horizontal control?",
+    "a": "By seeking different wind directions at different altitudes",
+    "w": [
+      "By steering the burner left or right",
+      "By changing the basket's weight",
+      "By opening the parachute valve on one side"
+    ],
+    "e": "The study guide explains that winds can differ with altitude, allowing a pilot to seek a desired direction.",
+    "ch": 1
+  },
+  {
+    "q": "What is the average lift range per 1,000 cubic feet of hot-air balloon volume given in the study guide?",
+    "a": "About 17 to 20 pounds",
+    "w": [
+      "About 2 to 5 pounds",
+      "About 40 to 50 pounds",
+      "About 100 to 120 pounds"
+    ],
+    "e": "The answer key uses 17 and 20 pounds per 1,000 cubic feet for its balloon payload example.",
+    "ch": 1
+  },
+  {
+    "q": "What is the first step in the study guide's method for calculating a reading assignment's daily workload?",
+    "a": "Divide the total pages by the number of days available",
+    "w": [
+      "Multiply the total pages by the number of days",
+      "Subtract the number of days from the total pages",
+      "Divide the number of minutes by the number of chapters"
+    ],
+    "e": "The guide first divides total pages by days to determine the pages to read each day.",
+    "ch": 1
+  },
+  {
+    "q": "What is the source of electrical power for the spark plugs in a typical reciprocating aircraft engine?",
+    "a": "The magnetos",
+    "w": [
+      "The alternator alone",
+      "The battery charger",
+      "The carburetor"
+    ],
+    "e": "The study guide identifies magnetos as the source of electrical power for the spark plugs.",
+    "ch": 2
+  },
+  {
+    "q": "Where are most aircraft carburetors located?",
+    "a": "On the engine",
+    "w": [
+      "Inside the fuel tank",
+      "At the tail of the aircraft",
+      "Inside the landing gear"
+    ],
+    "e": "The study guide asks cadets to identify the carburetor's location on the engine.",
+    "ch": 2
+  },
+  {
+    "q": "As an aircraft climbs into thinner air, which cockpit control adjusts the amount of fuel entering the intake phase?",
+    "a": "The mixture control",
+    "w": [
+      "The throttle friction lock",
+      "The carburetor heat control",
+      "The propeller pitch control"
+    ],
+    "e": "The mixture control adjusts fuel flow to account for changes in air density.",
+    "ch": 2
+  },
+  {
+    "q": "What does the word 'cycle' mean in the context of engine operation?",
+    "a": "A recurring series of events",
+    "w": [
+      "A single ignition spark",
+      "A one-time increase in thrust",
+      "A measurement of fuel pressure"
+    ],
+    "e": "The study guide defines a cycle as a recurring series of events.",
+    "ch": 2
+  },
+  {
+    "q": "What does the number in an airport's runway designation generally represent?",
+    "a": "The runway's magnetic direction rounded to the nearest ten degrees",
+    "w": [
+      "The runway's length in hundreds of feet",
+      "The airport's elevation above sea level",
+      "The runway's width in feet"
+    ],
+    "e": "Runway numbers correspond to the magnetic direction of the runway, with the final zero omitted.",
+    "ch": 2
+  },
+  {
+    "q": "What does the letter 'L' in an airport runway designation such as 18L indicate?",
+    "a": "Left runway",
+    "w": [
+      "Long runway",
+      "Landing runway",
+      "Local runway"
+    ],
+    "e": "The letter distinguishes parallel runways; L indicates left.",
+    "ch": 2
+  },
+  {
+    "q": "What does the number 1177 in the Cherokee airport example identify?",
+    "a": "The airport's elevation in feet above sea level",
+    "w": [
+      "The runway length",
+      "The airport's radio frequency",
+      "The runway's magnetic heading"
+    ],
+    "e": "The study guide's chart example identifies 1177 as the airport elevation.",
+    "ch": 2
+  },
+  {
+    "q": "What does a star next to an airport symbol on a sectional chart indicate in the Cherokee example?",
+    "a": "A rotating beacon is present",
+    "w": [
+      "The airport has a control tower",
+      "The airport is closed to civilian aircraft",
+      "The airport has a paved runway"
+    ],
+    "e": "The study guide's chart example uses the star to identify a rotating beacon.",
+    "ch": 2
+  },
+  {
+    "q": "What is the purpose of the phonetic alphabet in aviation communications?",
+    "a": "To make letters easier to distinguish over radio transmissions",
+    "w": [
+      "To replace all numerical call signs",
+      "To identify aircraft engine types",
+      "To encode messages for security"
+    ],
+    "e": "The phonetic alphabet reduces confusion when letters are transmitted by radio.",
+    "ch": 2
+  },
+  {
+    "q": "What does UNICOM provide at an airport?",
+    "a": "A common radio communication service for airport advisory information",
+    "w": [
+      "A system for controlling all aircraft worldwide",
+      "A satellite navigation signal",
+      "A weather radar image"
+    ],
+    "e": "UNICOM is a common airport advisory frequency used for communication at airports without tower control.",
+    "ch": 2
+  },
+  {
+    "q": "What is an air mass?",
+    "a": "A large body of air with relatively uniform temperature and moisture characteristics",
+    "w": [
+      "A narrow band of high-altitude wind",
+      "A column of air rotating beneath a thunderstorm",
+      "A layer of clouds at a fixed altitude"
+    ],
+    "e": "The study guide defines air masses by their source region and physical characteristics.",
+    "ch": 3
+  },
+  {
+    "q": "What is the source region of an air mass?",
+    "a": "The area where the air mass develops and acquires its characteristics",
+    "w": [
+      "The place where a front first produces rain",
+      "The point where a jet stream reaches its highest speed",
+      "The location where a thunderstorm dissipates"
+    ],
+    "e": "An air mass takes on temperature and moisture characteristics from its source region.",
+    "ch": 3
+  },
+  {
+    "q": "What does the lowercase letter 'm' indicate in an air-mass classification?",
+    "a": "Maritime, meaning it formed over water",
+    "w": [
+      "Mountain, meaning it formed at high altitude",
+      "Moderate, meaning it has mild temperatures",
+      "Moving, meaning it is part of a front"
+    ],
+    "e": "The study guide uses m for maritime and c for continental air masses.",
+    "ch": 3
+  },
+  {
+    "q": "What does the lowercase letter 'c' indicate in an air-mass classification?",
+    "a": "Continental, meaning it formed over land",
+    "w": [
+      "Cold, meaning it is always below freezing",
+      "Circulating, meaning it is part of a cyclone",
+      "Cloudy, meaning it contains precipitation"
+    ],
+    "e": "The study guide uses c for continental and m for maritime air masses.",
+    "ch": 3
+  },
+  {
+    "q": "What is a stationary front?",
+    "a": "A boundary between air masses that are not moving enough to displace one another",
+    "w": [
+      "A boundary where warm air overtakes cold air",
+      "A boundary where cold air advances rapidly",
+      "A boundary where a thunderstorm becomes mature"
+    ],
+    "e": "A stationary front occurs when air masses meet but neither is strong enough to force movement.",
+    "ch": 3
+  },
+  {
+    "q": "What is the eye of a hurricane?",
+    "a": "The relatively calm center of the storm",
+    "w": [
+      "The outer edge where winds first increase",
+      "The highest cloud layer above the storm",
+      "The area where the storm first forms"
+    ],
+    "e": "The study guide identifies the center of a hurricane as the eye.",
+    "ch": 3
+  },
+  {
+    "q": "Which scale classifies hurricanes into five categories based on damage potential?",
+    "a": "Saffir-Simpson Hurricane Damage Potential Scale",
+    "w": [
+      "Fujita Wind Damage Scale",
+      "Beaufort Scale",
+      "Richter Scale"
+    ],
+    "e": "The study guide identifies the five-category Saffir-Simpson scale for hurricanes.",
+    "ch": 3
+  },
+  {
+    "q": "What is the primary danger identified in the study guide during a thunderstorm?",
+    "a": "Lightning",
+    "w": [
+      "Low cloud bases",
+      "Light rain",
+      "A drop in temperature"
+    ],
+    "e": "The answer key specifically identifies lightning as the most dangerous part of a thunderstorm.",
+    "ch": 3
+  },
+  {
+    "q": "Who developed the first rocket engine described in the study guide?",
+    "a": "Hero",
+    "w": [
+      "Sir Isaac Newton",
+      "Roger Bacon",
+      "Colonel William Congreve"
+    ],
+    "e": "The rocket history answer key gives Hero as the Greek inventor associated with the first rocket engine.",
+    "ch": 4
+  },
+  {
+    "q": "Who improved rocket accuracy in France by launching rockets through tubes?",
+    "a": "Jean Froissart",
+    "w": [
+      "Roger Bacon",
+      "Wernher von Braun",
+      "Robert Goddard"
+    ],
+    "e": "The study guide credits Jean Froissart with improving accuracy through tube launching.",
+    "ch": 4
+  },
+  {
+    "q": "Which scientist's laws of motion provided the scientific foundation for modern rocketry?",
+    "a": "Sir Isaac Newton",
+    "w": [
+      "Galileo Galilei",
+      "Albert Einstein",
+      "Johannes Kepler"
+    ],
+    "e": "The study guide credits Newton's laws of motion as the scientific foundation for modern rocketry.",
+    "ch": 4
+  },
+  {
+    "q": "Who designed rockets for military use in the 18th century?",
+    "a": "Colonel William Congreve",
+    "w": [
+      "Dr. Robert Goddard",
+      "Hero",
+      "Yuri Gagarin"
+    ],
+    "e": "The study guide identifies Colonel William Congreve in its rocket history section.",
+    "ch": 4
+  },
+  {
+    "q": "On what date did the Soviet Union launch Sputnik I?",
+    "a": "October 4, 1957",
+    "w": [
+      "January 31, 1958",
+      "April 12, 1961",
+      "July 20, 1969"
+    ],
+    "e": "Sputnik I was launched on October 4, 1957, becoming the first artificial satellite.",
+    "ch": 4
+  },
+  {
+    "q": "Who was the first American in space?",
+    "a": "Alan Shepard",
+    "w": [
+      "John Glenn",
+      "Neil Armstrong",
+      "Buzz Aldrin"
+    ],
+    "e": "The study guide identifies Alan Shepard as the first American in space.",
+    "ch": 4
+  },
+  {
+    "q": "Who was the first American to orbit Earth?",
+    "a": "John Glenn",
+    "w": [
+      "Alan Shepard",
+      "Yuri Gagarin",
+      "Neil Armstrong"
+    ],
+    "e": "John Glenn was the first American to orbit Earth.",
+    "ch": 4
+  },
+  {
+    "q": "On what date did Neil Armstrong become the first person to walk on the Moon?",
+    "a": "July 20, 1969",
+    "w": [
+      "October 4, 1957",
+      "May 5, 1961",
+      "April 12, 1961"
+    ],
+    "e": "The study guide identifies July 20, 1969, as the date of the first Moon landing and moonwalk.",
+    "ch": 4
+  },
+  {
+    "q": "What was the United States' first space station?",
+    "a": "Skylab",
+    "w": [
+      "Mir",
+      "Salyut 1",
+      "The International Space Station"
+    ],
+    "e": "The study guide identifies Skylab as the United States' first space station.",
+    "ch": 4
+  },
+  {
+    "q": "What launch vehicle carried Apollo 11 toward the Moon?",
+    "a": "Saturn V",
+    "w": [
+      "Atlas",
+      "Titan II",
+      "Space Shuttle"
+    ],
+    "e": "The study guide identifies the Saturn V as the Apollo 11 launch vehicle.",
+    "ch": 4
+  },
+  {
+    "q": "What is the universe?",
+    "a": "Everything that exists, including stars, planets, galaxies, and life",
+    "w": [
+      "Only the space between planets",
+      "The collection of planets orbiting the Sun",
+      "The region inside the Milky Way only"
+    ],
+    "e": "The study guide describes the universe as including all matter and space, not just our solar system.",
+    "ch": 5
+  },
+  {
+    "q": "What is the ionosphere?",
+    "a": "A region of the atmosphere identified by its electrical activity",
+    "w": [
+      "The lowest layer where most weather occurs",
+      "The region beyond the solar system",
+      "A ring of charged particles around Earth"
+    ],
+    "e": "The study guide identifies the ionosphere as an atmospheric region divided by electrical activity.",
+    "ch": 5
+  },
+  {
+    "q": "What is the primary cause of the Van Allen radiation belts?",
+    "a": "The Sun",
+    "w": [
+      "The Moon",
+      "Earth's oceans",
+      "The planet Jupiter"
+    ],
+    "e": "The study guide answer key identifies the Sun as the primary cause.",
+    "ch": 5
+  },
+  {
+    "q": "What are binary stars?",
+    "a": "Two stars that orbit a shared gravitational center",
+    "w": [
+      "Two stars that form a constellation",
+      "Two stars that are colliding",
+      "Two stars located in different galaxies"
+    ],
+    "e": "The study guide defines binary stars as pairs sharing the same gravitational center.",
+    "ch": 5
+  },
+  {
+    "q": "How far is Earth from the Sun according to the study guide?",
+    "a": "About 93 million miles",
+    "w": [
+      "About 25 million miles",
+      "About 150 million miles",
+      "About 250 million miles"
+    ],
+    "e": "The guide gives the average Earth-Sun distance as approximately 93 million miles.",
+    "ch": 5
+  },
+  {
+    "q": "What are sunspots?",
+    "a": "Darker, cooler areas on the Sun",
+    "w": [
+      "Short-lived high-energy discharges",
+      "Large clouds of gas between stars",
+      "Streams of charged particles around Earth"
+    ],
+    "e": "The study guide distinguishes sunspots from solar flares and solar prominences.",
+    "ch": 5
+  },
+  {
+    "q": "What are solar flares?",
+    "a": "Short-lived, high-energy discharges from the Sun",
+    "w": [
+      "Darker, cooler regions on the Sun",
+      "Large, long-lasting arcs of solar gas",
+      "Small rocky bodies orbiting the Sun"
+    ],
+    "e": "The study guide identifies solar flares as short-lived high-energy discharges.",
+    "ch": 5
+  },
+  {
+    "q": "What are solar prominences?",
+    "a": "Large, longer-lasting high-energy eruptions or arcs of solar material",
+    "w": [
+      "Darker, cooler areas on the Sun",
+      "Small pieces of rock orbiting Earth",
+      "Short-lived radio signals from satellites"
+    ],
+    "e": "The study guide distinguishes prominences from the shorter-lived solar flares.",
+    "ch": 5
+  },
+  {
+    "q": "Which planet is identified as the hottest in the study guide?",
+    "a": "Venus",
+    "w": [
+      "Mercury",
+      "Mars",
+      "Jupiter"
+    ],
+    "e": "The guide explains that Venus is the hottest planet, despite Mercury being closer to the Sun.",
+    "ch": 5
+  },
+  {
+    "q": "Which planet is described as having a large red spot and an atmosphere dominated by hydrogen and helium?",
+    "a": "Jupiter",
+    "w": [
+      "Mars",
+      "Venus",
+      "Mercury"
+    ],
+    "e": "The study guide describes Jupiter's atmosphere and its Giant Red Spot.",
+    "ch": 5
+  },
+  {
+    "q": "Which satellite series discovered the Van Allen radiation belts?",
+    "a": "Explorer",
+    "w": [
+      "LANDSAT",
+      "GOES",
+      "TIROS"
+    ],
+    "e": "The spacecraft study guide identifies the Explorer satellite series with the discovery of the Van Allen belts.",
+    "ch": 6
+  },
+  {
+    "q": "Which spacecraft series took pictures of the Moon in preparation for the Apollo landings?",
+    "a": "Ranger",
+    "w": [
+      "Mariner",
+      "Pioneer",
+      "Viking"
+    ],
+    "e": "The study guide identifies the Ranger spacecraft as photographing the Moon before Apollo landings.",
+    "ch": 6
+  },
+  {
+    "q": "Which spacecraft series flew by Venus and Mercury?",
+    "a": "Mariner",
+    "w": [
+      "Ranger",
+      "Viking",
+      "Voyager"
+    ],
+    "e": "The study guide identifies the Mariner series with Venus and Mercury flybys.",
+    "ch": 6
+  },
+  {
+    "q": "Which probes explored Jupiter and Saturn in the 1970s?",
+    "a": "Pioneer probes",
+    "w": [
+      "Ranger probes",
+      "Viking probes",
+      "Transit satellites"
+    ],
+    "e": "The spacecraft study guide identifies Pioneer probes in its discussion of Jupiter and Saturn.",
+    "ch": 6
+  },
+  {
+    "q": "Which spacecraft explored the environment of Mars in 1975?",
+    "a": "Viking",
+    "w": [
+      "Voyager",
+      "Ranger",
+      "Mariner"
+    ],
+    "e": "The study guide identifies the Viking series as exploring Mars in 1975.",
+    "ch": 6
+  },
+  {
+    "q": "What are the four parts of a satellite system listed in the study guide?",
+    "a": "People, space environment, subsystems, and launch",
+    "w": [
+      "Payload, orbit, fuel, and landing gear",
+      "Ground station, runway, control tower, and antenna",
+      "Solar panels, camera, rocket, and parachute"
+    ],
+    "e": "The study guide lists people, the space environment, subsystems, and launch as the four parts.",
+    "ch": 6
+  },
+  {
+    "q": "Which spacecraft project included the first American spacewalk?",
+    "a": "Project Gemini",
+    "w": [
+      "Project Mercury",
+      "Project Apollo",
+      "Project Skylab"
+    ],
+    "e": "The study guide associates Project Gemini with spacewalks.",
+    "ch": 6
+  },
+  {
+    "q": "Which project included the first American human spaceflight?",
+    "a": "Project Mercury",
+    "w": [
+      "Project Gemini",
+      "Project Apollo",
+      "Project Skylab"
+    ],
+    "e": "Project Mercury was the first U.S. manned spaceflight program.",
+    "ch": 6
+  },
+  {
+    "q": "Which space station was launched by the Soviet Union in 1971 and became the first space station?",
+    "a": "Salyut 1",
+    "w": [
+      "Skylab",
+      "Mir",
+      "Space Station Alpha"
+    ],
+    "e": "The study guide identifies Salyut 1 as the first space station.",
+    "ch": 6
+  },
+  {
+    "q": "What does MMU stand for in the spacecraft module?",
+    "a": "Manned Maneuvering Unit",
+    "w": [
+      "Mission Management Utility",
+      "Microgravity Measurement Unit",
+      "Manned Module Umbilical"
+    ],
+    "e": "The study guide identifies the Manned Maneuvering Unit as a device used for astronaut maneuvering outside a spacecraft.",
+    "ch": 6
+  },
+  {
+    "q": "What is cybercrime?",
+    "a": "A crime that involves a computer and/or a network",
+    "w": [
+      "Any mistake made while using a computer",
+      "A computer program that protects a network",
+      "A legal way to test a website's performance"
+    ],
+    "e": "Module 7 defines cybercrime as a crime involving a computer or network.",
+    "ch": 7
+  },
+  {
+    "q": "What is a cybercriminal?",
+    "a": "A person who commits crimes using digital technology",
+    "w": [
+      "A person who repairs computers",
+      "A network administrator responsible for security",
+      "A user who follows responsible online practices"
+    ],
+    "e": "Module 7 defines a cybercriminal as someone who conducts illegal activity using computers or other digital technology.",
+    "ch": 7
+  },
+  {
+    "q": "Which is an example of a cybercrime that uses a computer as a target?",
+    "a": "A denial-of-service attack",
+    "w": [
+      "Identity theft",
+      "Cyberbullying",
+      "Cyberstalking"
+    ],
+    "e": "Module 7 lists hacking, denial of service, malware, and botnets as computer-targeted crimes.",
+    "ch": 7
+  },
+  {
+    "q": "Which is an example of a cybercrime that uses a computer as a weapon?",
+    "a": "Identity theft",
+    "w": [
+      "A denial-of-service attack",
+      "Malware infection of a server",
+      "Creating a botnet"
+    ],
+    "e": "Module 7 lists identity theft, cyberbullying, software piracy, cyberstalking, and cyberwarfare as computer-as-weapon examples.",
+    "ch": 7
+  },
+  {
+    "q": "What is information security?",
+    "a": "Protecting private information from access by unauthorized users",
+    "w": [
+      "Preventing all Internet traffic",
+      "Maintaining the physical temperature of a computer",
+      "Ensuring that every website loads quickly"
+    ],
+    "e": "Module 7 identifies information security as protection against unauthorized access to private information.",
+    "ch": 7
+  },
+  {
+    "q": "What is network security?",
+    "a": "Defending networks against unauthorized access",
+    "w": [
+      "Protecting only the physical casing of a computer",
+      "Preventing users from creating passwords",
+      "Backing up files to a removable drive"
+    ],
+    "e": "Network security focuses on keeping unauthorized users from accessing network resources.",
+    "ch": 7
+  },
+  {
+    "q": "What is endpoint security?",
+    "a": "Securing the devices and access points connected to a network",
+    "w": [
+      "Protecting only a website's homepage",
+      "Securing the physical building where servers are stored",
+      "Encrypting only email messages"
+    ],
+    "e": "Module 7 includes endpoint security as protection for devices and access points on a network.",
+    "ch": 7
+  },
+  {
+    "q": "What is cyberwarfare?",
+    "a": "Using technology and networked devices to attack a nation",
+    "w": [
+      "Using a computer to play a strategy game",
+      "Testing a website with its owner's permission",
+      "Sharing information through a private network"
+    ],
+    "e": "Module 7 defines cyberwarfare as using technology to attack a nation through networks and computer devices.",
+    "ch": 7
+  },
+  {
+    "q": "Which action is specifically listed as a basic cyber ethics rule?",
+    "a": "Do not plagiarize",
+    "w": [
+      "Use another person's password if you know them well",
+      "Hide online activity by deleting browser history",
+      "Download copyrighted media without permission"
+    ],
+    "e": "Module 7 lists avoiding plagiarism among its basic cyber ethics guidelines.",
+    "ch": 7
+  },
+  {
+    "q": "Why can deleting or hiding online activity fail to erase its consequences?",
+    "a": "Websites, browsers, and services may retain logs of activity",
+    "w": [
+      "All deleted files are automatically published online",
+      "Internet activity is never recorded",
+      "Deleting a file makes it permanently public"
+    ],
+    "e": "Module 7 warns that services may log activity even when users believe it has been deleted or hidden.",
+    "ch": 7
   }
 ]
