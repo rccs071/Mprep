@@ -3056,5 +3056,731 @@
     ],
     "e": "Module 7 warns that services may log activity even when users believe it has been deleted or hidden.",
     "ch": 7
+  },
+  {
+    "q": "What two words are combined to form the term 'aerospace'?",
+    "a": "Air and space",
+    "w": [
+      "Aviation and science",
+      "Atmosphere and orbit",
+      "Aircraft and spacecraft"
+    ],
+    "e": "The study guide identifies aerospace as a combination of air and space.",
+    "ch": 1
+  },
+  {
+    "q": "What is the leading source of energy that drives the Earth's atmosphere and weather?",
+    "a": "The Sun",
+    "w": [
+      "The Moon",
+      "Earth's magnetic field",
+      "The ocean floor"
+    ],
+    "e": "Solar energy heats the Earth unevenly and drives atmospheric circulation.",
+    "ch": 1
+  },
+  {
+    "q": "What kind of rising air can a glider use to gain altitude on a sunny day?",
+    "a": "Thermals",
+    "w": [
+      "Jet streams",
+      "Microbursts",
+      "Cold fronts"
+    ],
+    "e": "Thermals are rising columns of warm air that gliders can use to climb.",
+    "ch": 1
+  },
+  {
+    "q": "What is ridge lift?",
+    "a": "Lift created when wind is forced upward by terrain such as a ridge or mountain",
+    "w": [
+      "Lift created by a balloon burner",
+      "Lift created by an aircraft's propeller",
+      "Lift created by a thunderstorm downdraft"
+    ],
+    "e": "Gliders can gain altitude when wind flows up the side of a ridge.",
+    "ch": 1
+  },
+  {
+    "q": "What is wave lift in glider operations?",
+    "a": "Lift associated with standing waves in the air downwind of mountains",
+    "w": [
+      "Lift produced by ocean waves",
+      "Lift produced by a jet engine",
+      "Lift produced by a hot-air balloon envelope"
+    ],
+    "e": "Mountain waves can create areas of rising air that gliders use to gain altitude.",
+    "ch": 1
+  },
+  {
+    "q": "Why do gliders generally have long, slender wings?",
+    "a": "To produce efficient lift with a high aspect ratio and reduced induced drag",
+    "w": [
+      "To create more engine thrust",
+      "To increase fuel capacity",
+      "To make the aircraft easier to taxi"
+    ],
+    "e": "Long, slender wings improve aerodynamic efficiency, allowing gliders to travel farther.",
+    "ch": 1
+  },
+  {
+    "q": "What is the basket of a hot-air balloon used for?",
+    "a": "Carrying the pilot and passengers",
+    "w": [
+      "Holding the heated air",
+      "Producing the burner flame",
+      "Releasing hot air from the envelope"
+    ],
+    "e": "The basket, or gondola, carries occupants and equipment beneath the envelope.",
+    "ch": 1
+  },
+  {
+    "q": "What historical event is associated with November 21, 1783 in the study guide?",
+    "a": "The first manned hot-air balloon flight by the Montgolfier brothers' balloon",
+    "w": [
+      "The first hydrogen balloon crossing the English Channel",
+      "The first powered airplane flight",
+      "The first manned rocket launch"
+    ],
+    "e": "The study guide highlights November 21, 1783, as the first manned hot-air balloon flight.",
+    "ch": 1
+  },
+  {
+    "q": "What is an aircraft, as defined in the study guide?",
+    "a": "A machine capable of flying through the air",
+    "w": [
+      "A machine that must have an engine",
+      "A vehicle that can only travel above the clouds",
+      "A machine that is heavier than air and uses wings"
+    ],
+    "e": "The guide's definition of an aircraft is any machine capable of flying through the air.",
+    "ch": 1
+  },
+  {
+    "q": "What does the word 'aeronautics' most directly relate to?",
+    "a": "The science or practice of flight through the atmosphere",
+    "w": [
+      "The study of stars and galaxies",
+      "The design of underwater vehicles",
+      "The study of Earth's internal structure"
+    ],
+    "e": "Aeronautics concerns flight within Earth's atmosphere.",
+    "ch": 1
+  },
+  {
+    "q": "In a reciprocating engine, during which stroke does the piston move downward as the fuel-air mixture enters the cylinder?",
+    "a": "Intake",
+    "w": [
+      "Compression",
+      "Power",
+      "Exhaust"
+    ],
+    "e": "During the intake stroke, the piston moves down and draws the fuel-air mixture into the cylinder.",
+    "ch": 2
+  },
+  {
+    "q": "During which stroke of a four-stroke engine is the fuel-air mixture compressed?",
+    "a": "Compression",
+    "w": [
+      "Intake",
+      "Power",
+      "Exhaust"
+    ],
+    "e": "The compression stroke squeezes the mixture before ignition.",
+    "ch": 2
+  },
+  {
+    "q": "During which stroke does combustion force the piston downward and produce power?",
+    "a": "Power",
+    "w": [
+      "Intake",
+      "Compression",
+      "Exhaust"
+    ],
+    "e": "The power stroke follows ignition and drives the piston downward.",
+    "ch": 2
+  },
+  {
+    "q": "During which stroke are burned gases expelled from a reciprocating engine cylinder?",
+    "a": "Exhaust",
+    "w": [
+      "Intake",
+      "Compression",
+      "Power"
+    ],
+    "e": "The exhaust stroke pushes combustion gases out of the cylinder.",
+    "ch": 2
+  },
+  {
+    "q": "What does a carburetor do in a reciprocating aircraft engine?",
+    "a": "Mixes fuel with air in the proper proportion for combustion",
+    "w": [
+      "Measures altitude above sea level",
+      "Controls the aircraft's rudder",
+      "Cools the engine oil"
+    ],
+    "e": "The carburetor prepares the fuel-air mixture supplied to the engine.",
+    "ch": 2
+  },
+  {
+    "q": "What happens to air pressure as air speeds up through a carburetor's venturi?",
+    "a": "The pressure decreases",
+    "w": [
+      "The pressure increases",
+      "The pressure stays exactly the same",
+      "The pressure becomes unrelated to airflow"
+    ],
+    "e": "The venturi speeds up airflow and lowers pressure, illustrating Bernoulli's principle.",
+    "ch": 2
+  },
+  {
+    "q": "What does the airport identifier OK6Ø in the study guide's Cherokee example represent?",
+    "a": "The airport's location identifier",
+    "w": [
+      "The runway's magnetic heading",
+      "The airport's elevation",
+      "The UNICOM frequency"
+    ],
+    "e": "The study guide uses OK6Ø as the Cherokee airport's identifier.",
+    "ch": 2
+  },
+  {
+    "q": "What radio frequency is listed for UNICOM at the Cherokee airport example?",
+    "a": "122.9 MHz",
+    "w": [
+      "118.0 MHz",
+      "121.5 MHz",
+      "123.45 MHz"
+    ],
+    "e": "The study guide's Cherokee chart example lists 122.9 for UNICOM.",
+    "ch": 2
+  },
+  {
+    "q": "What does the '38' in the Cherokee airport chart example indicate?",
+    "a": "The runway length is 3,800 feet",
+    "w": [
+      "The airport is 38 feet above sea level",
+      "The runway is 38 feet wide",
+      "The runway heading is 038 degrees"
+    ],
+    "e": "In the chart example, L 38 indicates a 3,800-foot runway.",
+    "ch": 2
+  },
+  {
+    "q": "What does the phonetic word 'Alpha' represent in aviation radio communication?",
+    "a": "The letter A",
+    "w": [
+      "The letter B",
+      "The letter E",
+      "The letter F"
+    ],
+    "e": "The phonetic alphabet assigns a distinct spoken word to each letter to reduce radio confusion.",
+    "ch": 2
+  },
+  {
+    "q": "On what date does the Northern Hemisphere experience the summer solstice in the study guide?",
+    "a": "June 21",
+    "w": [
+      "December 22",
+      "March 21",
+      "September 22"
+    ],
+    "e": "The study guide identifies June 21 as the date the Northern Hemisphere is tilted most directly toward the Sun.",
+    "ch": 3
+  },
+  {
+    "q": "On what date does the Northern Hemisphere experience the winter solstice in the study guide?",
+    "a": "December 22",
+    "w": [
+      "June 21",
+      "March 21",
+      "September 22"
+    ],
+    "e": "The study guide identifies December 22 as the winter solstice for the Northern Hemisphere.",
+    "ch": 3
+  },
+  {
+    "q": "What happens during the equinoxes around March 21 and September 22?",
+    "a": "The Sun's direct rays strike the equator",
+    "w": [
+      "The Northern Hemisphere is tilted most directly toward the Sun",
+      "The Northern Hemisphere is tilted most directly away from the Sun",
+      "Earth is closest to the Sun"
+    ],
+    "e": "The study guide identifies the spring and fall equinoxes as the dates when the Sun's direct rays strike the equator.",
+    "ch": 3
+  },
+  {
+    "q": "How does the Sun primarily heat Earth's surface?",
+    "a": "Through radiation",
+    "w": [
+      "Through conduction from space",
+      "Through friction with the atmosphere",
+      "Through sound waves"
+    ],
+    "e": "The study guide identifies radiation as the method by which solar energy reaches Earth.",
+    "ch": 3
+  },
+  {
+    "q": "Why does warm air tend to rise?",
+    "a": "It expands and becomes less dense than cooler surrounding air",
+    "w": [
+      "It becomes heavier than cooler air",
+      "It loses all of its moisture",
+      "It is pulled upward by Earth's magnetic field"
+    ],
+    "e": "Warm air molecules are farther apart, making the air less dense and more likely to rise.",
+    "ch": 3
+  },
+  {
+    "q": "What does the Beaufort Scale describe?",
+    "a": "Wind force or speed using observed effects",
+    "w": [
+      "Hurricane categories",
+      "Tornado damage ratings",
+      "Cloud height"
+    ],
+    "e": "The Beaufort Scale classifies wind strength based on observed conditions and effects.",
+    "ch": 3
+  },
+  {
+    "q": "What is dew point?",
+    "a": "The temperature at which air becomes saturated and condensation can begin",
+    "w": [
+      "The temperature at which water boils",
+      "The temperature at which clouds disappear",
+      "The highest temperature recorded during the day"
+    ],
+    "e": "When air cools to its dew point, water vapor may condense into liquid droplets.",
+    "ch": 3
+  },
+  {
+    "q": "What is a microburst?",
+    "a": "A strong, localized downdraft that spreads outward near the ground",
+    "w": [
+      "A small tornado that forms over water",
+      "A narrow band of high-altitude winds",
+      "A warm updraft inside a developing cloud"
+    ],
+    "e": "Microbursts can create dangerous wind changes near an aircraft, especially during takeoff or landing.",
+    "ch": 3
+  },
+  {
+    "q": "What is inertia?",
+    "a": "The tendency of an object to remain at rest or continue moving at constant velocity unless acted on by an outside force",
+    "w": [
+      "The force that pushes a rocket upward",
+      "The rate at which velocity changes",
+      "The amount of fuel carried by a rocket"
+    ],
+    "e": "Newton's First Law describes inertia.",
+    "ch": 4
+  },
+  {
+    "q": "What is acceleration?",
+    "a": "The rate of change of velocity with respect to time",
+    "w": [
+      "The tendency to remain in motion",
+      "The total distance traveled",
+      "The force produced by an engine"
+    ],
+    "e": "The study guide defines acceleration as the rate of change in velocity over time.",
+    "ch": 4
+  },
+  {
+    "q": "What formula expresses Newton's Second Law of Motion?",
+    "a": "F = ma",
+    "w": [
+      "E = mc²",
+      "P = IV",
+      "V = IR"
+    ],
+    "e": "Newton's Second Law states that force equals mass multiplied by acceleration.",
+    "ch": 4
+  },
+  {
+    "q": "What are the four major systems of a modern rocket listed in the study guide?",
+    "a": "Airframe, guidance, control, and propulsion",
+    "w": [
+      "Payload, fuel, landing gear, and communications",
+      "Engine, wings, cockpit, and brakes",
+      "Navigation, thermal, electrical, and recovery"
+    ],
+    "e": "The study guide lists airframe, guidance, control, and propulsion as the four major rocket systems.",
+    "ch": 4
+  },
+  {
+    "q": "Which rocket system provides the rocket's basic shape and structure?",
+    "a": "Airframe",
+    "w": [
+      "Guidance",
+      "Control",
+      "Propulsion"
+    ],
+    "e": "The airframe is the rocket's structure or outer body.",
+    "ch": 4
+  },
+  {
+    "q": "Which rocket system determines the desired trajectory?",
+    "a": "Guidance system",
+    "w": [
+      "Control system",
+      "Airframe",
+      "Propulsion system"
+    ],
+    "e": "The guidance system determines the rocket's intended path or trajectory.",
+    "ch": 4
+  },
+  {
+    "q": "Which rocket system keeps the rocket stable and makes corrections to its position?",
+    "a": "Control system",
+    "w": [
+      "Airframe",
+      "Payload",
+      "Propulsion system"
+    ],
+    "e": "The control system uses information from guidance to maintain the rocket's position and make corrections.",
+    "ch": 4
+  },
+  {
+    "q": "What is the rocket's payload?",
+    "a": "Whatever the rocket is carrying",
+    "w": [
+      "The outer skin of the rocket",
+      "The fuel and oxidizer only",
+      "The guidance computer"
+    ],
+    "e": "The study guide defines payload as the cargo or useful load carried by the rocket.",
+    "ch": 4
+  },
+  {
+    "q": "What are the two broad types of rocket propellant?",
+    "a": "Solid and liquid",
+    "w": [
+      "Gas and plasma",
+      "Kerosene and gasoline",
+      "Hydrogen and helium"
+    ],
+    "e": "The study guide identifies solid and liquid propellants.",
+    "ch": 4
+  },
+  {
+    "q": "What does the propulsion system do?",
+    "a": "Provides the thrust that moves the rocket",
+    "w": [
+      "Determines the rocket's destination",
+      "Carries the payload",
+      "Maintains the rocket's outer structure"
+    ],
+    "e": "The propulsion system includes the components directly associated with propelling the rocket.",
+    "ch": 4
+  },
+  {
+    "q": "What is the name of Earth's galaxy?",
+    "a": "The Milky Way",
+    "w": [
+      "Andromeda",
+      "Orion",
+      "The Sombrero Galaxy"
+    ],
+    "e": "The study guide identifies the Milky Way as Earth's home galaxy.",
+    "ch": 5
+  },
+  {
+    "q": "What is a constellation?",
+    "a": "A group of stars that appears to form an imaginary figure or pattern",
+    "w": [
+      "A cloud of gas and dust",
+      "A collection of planets orbiting a star",
+      "A pair of stars sharing a gravitational center"
+    ],
+    "e": "The study guide defines a constellation as a recognizable grouping of stars.",
+    "ch": 5
+  },
+  {
+    "q": "What is the name for the bodies that orbit the Sun together with the Sun itself?",
+    "a": "The solar system",
+    "w": [
+      "The Milky Way",
+      "The universe",
+      "The asteroid belt"
+    ],
+    "e": "The study guide defines the solar system as the Sun and the bodies orbiting it.",
+    "ch": 5
+  },
+  {
+    "q": "What is the smallest planet in the solar system according to the study guide?",
+    "a": "Mercury",
+    "w": [
+      "Mars",
+      "Venus",
+      "Pluto"
+    ],
+    "e": "The study guide identifies Mercury as the smallest planet.",
+    "ch": 5
+  },
+  {
+    "q": "Which planet rotates clockwise, opposite the direction of most planets?",
+    "a": "Venus",
+    "w": [
+      "Earth",
+      "Mars",
+      "Jupiter"
+    ],
+    "e": "The study guide notes Venus's unusual clockwise rotation.",
+    "ch": 5
+  },
+  {
+    "q": "What are Saturn's rings primarily made of?",
+    "a": "Icy and rocky particles ranging from small grains to larger pieces",
+    "w": [
+      "Solid metal plates",
+      "Liquid water",
+      "Clouds of hydrogen gas"
+    ],
+    "e": "The study guide describes Saturn's rings as icy and rocky particles.",
+    "ch": 5
+  },
+  {
+    "q": "What is a comet often described as in the study guide?",
+    "a": "A giant dirty snowball",
+    "w": [
+      "A small star",
+      "A frozen planet",
+      "A rocky moon"
+    ],
+    "e": "The study guide describes comets as mixtures of frozen gases, dust, and rock.",
+    "ch": 5
+  },
+  {
+    "q": "What is the difference between a meteoroid and a meteor?",
+    "a": "A meteoroid is a small body in space; a meteor is the visible event when it enters Earth's atmosphere",
+    "w": [
+      "A meteor is in space; a meteoroid has landed on Earth",
+      "They are two names for a comet",
+      "A meteoroid is a star; a meteor is a planet"
+    ],
+    "e": "The study guide distinguishes the object in space from the streak of light produced during atmospheric entry.",
+    "ch": 5
+  },
+  {
+    "q": "What is apogee?",
+    "a": "The point in an orbit farthest from Earth",
+    "w": [
+      "The point in an orbit closest to Earth",
+      "The point where a satellite enters the atmosphere",
+      "The point where a spacecraft leaves its launch vehicle"
+    ],
+    "e": "The spacecraft study guide identifies apogee as the farthest point in an orbit around Earth.",
+    "ch": 6
+  },
+  {
+    "q": "What is perigee?",
+    "a": "The point in an orbit closest to Earth",
+    "w": [
+      "The point in an orbit farthest from Earth",
+      "The point where a satellite changes direction",
+      "The point where a spacecraft reaches the Moon"
+    ],
+    "e": "Perigee is the closest point of an Earth orbit.",
+    "ch": 6
+  },
+  {
+    "q": "Which scientist's laws of planetary motion are used to describe satellite orbits in the spacecraft module?",
+    "a": "Johannes Kepler",
+    "w": [
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Robert Goddard"
+    ],
+    "e": "The study guide identifies Kepler in its section on orbital motion.",
+    "ch": 6
+  },
+  {
+    "q": "What is the primary purpose of a satellite's solar panels?",
+    "a": "Convert sunlight into electrical power",
+    "w": [
+      "Provide aerodynamic lift",
+      "Protect the satellite from micrometeoroids",
+      "Change the satellite's orbit directly"
+    ],
+    "e": "Solar panels provide electrical energy for satellite systems.",
+    "ch": 6
+  },
+  {
+    "q": "What is the purpose of a spacecraft's thermal-control system?",
+    "a": "Keep equipment within acceptable temperature limits",
+    "w": [
+      "Determine the satellite's orbit",
+      "Provide thrust for launch",
+      "Transmit commands to Earth"
+    ],
+    "e": "Thermal control helps protect spacecraft equipment from extreme hot and cold conditions.",
+    "ch": 6
+  },
+  {
+    "q": "What is the purpose of a spacecraft's command-and-control system?",
+    "a": "Receive, process, and carry out commands while managing spacecraft operations",
+    "w": [
+      "Provide the rocket's outer structure",
+      "Measure the spacecraft's payload weight",
+      "Create the satellite's solar power"
+    ],
+    "e": "The study guide identifies command and control as a key spacecraft subsystem.",
+    "ch": 6
+  },
+  {
+    "q": "What is the purpose of the Deep Space Network?",
+    "a": "Provide communications with spacecraft exploring deep space",
+    "w": [
+      "Track aircraft at local airports",
+      "Provide GPS signals to submarines",
+      "Broadcast television to home receivers"
+    ],
+    "e": "The spacecraft study guide says the Deep Space Network provides continuous communications for planetary spacecraft.",
+    "ch": 6
+  },
+  {
+    "q": "What does LANDSAT primarily observe?",
+    "a": "Natural resources and conditions on Earth's surface",
+    "w": [
+      "The surface of the Moon",
+      "The atmosphere of Jupiter",
+      "The interior of the Sun"
+    ],
+    "e": "LANDSAT is the natural-resources satellite series described in the study guide.",
+    "ch": 6
+  },
+  {
+    "q": "What was the purpose of the Transit satellite system?",
+    "a": "Provide accurate positioning information for Polaris missile submarines",
+    "w": [
+      "Transmit weather images to television stations",
+      "Relay communications for the Space Shuttle",
+      "Photograph the Moon before Apollo"
+    ],
+    "e": "The guide describes Transit as an early navigation satellite system used by Polaris submarines.",
+    "ch": 6
+  },
+  {
+    "q": "What does the study guide identify as one threat to satellite systems?",
+    "a": "Radiation, charged particles, solar flares, micrometeorites, and space debris",
+    "w": [
+      "Ocean tides and mountain winds",
+      "Airport traffic and runway lights",
+      "Clouds and ordinary rain"
+    ],
+    "e": "The guide identifies space radiation, charged particles, solar flares, micrometeorites, and debris as hazards to satellites.",
+    "ch": 6
+  },
+  {
+    "q": "What is a computer cookie?",
+    "a": "A small text file created by a web browser to store information",
+    "w": [
+      "A malicious program that encrypts files",
+      "A physical device used to connect to Wi-Fi",
+      "A password stored only on a server"
+    ],
+    "e": "Module 7 defines cookies as small text files created by a browser to store information.",
+    "ch": 7
+  },
+  {
+    "q": "What is a first-party cookie?",
+    "a": "A cookie created by the website a user is visiting",
+    "w": [
+      "A cookie created by a website the user is not visiting",
+      "A cookie that blocks all tracking",
+      "A cookie stored only by an Internet provider"
+    ],
+    "e": "Module 7 distinguishes first-party cookies from third-party cookies.",
+    "ch": 7
+  },
+  {
+    "q": "What is a third-party cookie?",
+    "a": "A cookie created by a website other than the one the user is directly visiting",
+    "w": [
+      "A cookie created by the current website",
+      "A cookie that is deleted when a browser closes",
+      "A cookie that encrypts network traffic"
+    ],
+    "e": "Module 7 defines third-party cookies as created by sites not directly visited by the user.",
+    "ch": 7
+  },
+  {
+    "q": "What is incognito mode designed to do?",
+    "a": "Prevent browsing history from being stored on the user's device",
+    "w": [
+      "Make a user completely anonymous online",
+      "Prevent websites from collecting any data",
+      "Encrypt all traffic between devices"
+    ],
+    "e": "Module 7 explains that incognito mode limits local browsing-history storage but does not make a user fully anonymous.",
+    "ch": 7
+  },
+  {
+    "q": "What is a virtual private network (VPN)?",
+    "a": "An Internet connection that encrypts traffic from a device to a private network",
+    "w": [
+      "A tool that deletes every digital footprint",
+      "A program that blocks all cookies",
+      "A public website that stores passwords"
+    ],
+    "e": "Module 7 defines a VPN as a connection that encrypts traffic from a device to a private network.",
+    "ch": 7
+  },
+  {
+    "q": "What is end-to-end encryption?",
+    "a": "A communication method that prevents unauthorized access to data while it is in transit between systems",
+    "w": [
+      "A method for hiding a user's browsing history on one device",
+      "A process for compressing large files",
+      "A way to store passwords in plain text"
+    ],
+    "e": "Module 7 defines end-to-end encryption as protecting data during transmission between systems.",
+    "ch": 7
+  },
+  {
+    "q": "What is an active digital footprint?",
+    "a": "Data a user intentionally leaves by sharing information online",
+    "w": [
+      "Data collected without the user's knowledge",
+      "A record of a computer's hardware serial numbers",
+      "Information stored only on a private server"
+    ],
+    "e": "Module 7 distinguishes active footprints from passive footprints.",
+    "ch": 7
+  },
+  {
+    "q": "What is a passive digital footprint?",
+    "a": "Data unintentionally left behind through online activity",
+    "w": [
+      "Information deliberately posted by a user",
+      "A profile created by a user for public viewing",
+      "A backup saved to a removable drive"
+    ],
+    "e": "Module 7 gives website visit tracking as an example of a passive footprint.",
+    "ch": 7
+  },
+  {
+    "q": "What is metadata?",
+    "a": "Descriptive data that contains information about other data",
+    "w": [
+      "A type of malware that steals passwords",
+      "A secure method of sending messages",
+      "A file that stores browser cookies"
+    ],
+    "e": "Module 7 gives date, time, and location as examples of metadata.",
+    "ch": 7
+  },
+  {
+    "q": "Why can metadata in a photograph create a privacy risk?",
+    "a": "It may reveal information such as the location where the photograph was taken",
+    "w": [
+      "It automatically deletes the photograph",
+      "It prevents the photograph from being viewed",
+      "It encrypts the photograph with a public key"
+    ],
+    "e": "Module 7 explains that photo metadata can expose latitude and longitude, potentially revealing a person's location.",
+    "ch": 7
   }
 ]
