@@ -328,5 +328,555 @@
     ],
     "e": "Reflection turns experience into learning.",
     "ch": 3
+  },
+  {
+    "q": "What is the primary role of a cadet noncommissioned officer in a cadet unit?",
+    "a": "To lead and develop junior cadets while helping accomplish the unit's mission",
+    "w": [
+      "To replace the squadron commander",
+      "To focus only on personal achievements",
+      "To avoid responsibility for team performance"
+    ],
+    "e": "Cadet NCOs are expected to lead by example, teach, mentor, and help the team succeed.",
+    "ch": 4
+  },
+  {
+    "q": "Why should a cadet NCO delegate appropriate tasks?",
+    "a": "To develop others and allow the team to accomplish more",
+    "w": [
+      "To avoid accountability",
+      "To make every task someone else's problem",
+      "To prevent junior cadets from learning"
+    ],
+    "e": "Delegation gives team members responsibility while the leader remains accountable for the outcome.",
+    "ch": 4
+  },
+  {
+    "q": "What is the difference between authority and responsibility?",
+    "a": "Authority is the right to direct action; responsibility is the obligation to perform or answer for duties",
+    "w": [
+      "They are identical in every situation",
+      "Responsibility means having no duties",
+      "Authority means being popular"
+    ],
+    "e": "Leaders need enough authority to carry out the responsibilities assigned to them.",
+    "ch": 4
+  },
+  {
+    "q": "What is an effective way for an NCO to correct a junior cadet?",
+    "a": "Address the specific behavior respectfully and explain the standard",
+    "w": [
+      "Embarrass the cadet in front of everyone",
+      "Ignore the problem permanently",
+      "Use personal insults to make the point"
+    ],
+    "e": "Corrections should be professional, specific, and focused on improving performance.",
+    "ch": 4
+  },
+  {
+    "q": "Why is follow-up important after assigning a task?",
+    "a": "It confirms progress, provides support, and checks that the task was completed",
+    "w": [
+      "It proves the leader does not trust anyone",
+      "It removes the need to explain the task",
+      "It guarantees there will be no mistakes"
+    ],
+    "e": "Delegation includes checking results and helping resolve obstacles.",
+    "ch": 4
+  },
+  {
+    "q": "What does it mean to lead from the front?",
+    "a": "Set the example through personal conduct and willingness to contribute",
+    "w": [
+      "Do every task without involving the team",
+      "Always stand physically at the front of a formation",
+      "Avoid listening to junior members"
+    ],
+    "e": "Leaders demonstrate the standards they expect others to meet.",
+    "ch": 4
+  },
+  {
+    "q": "Why should a team leader understand each member's abilities?",
+    "a": "To assign tasks appropriately and identify opportunities for development",
+    "w": [
+      "To rank members by popularity",
+      "To avoid training anyone",
+      "To ensure everyone receives identical tasks"
+    ],
+    "e": "Knowing team members helps leaders match people to tasks and build skills.",
+    "ch": 4
+  },
+  {
+    "q": "What is an important responsibility when supervising a team activity?",
+    "a": "Ensure people understand their roles, standards, and safety requirements",
+    "w": [
+      "Focus only on finishing quickly",
+      "Allow unclear assignments to continue",
+      "Assume safety is someone else's concern"
+    ],
+    "e": "Supervision includes clear expectations, risk awareness, and monitoring progress.",
+    "ch": 4
+  },
+  {
+    "q": "How should an NCO respond when a junior cadet asks for help?",
+    "a": "Listen, clarify the problem, and coach the cadet toward a solution",
+    "w": [
+      "Dismiss the question as weakness",
+      "Immediately take over every task",
+      "Tell the cadet not to ask questions"
+    ],
+    "e": "Coaching builds competence and confidence rather than creating dependence.",
+    "ch": 4
+  },
+  {
+    "q": "What is the value of recognizing good performance?",
+    "a": "It reinforces desired behavior and helps motivate the team",
+    "w": [
+      "It means standards no longer apply",
+      "It should replace all constructive feedback",
+      "It guarantees future success"
+    ],
+    "e": "Specific, sincere recognition shows people which actions contribute to the mission.",
+    "ch": 4
+  },
+  {
+    "q": "What is critical thinking?",
+    "a": "Carefully evaluating information and reasoning before reaching a conclusion",
+    "w": [
+      "Accepting the first explanation available",
+      "Making decisions only by instinct",
+      "Avoiding questions about assumptions"
+    ],
+    "e": "Critical thinking tests evidence, assumptions, and logic rather than accepting claims automatically.",
+    "ch": 5
+  },
+  {
+    "q": "What is a common first step in solving a problem?",
+    "a": "Clearly define the problem",
+    "w": [
+      "Choose a solution before understanding the issue",
+      "Assign blame immediately",
+      "Ignore available information"
+    ],
+    "e": "A clear problem statement helps keep the team focused on the actual issue.",
+    "ch": 5
+  },
+  {
+    "q": "What is an assumption?",
+    "a": "Something accepted as true without yet being proven",
+    "w": [
+      "A fact verified by multiple sources",
+      "A final decision",
+      "A task assigned to a team member"
+    ],
+    "e": "Identifying assumptions helps leaders determine what needs to be checked.",
+    "ch": 5
+  },
+  {
+    "q": "Why should leaders consider more than one possible solution?",
+    "a": "Different options may have different risks, costs, and benefits",
+    "w": [
+      "There is always only one possible answer",
+      "Comparing options wastes all planning time",
+      "It guarantees every option will work"
+    ],
+    "e": "Comparing alternatives helps leaders select a solution that fits the situation.",
+    "ch": 5
+  },
+  {
+    "q": "What is a decision-making criterion?",
+    "a": "A standard used to evaluate possible choices",
+    "w": [
+      "A personal insult",
+      "A task completion report",
+      "A method for avoiding responsibility"
+    ],
+    "e": "Criteria such as safety, time, resources, and mission needs help compare options.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of a decision matrix?",
+    "a": "To compare options against selected criteria in a structured way",
+    "w": [
+      "To replace all leadership judgment",
+      "To record attendance",
+      "To assign military ranks"
+    ],
+    "e": "A decision matrix makes trade-offs visible and can reduce arbitrary choices.",
+    "ch": 5
+  },
+  {
+    "q": "Why is it important to verify information before using it?",
+    "a": "Incorrect information can lead to poor decisions",
+    "w": [
+      "Information is always correct if it is recent",
+      "Verification is needed only for scientific topics",
+      "Opinions are more reliable than evidence"
+    ],
+    "e": "Checking sources and facts improves the quality of decisions.",
+    "ch": 5
+  },
+  {
+    "q": "What is cause-and-effect reasoning?",
+    "a": "Examining how one event or condition contributes to another",
+    "w": [
+      "Listing facts without connecting them",
+      "Choosing an answer randomly",
+      "Repeating a conclusion without evidence"
+    ],
+    "e": "Understanding causes can help leaders address the source of a problem instead of only its symptoms.",
+    "ch": 5
+  },
+  {
+    "q": "What is a useful response when evidence contradicts your initial opinion?",
+    "a": "Reconsider the opinion and adjust the conclusion if warranted",
+    "w": [
+      "Ignore the evidence",
+      "Attack the person presenting it",
+      "Keep the original opinion regardless"
+    ],
+    "e": "Good reasoning is willing to change when stronger evidence becomes available.",
+    "ch": 5
+  },
+  {
+    "q": "Why should a leader review the results of a decision?",
+    "a": "To learn whether the decision worked and what should change next time",
+    "w": [
+      "To prove the leader is never wrong",
+      "To avoid future planning",
+      "To assign blame for every setback"
+    ],
+    "e": "Reviewing outcomes turns experience into better future judgment.",
+    "ch": 5
+  },
+  {
+    "q": "What does emotional intelligence help a leader do?",
+    "a": "Recognize and manage emotions in oneself and understand others' emotions",
+    "w": [
+      "Avoid all emotional situations",
+      "Control other people completely",
+      "Ignore how actions affect teammates"
+    ],
+    "e": "Emotional intelligence supports self-awareness, self-management, empathy, and relationships.",
+    "ch": 6
+  },
+  {
+    "q": "What is empathy?",
+    "a": "The ability to understand or consider another person's perspective and feelings",
+    "w": [
+      "Agreeing with every request",
+      "Feeling responsible for every decision",
+      "Avoiding difficult conversations"
+    ],
+    "e": "Empathy helps leaders understand teammates without necessarily agreeing with them.",
+    "ch": 6
+  },
+  {
+    "q": "What is active listening?",
+    "a": "Giving full attention, seeking to understand, and responding thoughtfully",
+    "w": [
+      "Planning a reply while someone else speaks",
+      "Interrupting to correct every detail",
+      "Hearing words without considering meaning"
+    ],
+    "e": "Active listening uses attention, clarification, and feedback to confirm understanding.",
+    "ch": 6
+  },
+  {
+    "q": "Why is self-control important for leaders?",
+    "a": "It helps them respond thoughtfully instead of reacting impulsively",
+    "w": [
+      "It prevents leaders from showing any emotion",
+      "It makes feedback unnecessary",
+      "It guarantees that conflict will never occur"
+    ],
+    "e": "Managing reactions helps leaders remain professional under pressure.",
+    "ch": 6
+  },
+  {
+    "q": "What is resilience?",
+    "a": "The ability to recover, adapt, and keep functioning after difficulty",
+    "w": [
+      "Never experiencing stress",
+      "Refusing to change a plan",
+      "Avoiding responsibility after failure"
+    ],
+    "e": "Resilience helps individuals and teams learn from setbacks and continue working.",
+    "ch": 6
+  },
+  {
+    "q": "How can a leader build trust with team members?",
+    "a": "Be consistent, honest, competent, and respectful",
+    "w": [
+      "Make promises that cannot be kept",
+      "Hide important information",
+      "Apply standards differently based on popularity"
+    ],
+    "e": "Trust grows when actions match words and people are treated fairly.",
+    "ch": 6
+  },
+  {
+    "q": "What is conflict resolution intended to accomplish?",
+    "a": "Address disagreement constructively while protecting relationships and the mission",
+    "w": [
+      "Ensure one person always wins",
+      "Avoid discussing the issue",
+      "Make disagreements personal"
+    ],
+    "e": "Constructive resolution focuses on the issue, listens to perspectives, and seeks workable outcomes.",
+    "ch": 6
+  },
+  {
+    "q": "Why should leaders be aware of their own stress signals?",
+    "a": "Recognizing stress early can help them manage it before performance suffers",
+    "w": [
+      "Stress always improves judgment",
+      "Stress affects only junior members",
+      "Recognizing stress removes every challenge"
+    ],
+    "e": "Self-awareness helps leaders choose healthy coping strategies and seek support when needed.",
+    "ch": 6
+  },
+  {
+    "q": "What is the difference between sympathy and empathy?",
+    "a": "Sympathy is concern for someone's situation; empathy involves understanding their perspective or feelings",
+    "w": [
+      "Sympathy is always negative and empathy always positive",
+      "They are identical words with no distinction",
+      "Empathy means solving every problem for someone"
+    ],
+    "e": "Both can show care, but empathy emphasizes understanding another person's experience.",
+    "ch": 6
+  },
+  {
+    "q": "What should a leader do when a teammate appears overwhelmed?",
+    "a": "Check in privately, listen, and help identify appropriate support or adjustments",
+    "w": [
+      "Publicly criticize the teammate",
+      "Assume the teammate is lazy",
+      "Ignore the signs until the task fails"
+    ],
+    "e": "A supportive leader notices people, communicates respectfully, and responds within their role.",
+    "ch": 6
+  },
+  {
+    "q": "What is a leadership trait?",
+    "a": "A relatively consistent personal quality that can influence how someone leads",
+    "w": [
+      "A one-time task assignment",
+      "A written order",
+      "A measurement of team size"
+    ],
+    "e": "Trait approaches examine qualities such as integrity, confidence, and dependability.",
+    "ch": 7
+  },
+  {
+    "q": "What is a leadership behavior?",
+    "a": "An action or pattern of actions a leader demonstrates",
+    "w": [
+      "A person's job title",
+      "A unit's organizational chart",
+      "A permanent physical characteristic"
+    ],
+    "e": "Behavioral approaches focus on what leaders do, including task-oriented and people-oriented actions.",
+    "ch": 7
+  },
+  {
+    "q": "What is the central idea of situational leadership?",
+    "a": "Effective leadership methods depend partly on the people and circumstances involved",
+    "w": [
+      "One leadership style works in every situation",
+      "Leaders should never adjust their approach",
+      "Experience is unrelated to leadership"
+    ],
+    "e": "Situational approaches emphasize adapting direction and support to the needs of the team.",
+    "ch": 7
+  },
+  {
+    "q": "What is transformational leadership?",
+    "a": "Leadership that inspires people around a shared purpose and encourages growth and change",
+    "w": [
+      "Leadership based only on rewards and punishments",
+      "Leadership that avoids setting a vision",
+      "Leadership that focuses only on routine paperwork"
+    ],
+    "e": "Transformational leaders motivate people through vision, example, encouragement, and development.",
+    "ch": 7
+  },
+  {
+    "q": "What is transactional leadership?",
+    "a": "Leadership based largely on clear expectations, performance, and exchanges such as rewards or corrections",
+    "w": [
+      "Leadership that depends only on charisma",
+      "Leadership with no standards",
+      "Leadership that rejects all planning"
+    ],
+    "e": "Transactional methods can clarify tasks and expectations, especially in routine work.",
+    "ch": 7
+  },
+  {
+    "q": "What is servant leadership?",
+    "a": "A leadership approach that emphasizes serving and developing the people and community",
+    "w": [
+      "A leader gives away all responsibility",
+      "A leader avoids making decisions",
+      "A leader focuses only on personal recognition"
+    ],
+    "e": "Servant leaders prioritize the growth and well-being of others while supporting the mission.",
+    "ch": 7
+  },
+  {
+    "q": "What is the difference between task-oriented and relationship-oriented behavior?",
+    "a": "Task-oriented behavior focuses on accomplishing work; relationship-oriented behavior focuses on people and team interactions",
+    "w": [
+      "Task behavior is always wrong",
+      "Relationship behavior means ignoring the mission",
+      "They cannot be used together"
+    ],
+    "e": "Effective leaders often balance both depending on the situation.",
+    "ch": 7
+  },
+  {
+    "q": "Why is no single leadership style best for every situation?",
+    "a": "Teams, tasks, time constraints, and risks differ",
+    "w": [
+      "Leadership principles never apply",
+      "People cannot learn new skills",
+      "Leaders should avoid consistency"
+    ],
+    "e": "Different conditions call for different amounts of direction, support, and delegation.",
+    "ch": 7
+  },
+  {
+    "q": "What is an example of leading by example?",
+    "a": "Following the same standards of punctuality and preparation expected of the team",
+    "w": [
+      "Exempting yourself from team rules",
+      "Taking credit for others' work",
+      "Changing standards to suit yourself"
+    ],
+    "e": "A leader's behavior communicates which standards truly matter.",
+    "ch": 7
+  },
+  {
+    "q": "Why should cadets study multiple leadership theories?",
+    "a": "They gain different ways to understand people, behavior, and situations",
+    "w": [
+      "They can select a theory that removes all responsibility",
+      "Theories guarantee a promotion",
+      "Every theory gives identical advice"
+    ],
+    "e": "Leadership theories are lenses for understanding practice, not substitutes for judgment.",
+    "ch": 7
+  },
+  {
+    "q": "What is the main purpose of communication?",
+    "a": "To create shared understanding between people",
+    "w": [
+      "To speak as much as possible",
+      "To prove one person is correct",
+      "To send information without considering the receiver"
+    ],
+    "e": "Communication succeeds when the intended meaning is understood, not merely when words are sent.",
+    "ch": 8
+  },
+  {
+    "q": "What is feedback in the communication process?",
+    "a": "A response that shows how a message was received or understood",
+    "w": [
+      "Noise that should always be ignored",
+      "A message sent before the original",
+      "A type of written order only"
+    ],
+    "e": "Feedback helps the sender determine whether the message was understood.",
+    "ch": 8
+  },
+  {
+    "q": "What is a communication barrier?",
+    "a": "Anything that interferes with sending, receiving, or understanding a message",
+    "w": [
+      "A method for confirming understanding",
+      "A clear and concise instruction",
+      "A planned briefing"
+    ],
+    "e": "Noise, jargon, assumptions, emotions, and distractions can all become barriers.",
+    "ch": 8
+  },
+  {
+    "q": "Why should a speaker consider the audience?",
+    "a": "The audience's knowledge and needs affect how a message should be presented",
+    "w": [
+      "Every audience understands the same terms",
+      "The speaker should never adapt wording",
+      "Audience needs matter only in writing"
+    ],
+    "e": "Effective communicators choose language, detail, and examples that fit the listeners.",
+    "ch": 8
+  },
+  {
+    "q": "What makes an instruction clear?",
+    "a": "It states the task, relevant details, expected standard, and timing",
+    "w": [
+      "It uses as many technical terms as possible",
+      "It leaves key details unstated",
+      "It assumes everyone already knows the plan"
+    ],
+    "e": "Clear instructions reduce uncertainty and help people act correctly.",
+    "ch": 8
+  },
+  {
+    "q": "What is nonverbal communication?",
+    "a": "Communication through cues such as posture, facial expression, gestures, and tone",
+    "w": [
+      "Communication only through email",
+      "A message with no intended receiver",
+      "A written report"
+    ],
+    "e": "Nonverbal cues can reinforce or contradict spoken words.",
+    "ch": 8
+  },
+  {
+    "q": "Why is tone important when delivering a message?",
+    "a": "Tone can affect how the receiver interprets the speaker's intent",
+    "w": [
+      "Tone changes the factual content automatically",
+      "Tone matters only during formal speeches",
+      "Tone guarantees agreement"
+    ],
+    "e": "The same words can sound supportive, neutral, or hostile depending on delivery.",
+    "ch": 8
+  },
+  {
+    "q": "What is the purpose of a briefing?",
+    "a": "To provide organized information so people understand a situation, plan, or task",
+    "w": [
+      "To replace all written records",
+      "To entertain without informing",
+      "To prevent questions"
+    ],
+    "e": "A briefing should be structured around what the audience needs to know and do.",
+    "ch": 8
+  },
+  {
+    "q": "What is an effective way to confirm that instructions were understood?",
+    "a": "Ask the receiver to restate the key task or explain the next steps",
+    "w": [
+      "Ask only whether they heard you",
+      "Assume silence means agreement",
+      "Repeat the instruction louder without checking"
+    ],
+    "e": "A teach-back or read-back can reveal misunderstandings before they cause problems.",
+    "ch": 8
+  },
+  {
+    "q": "Why should sensitive information be shared only with appropriate people?",
+    "a": "It protects privacy and prevents unnecessary disclosure",
+    "w": [
+      "It makes communication less efficient in every case",
+      "It guarantees that information cannot be lost",
+      "It removes the need for accurate records"
+    ],
+    "e": "Good communication includes choosing the right audience and protecting information.",
+    "ch": 8
   }
 ]
