@@ -538,11 +538,11 @@ async function createSyncProfile(first,last,capid){const result=await sbRpc('cre
 function setSyncCode(code){try{localStorage.setItem('mp-sync-code',code)}catch(e){}}
 async function completeMpCadetWelcome(){
   const first=($('#mpWelcomeFirst')?.value||'').trim().toUpperCase();
-  const last=($('#mpWelcomeLast')?.value||'').trim().replace(/\\s+/g,' ');
+  const last=($('#mpWelcomeLast')?.value||'').trim().replace(/\s+/g,' ');
   const capid=($('#mpWelcomeCapid')?.value||'').trim();
   const err=$('#mpWelcomeError'),btn=$('#mpWelcomeContinue');
   if(!/^[A-Z]$/.test(first)){err.textContent='Enter one letter for your first initial.';return;}
-  if(!last||last.length>80||!/^[\\p{L}][\\p{L}' -]*$/u.test(last)){err.textContent='Enter your full last name using letters, spaces, apostrophes, or hyphens.';return;}
+  if(!last||last.length>80||!/^[\p{L}][\p{L}' -]*$/u.test(last)){err.textContent='Enter your full last name using letters, spaces, apostrophes, or hyphens.';return;}
   if(!/^[0-9]{6}$/.test(capid)){err.textContent='Enter your 6-digit CAPID.';return;}
   btn.disabled=true;err.textContent='Setting up your shared study profile…';
   try{
