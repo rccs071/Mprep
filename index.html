@@ -849,9 +849,24 @@ $('#detect').onclick=()=>{
 let F={pile:[],back:false,total:0,ok:0,no:0,missed:{},done:false};
 const know=()=>lsGet('mp-know',{});
 function startFlash(list){
-  const k=know(),only=lsGet('mp-fonly',false);
+  const k=know(),only=lsGet('mp-fonly',false),smart=lsGet('mp-fsmart',false),review=lsGet('mp-freview',{});
   let idx=Array.isArray(list)?list.slice():deck.map((_,i)=>i).filter(i=>inCh(deck[i])&&!(only&&k[deck[i].q]===1));
-  F={pile:shuf(idx),back:false,total:idx.length,ok:0,no:0,missed:{},done:false,note:''};drawFlash();
+  if(smart&&!Array.isArray(list))idx.sort((a,b)=>{
+    const da=Number(review[deck[a].q]?.due||0),db=Number(review[deck[b].q]?.due||0);
+    return da-db;
+  });
+  F={pile:smart?idx:shuf(idx),back:false,total:idx.length,ok:0,no:0,missed:{},done:false,note:''};drawFlash();
+}
+function rateFlashCard(rating){
+  if(!F.pile.length||!F.back)return;
+  const idx=F.pile[0],c=deck[idx],k=know(),review=lsGet('mp-freview',{});
+  markStudy();
+  const intervals={again:10*60*1000,good:24*60*60*1000,easy:4*24*60*60*1000};
+  review[c.q]={rating,due:Date.now()+intervals[rating],last:Date.now()};
+  lsSet('mp-freview',review);
+  if(rating==='again'){k[c.q]=0;F.no++;F.missed[idx]=1;F.pile.push(F.pile.shift());F.note='Scheduled to return soon.';}
+  else{k[c.q]=rating==='easy'?1:0;F.ok++;F.pile.shift();F.note='';}
+  lsSet('mp-know',k);if(!F.pile.length)F.done=true;F.back=false;drawFlash();
 }
 function markCard(v){
   if(!F.pile.length||!F.back)return;
@@ -864,8 +879,9 @@ function flipCard(){if(!F.pile.length)return;F.back=!F.back;if(F.back)markStudy(
 function drawFlash(){
   const el=$('#flash'),only=lsGet('mp-fonly',false);
   if(!deck.length){el.innerHTML='<div class="box"><p>No questions have been added yet. Check back soon.</p></div>';return;}
-  const top=chapBar()+'<label class="sub"><input type="checkbox" id="fonly"'+(only?' checked':'')+'> Hide cards I already know</label>';
-  const bind=()=>{const f=$('#fonly');if(f)f.onchange=()=>{lsSet('mp-fonly',f.checked);startFlash();};};
+  const smart=lsGet('mp-fsmart',false);
+  const top=chapBar()+'<div class="box" style="padding:.65rem .8rem"><label class="sub"><input type="checkbox" id="fonly"'+(only?' checked':'')+'> Hide cards I already know</label><label class="sub"><input type="checkbox" id="fsmart"'+(smart?' checked':'')+'> Smart review scheduling <span class="sub">· prioritize cards that are due</span></label></div>';
+  const bind=()=>{const f=$('#fonly');if(f)f.onchange=()=>{lsSet('mp-fonly',f.checked);startFlash();};const sm=$('#fsmart');if(sm)sm.onchange=()=>{lsSet('mp-fsmart',sm.checked);startFlash();};};
   if(F.done){
     const miss=Object.keys(F.missed).map(Number);
     el.innerHTML=top+'<div class="box pass"><h2>Round complete</h2><p>You went through all '+F.total+' card'+(F.total===1?'':'s')+'.'+
@@ -878,12 +894,15 @@ function drawFlash(){
   const c=deck[F.pile[0]],k=know(),mk=k[c.q]===1?' <span class="tag">Known</span>':k[c.q]===0?' <span class="tag">Still learning</span>':'';
   el.innerHTML=top+'<p class="sub"><b>'+F.pile.length+' card'+(F.pile.length===1?'':'s')+' left.</b> The pile only shrinks when you press &#10003;. A card you mark &#10007; stays in the pile. &#10003; '+F.ok+' &nbsp; &#10007; '+F.no+mk+(F.note?'<br><i>'+F.note+'</i>':'')+' <br><span class="kb">Space flips the card. Then press the right arrow for &#10003; or the left arrow for &#10007;.</span><span class="tc">Tap the card to flip it.</span></p>'+
     '<div class="fc'+(F.back?' back':'')+'" id="fcard" tabindex="0" role="button" aria-label="Flip card">'+esc(F.back?c.a:c.q)+'</div>'+
-    (F.back?'<div class="fbtns"><button class="b bno" id="fl" aria-label="I do not know this one">&#10007; I don\'t know</button><button class="b bok" id="fk" aria-label="I understand this one">&#10003; I understand</button></div>'
+    (F.back?(smart?'<div class="fbtns"><button class="b bno" id="frAgain">Again</button><button class="b alt" id="frGood">Good</button><button class="b bok" id="frEasy">Easy</button></div>':'<div class="fbtns"><button class="b bno" id="fl" aria-label="I do not know this one">&#10007; I don\'t know</button><button class="b bok" id="fk" aria-label="I understand this one">&#10003; I understand</button></div>')
       :'<p class="sub" style="text-align:center">Think of your answer, then flip the card.</p>')+
     '<div class="row"><button class="b alt" id="fr">Restart</button></div>';
   bind();
   $('#fcard').onclick=flipCard;
-  if(F.back){$('#fk').onclick=()=>markCard(1);$('#fl').onclick=()=>markCard(0);}
+  if(F.back){
+    if(smart){$('#frAgain').onclick=()=>rateFlashCard('again');$('#frGood').onclick=()=>rateFlashCard('good');$('#frEasy').onclick=()=>rateFlashCard('easy');}
+    else{$('#fk').onclick=()=>markCard(1);$('#fl').onclick=()=>markCard(0);}
+  }
   $('#fr').onclick=()=>startFlash();
 }
 document.addEventListener('keydown',e=>{
@@ -897,35 +916,55 @@ document.addEventListener('keydown',e=>{
 let Q=null;
 const qPool=()=>deck.filter(c=>c.w&&c.w.length);
 const qLen=()=>{const n=lsGet('mp-qn',20);return n>0?n:0;};
-function startQuiz(mode){
+const qTime=()=>Number(lsGet('mp-qtime',0))||0;
+let quizClock=null;
+function stopQuizClock(){if(quizClock){clearInterval(quizClock);quizClock=null;}}
+function quizRemaining(){return Q&&Q.duration?Math.max(0,Q.duration-(Date.now()-Q.startedAt)):0;}
+function formatQuizTime(ms){const sec=Math.ceil(ms/1000);return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');}
+function startQuizClock(){
+  stopQuizClock();if(!Q||!Q.duration||Q.i>=Q.order.length)return;
+  const tick=()=>{const el=$('#quizTimer');if(!el)return;const left=quizRemaining();el.textContent=formatQuizTime(left);if(left<=0){stopQuizClock();finishQuiz(true);}};
+  tick();quizClock=setInterval(tick,1000);
+}
+function finishQuiz(timedOut=false){
+  if(!Q)return;
+  stopQuizClock();Q.timedOut=timedOut;Q.i=Q.order.length;
+  if(Q.mode==='full'){const n=Q.order.length,pct=Math.round(Q.score/n*100),o=lsGet('mp-last',{});lsSet('mp-last',{pct,n,d:Date.now(),best:Math.max(o.best||0,pct),timedOut});}
+  drawQuiz();
+}
+function startQuiz(mode,topic){
   if(!deck.some(c=>c.w&&c.w.length)){$('#quiz').innerHTML='<div class="box"><p>No practice test questions have been added yet.</p></div>';Q=null;return;}
   const all=qPool();
   if(mode===undefined){Q=null;return quizMenu(all.length);}
-  const m=lsGet('mp-miss',{});let pool=shuf(mode==='misses'?all.filter(c=>m[c.q]):all);
+  const m=lsGet('mp-miss',{});let pool=shuf(mode==='misses'?all.filter(c=>m[c.q]):mode==='weak'?all.filter(c=>(c.ch?'Module '+c.ch:'Uncategorized')===topic):all);
   if(!pool.length){Q=null;return quizMenu(all.length);}
   const n=qLen();if(mode==='full'&&n&&n<pool.length)pool=pool.slice(0,n);
-  Q={mode,order:pool,i:0,score:0,res:null,opts:null,missed:[]};qAsk();
+  const minutes=qTime();
+  Q={mode,order:pool,i:0,score:0,res:null,opts:null,missed:[],duration:minutes?minutes*60*1000:0,startedAt:Date.now(),timedOut:false};qAsk();
 }
 function quizMenu(total){
   const k=missCount(),n=qLen(),len=n?Math.min(n,total):total,need=Math.ceil(len*0.8);
   $('#quiz').innerHTML='<div class="box"><h2>Practice Test</h2><div class="facts">'+
     '<div><b>Questions</b><span>'+len+' question'+(len===1?'':'s')+', picked at random from all modules</span></div>'+
     '<div><b>Passing score</b><span>80% or higher ('+need+' of '+len+' correct)</span></div></div>'+
+    '<label class="field">Time limit <select id="quizTimeChoice"><option value="60"'+(qTime()===60?' selected':'')+'>1:00 (1 hour)</option><option value="90"'+(qTime()===90?' selected':'')+'>1:30 (1 hour 30 minutes)</option><option value="120"'+(qTime()===120?' selected':'')+'>2:00 (2 hours)</option><option value="0"'+(qTime()===0?' selected':'')+'>No time limit</option></select></label>'+
     '<button class="b" onclick="startQuiz(\'full\')">Begin practice test</button>'+
     '<button class="b alt" '+(k?'':'disabled')+' onclick="startQuiz(\'misses\')">Practice my misses ('+k+')</button>'+
     '<p class="sub">You can change the number of questions in Settings. <span class="kb">On a computer, press 1 to 4 to answer.</span></p></div>';
+  const timeChoice=$('#quizTimeChoice');if(timeChoice)timeChoice.onchange=()=>{lsSet('mp-qtime',Number(timeChoice.value));};
 }
 function qAsk(){const c=Q.order[Q.i];Q.res=null;Q.opts=shuf([c.a,...shuf(c.w).slice(0,3)]);drawQuiz();}
 function qPick(k){const c=Q.order[Q.i],ok=Q.opts[k]===c.a;if(ok)Q.score++;else Q.missed.push({q:c.q,a:c.a,got:Q.opts[k],e:c.e});noteMiss(c.q,ok,Q.opts[k]);markStudy();Q.res=null;qNext();}
 function showMistakes(){Q.show=true;drawQuiz();}
-function qNext(){Q.i++;if(Q.i<Q.order.length)qAsk();else{if(Q.mode==='full'){const n=Q.order.length,pct=Math.round(Q.score/n*100),o=lsGet('mp-last',{});lsSet('mp-last',{pct,n,d:Date.now(),best:Math.max(o.best||0,pct)});}drawQuiz();}}
+function qNext(){Q.i++;if(Q.i<Q.order.length)qAsk();else finishQuiz(false);}
 function drawQuiz(){
   const el=$('#quiz');
   if(Q.i>=Q.order.length){
     const n=Q.order.length,pct=Math.round(Q.score/n*100),pass=pct>=80,full=Q.mode==='full';
-    el.innerHTML='<div class="box '+(full?(pass?'pass':'fail'):'')+'"><h2>'+(full?'Practice test finished':'Misses practice finished')+'</h2><div class="score">'+pct+'%</div>'+
+    stopQuizClock();
+    el.innerHTML='<div class="box '+(full?(pass?'pass':'fail'):'')+'"><h2>'+(Q.timedOut?'Time is up':(full?'Practice test finished':'Misses practice finished'))+'</h2><div class="score">'+pct+'%</div>'+
       '<p>You got '+Q.score+' of '+n+' correct.</p>'+
-      (full?'<p class="'+(pass?'good':'badtxt')+'">'+(pass?'PASS: You scored 80% or higher. You are ready for the Mitchell exam. Keep reviewing so it stays fresh.'
+      (full?'<p class="'+(pass?'good':'badtxt')+'">'+(Q.timedOut?'The time limit expired. Unanswered questions count as incorrect. ': '')+(pass?'PASS: You scored 80% or higher. You are ready for the Mitchell exam. Keep reviewing so it stays fresh.'
         :'NOT YET: You need 80% to pass. Use Show mistakes to review what you missed, then try again.')+'</p>'
         :'<p class="sub">Questions you got right are off your misses list now.</p>')+
       (Q.missed.length&&!Q.show?'<button class="b alt" onclick="showMistakes()">Show mistakes ('+Q.missed.length+')</button>':'')+'<button class="b" onclick="startQuiz(\''+Q.mode+'\')">Try again</button><button class="b alt" onclick="startQuiz()">Back to menu</button></div>'+
@@ -933,11 +972,12 @@ function drawQuiz(){
     return;
   }
   const c=Q.order[Q.i],r=Q.res;
-  el.innerHTML='<div class="box"><p class="sub">Question '+(Q.i+1)+' of '+Q.order.length+'</p><h2>'+esc(c.q)+'</h2><div class="grid">'+
+  el.innerHTML='<div class="box">'+(Q.duration?'<p class="sub" style="text-align:right">Time remaining: <b id="quizTimer">'+formatQuizTime(quizRemaining())+'</b></p>':'')+'<p class="sub">Question '+(Q.i+1)+' of '+Q.order.length+'</p><h2>'+esc(c.q)+'</h2><div class="grid">'+
     Q.opts.map((o,k)=>{let cls='';if(r){if(o===c.a)cls=' ok';else if(k===r.k)cls=' no';}
       return '<button class="opt'+cls+'" '+(r?'disabled':'onclick="qPick('+k+')"')+'>'+esc(o)+'</button>';}).join('')+'</div>'+
     (r?'<p class="'+(r.ok?'good':'badtxt')+'">'+(r.ok?'Correct':'Not quite')+'</p>'+(!r.ok&&c.e?'<p class="expl"><b>Why:</b> '+esc(c.e)+'</p>':'')+'<button class="b" id="qn" onclick="qNext()">'+(Q.i+1<Q.order.length?'Next question':'See score')+'</button>':'')+'</div>';
   const n=$('#qn');if(n)n.focus();
+  if(Q.duration)startQuizClock();
 }
 
 /* learn (Memorize)
@@ -1210,12 +1250,14 @@ function drawStats(){
     (p.last?'<div class="facts"><div><b>Latest practice test</b><span><strong>'+Number(p.last.pct||0)+'%</strong> · '+Number(p.last.n||0)+' questions'+(lastDate?' · '+lastDate:'')+'</span></div><div><b>Best recorded score</b><span><strong>'+Number(p.last.best||p.last.pct||0)+'%</strong></span></div></div>':'<p class="sub">No completed practice test is recorded yet.</p>')+
     '<p class="sub">Last study activity: '+esc(activityText)+'</p></div>'+
     '<div class="box"><h2>Module breakdown</h2>'+(Object.keys(p.topics).length?Object.entries(p.topics).map(([k,v])=>{const n=v.total?Math.round(v.known/v.total*100):0;return '<div class="item"><div style="flex:1"><b>'+esc(k)+'</b><div class="bar"><i style="width:'+n+'%"></i></div><span class="sub">'+v.known+'/'+v.total+' mastered · '+v.learned+' started in Memorize · '+v.misses+' recorded misses</span></div><b>'+n+'%</b></div>';}).join(''):'<p class="sub">No questions are loaded yet.</p>')+'</div>'+
+    '<div class="box"><h2>Smart weakness tracker</h2><p class="sub">Your focus areas are ranked using recorded wrong answers and questions you have not mastered yet.</p>'+(p.weak.length?p.weak.slice(0,5).map(([k,v],i)=>{const mastery=v.total?Math.round(v.known/v.total*100):0;return '<div class="item"><div style="flex:1"><b>'+(i+1)+'. '+esc(k)+'</b><div class="bar"><i style="width:'+mastery+'%"></i></div><span class="sub">'+v.misses+' recorded misses · '+(v.total-v.known)+' not mastered</span></div><b>'+mastery+'%</b></div>';}).join(''):'<p class="sub">Your weakness tracker will appear once study questions are loaded.</p>')+'<button class="b" id="statsWeakest" '+(p.weak.length?'':'disabled')+'>Practice weakest module</button></div>'+
     '<div class="box"><h2>Recommended next steps</h2>'+(p.weak.some(x=>x[1].misses>0)?p.weak.filter(x=>x[1].misses>0).slice(0,3).map(([k,v])=>'<p><b>'+esc(k)+'</b> — '+v.misses+' recorded misses and '+(v.total-v.known)+' questions not yet mastered.</p>').join(''):'<p class="sub">No weak module has been identified from your recorded misses. Keep working through the deck and take a practice test when you are ready.</p>')+
     '<button class="b" id="statsMissed" '+(p.missed?'':'disabled')+'>Practice missed questions ('+p.missed+')</button><button class="b alt" id="statsFlash">Review flashcards</button><button class="b alt" id="statsLearn">Continue Memorize</button></div>';
   if(admin&&staffSession){
     h+='<div class="box"><div class="row"><div><h2 style="margin:0">Squadron Statistics Dashboard</h2><p class="sub">Staff-only view · includes profiles with study-data sharing enabled</p></div><button class="b alt" id="staffStatsRefresh">Refresh data</button></div><div id="instructorReport"><p class="sub">Loading squadron data…</p></div></div>';
   }
   el.innerHTML=h;
+  const weakest=$('#statsWeakest');if(weakest)weakest.onclick=()=>{show('quiz');startQuiz('weak',p.weak[0]?.[0]);};
   const missed=$('#statsMissed');if(missed)missed.onclick=()=>{show('quiz');startQuiz('misses');};
   const flash=$('#statsFlash');if(flash)flash.onclick=()=>show('flash');
   const learn=$('#statsLearn');if(learn)learn.onclick=()=>show('learn');
