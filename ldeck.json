@@ -2517,5 +2517,302 @@
     ],
     "e": "The chapter identifies social media as an important part of communicating for career and life.",
     "ch": 8
+  },
+  {
+    "q": "What does an NCO's responsibility to 'keep learning' require?",
+    "a": "Continually improve knowledge in leadership, aerospace, fitness, character, and other relevant subjects",
+    "w": [
+      "Stop studying once promoted",
+      "Focus only on drill and uniform knowledge",
+      "Leave all professional development to officers"
+    ],
+    "e": "The chapter describes continuous learning as part of an NCO's professionalism.",
+    "ch": 4
+  },
+  {
+    "q": "Why should an NCO share experience and knowledge with junior members?",
+    "a": "To guide, instruct, mentor, and help them accomplish the mission",
+    "w": [
+      "To make junior members dependent on the NCO",
+      "To prevent junior members from making decisions",
+      "To replace all formal training materials"
+    ],
+    "e": "Guiding, instructing, and mentoring are central first-line supervisory responsibilities.",
+    "ch": 4
+  },
+  {
+    "q": "What is one reason an NCO should know the skills of team members?",
+    "a": "To use their abilities effectively in accomplishing the team's work",
+    "w": [
+      "To assign every member the same task",
+      "To avoid delegating responsibilities",
+      "To determine who should be excluded from the team"
+    ],
+    "e": "The NCO Creed emphasizes knowing team members and using their skills to the maximum degree possible.",
+    "ch": 4
+  },
+  {
+    "q": "What should a leader do if a team member's performance does not meet the standard?",
+    "a": "Provide helpful correction and guidance",
+    "w": [
+      "Ignore the issue to preserve morale",
+      "Publicly embarrass the person",
+      "Immediately remove the person from the team"
+    ],
+    "e": "The chapter emphasizes correcting people in a helpful way and supporting improved performance.",
+    "ch": 4
+  },
+  {
+    "q": "Why should leaders communicate standards clearly?",
+    "a": "Team members need to understand what is expected and what counts as acceptable performance",
+    "w": [
+      "Standards are useful only to senior leaders",
+      "Unclear standards encourage creativity",
+      "Standards should remain unwritten"
+    ],
+    "e": "The chapter explains that standards communicate expectations and guide performance.",
+    "ch": 4
+  },
+  {
+    "q": "What does the intellectual standard of precision ask a thinker to consider?",
+    "a": "Whether the details are sufficiently specific and exact",
+    "w": [
+      "Whether the idea is popular",
+      "Whether the idea is emotionally powerful",
+      "Whether the argument is short"
+    ],
+    "e": "Precision concerns the level of detail and exactness in reasoning.",
+    "ch": 5
+  },
+  {
+    "q": "What does the intellectual standard of breadth ask a thinker to consider?",
+    "a": "Whether other viewpoints or perspectives have been examined",
+    "w": [
+      "Whether the argument uses many words",
+      "Whether the conclusion is repeated",
+      "Whether the speaker has formal authority"
+    ],
+    "e": "Breadth requires considering different perspectives on an issue.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of a cause-and-effect analysis?",
+    "a": "Examine how one condition or event may produce another",
+    "w": [
+      "List facts without considering relationships",
+      "Compare a person's personality types",
+      "Organize a speech into an introduction and conclusion"
+    ],
+    "e": "Cause-and-effect analysis helps leaders examine why a problem occurs and what may result from an action.",
+    "ch": 5
+  },
+  {
+    "q": "Why should a leader avoid confusing correlation with causation?",
+    "a": "Two events occurring together does not prove that one caused the other",
+    "w": [
+      "Correlated events are always unrelated",
+      "Causation can be determined by popularity",
+      "Correlation is the same as an opinion"
+    ],
+    "e": "Critical thinkers must examine evidence before concluding that one event caused another.",
+    "ch": 5
+  },
+  {
+    "q": "What is one benefit of using a visual tool to organize a complex problem?",
+    "a": "It can make relationships and steps easier to understand",
+    "w": [
+      "It guarantees that the solution is correct",
+      "It eliminates the need to gather evidence",
+      "It prevents the team from discussing alternatives"
+    ],
+    "e": "The chapter includes visual and structured tools as aids to critical and creative thinking.",
+    "ch": 5
+  },
+  {
+    "q": "What is the nature-versus-nurture debate relevant to when considering leadership?",
+    "a": "It helps explain how inherited traits and life experiences may shape people",
+    "w": [
+      "It determines which cadets may hold leadership positions",
+      "It proves that leadership cannot be learned",
+      "It explains only a person's physical appearance"
+    ],
+    "e": "The chapter connects the debate to the question of whether leaders are born or made.",
+    "ch": 6
+  },
+  {
+    "q": "What does the chapter say about the relationship between personality and behavior?",
+    "a": "Personality includes thoughts, feelings, and behaviors that make individuals unique",
+    "w": [
+      "Personality consists only of visible behavior",
+      "Personality is determined entirely by rank",
+      "Personality never changes through experience"
+    ],
+    "e": "The chapter's definition of personality includes internal and external aspects of a person.",
+    "ch": 6
+  },
+  {
+    "q": "Why should leaders be careful when applying birth order theory to individuals?",
+    "a": "Birth order may be one influence, but it does not explain every person's personality",
+    "w": [
+      "Birth order has no possible relationship to personality",
+      "Birth order determines a person's intelligence exactly",
+      "Birth order theory applies only to twins"
+    ],
+    "e": "The chapter presents arguments both for and against birth order theory.",
+    "ch": 6
+  },
+  {
+    "q": "What does empathy allow a leader to understand?",
+    "a": "How another person may be feeling or viewing a situation",
+    "w": [
+      "How to force another person to agree",
+      "How to avoid all difficult conversations",
+      "How to determine another person's rank"
+    ],
+    "e": "Empathy supports interpersonal understanding and effective leadership.",
+    "ch": 6
+  },
+  {
+    "q": "Why does the chapter emphasize tolerance in a cadet organization?",
+    "a": "It helps people learn from differences and prevents prejudice from harming the team",
+    "w": [
+      "It allows members to ignore standards",
+      "It removes the need for accountability",
+      "It guarantees that everyone will have the same opinions"
+    ],
+    "e": "The chapter identifies CAP and schools as places where young people can learn tolerance.",
+    "ch": 6
+  },
+  {
+    "q": "What is the difference between transformational and transactional leadership?",
+    "a": "Transformational leadership inspires and develops followers, while transactional leadership emphasizes exchanges such as rewards for performance",
+    "w": [
+      "Transformational leadership avoids goals, while transactional leadership avoids standards",
+      "Transformational leadership is always passive, while transactional leadership is always hands-off",
+      "There is no difference between the two approaches"
+    ],
+    "e": "Chapter 7 contrasts transformational behaviors with transactional exchanges and corrective management.",
+    "ch": 7
+  },
+  {
+    "q": "What is contingent reward intended to establish?",
+    "a": "A clear connection between meeting expectations and receiving a reward",
+    "w": [
+      "A relationship based only on personal admiration",
+      "A system in which rewards are unrelated to performance",
+      "A method for avoiding standards"
+    ],
+    "e": "Contingent reward is a transactional leadership behavior based on agreed expectations.",
+    "ch": 7
+  },
+  {
+    "q": "Why is laissez-faire leadership described as passive?",
+    "a": "The leader avoids taking an active role in directing or supporting the team",
+    "w": [
+      "The leader gives frequent coaching",
+      "The leader continuously monitors every task",
+      "The leader inspires followers with a clear vision"
+    ],
+    "e": "Laissez-faire is presented as a hands-off or non-leadership approach.",
+    "ch": 7
+  },
+  {
+    "q": "What does systems thinking help leaders recognize?",
+    "a": "A change in one part of an organization can affect other connected parts",
+    "w": [
+      "Each part of an organization operates independently",
+      "Only senior leaders affect organizational results",
+      "Short-term results are the only results that matter"
+    ],
+    "e": "Systems thinking examines the relationships and interdependence among parts of a whole.",
+    "ch": 7
+  },
+  {
+    "q": "What is one purpose of developing a shared vision with a team?",
+    "a": "Build commitment to a common direction and desired future",
+    "w": [
+      "Ensure the leader never needs to explain decisions",
+      "Make every member perform identical tasks",
+      "Replace the organization's mission"
+    ],
+    "e": "A shared vision helps team members work toward a future they genuinely want to create.",
+    "ch": 7
+  },
+  {
+    "q": "What is the main purpose of an essay's body paragraphs?",
+    "a": "Develop the argument with supporting reasons and evidence",
+    "w": [
+      "Introduce the topic for the first time",
+      "List unrelated facts",
+      "Repeat the conclusion without explanation"
+    ],
+    "e": "The body of an essay develops and supports the main point through organized paragraphs.",
+    "ch": 8
+  },
+  {
+    "q": "Why should an essay's supporting evidence relate directly to its topic sentence?",
+    "a": "It keeps the paragraph focused and strengthens its main point",
+    "w": [
+      "It makes the paragraph longer",
+      "It prevents the writer from using transitions",
+      "It guarantees that every reader agrees"
+    ],
+    "e": "Relevant evidence supports the paragraph's stated point.",
+    "ch": 8
+  },
+  {
+    "q": "What is one advantage of extemporaneous speaking?",
+    "a": "It allows a prepared speaker to deliver naturally while using notes as a guide",
+    "w": [
+      "It requires no preparation",
+      "It requires reading a full script word for word",
+      "It depends on memorizing every sentence"
+    ],
+    "e": "Extemporaneous speaking combines preparation with a flexible, natural delivery.",
+    "ch": 8
+  },
+  {
+    "q": "Why should a speaker adapt vocabulary and examples to the audience?",
+    "a": "The audience is more likely to understand and connect with the message",
+    "w": [
+      "It makes the speech longer",
+      "It removes the need for a clear purpose",
+      "It ensures every listener has the same opinion"
+    ],
+    "e": "Knowing the audience helps the communicator select suitable content and explanations.",
+    "ch": 8
+  },
+  {
+    "q": "What is one professional reason to review a social-media profile before applying for a job?",
+    "a": "Employers may use publicly available online information when evaluating applicants",
+    "w": [
+      "Employers are required to ignore all online information",
+      "Social-media profiles are always private",
+      "Online posts cannot be connected to their author"
+    ],
+    "e": "The chapter explains that online reputation and social-media content can affect career opportunities.",
+    "ch": 8
+  },
+  {
+    "q": "What should a communicator do if the audience does not understand a key point?",
+    "a": "Clarify the message and explain it in a way the audience can follow",
+    "w": [
+      "Repeat the same wording more quickly",
+      "Blame the audience for not listening",
+      "Move on without addressing the confusion"
+    ],
+    "e": "Effective communication requires clarity and attention to audience understanding.",
+    "ch": 8
+  },
+  {
+    "q": "What is one way to make a speech conclusion effective?",
+    "a": "Summarize the central message and end with a clear final thought",
+    "w": [
+      "Introduce several new supporting arguments",
+      "Apologize for the speech's length",
+      "Read the opening paragraph again without changes"
+    ],
+    "e": "A conclusion reinforces the message and gives the presentation a clear ending.",
+    "ch": 8
   }
 ]
