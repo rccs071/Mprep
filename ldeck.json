@@ -878,5 +878,555 @@
     ],
     "e": "Good communication includes choosing the right audience and protecting information.",
     "ch": 8
+  },
+  {
+    "q": "What three qualities does the textbook identify as requirements of professionalism?",
+    "a": "Putting the community's interest first, possessing special skills, and following an ethical code",
+    "w": [
+      "Being paid, holding rank, and having seniority",
+      "Being popular, persuasive, and physically strong",
+      "Following orders, avoiding risk, and working independently"
+    ],
+    "e": "The chapter describes professionalism as service to the community, competence, and ethical conduct.",
+    "ch": 4
+  },
+  {
+    "q": "According to the chapter, what is a standard?",
+    "a": "An established requirement or principle by which something can be judged",
+    "w": [
+      "A personal preference that changes from person to person",
+      "A goal that cannot be measured",
+      "A rule that applies only during inspections"
+    ],
+    "e": "Standards act as benchmarks and communicate what is expected.",
+    "ch": 4
+  },
+  {
+    "q": "What does the chapter call the most important standard of all?",
+    "a": "The leader's example",
+    "w": [
+      "The written uniform regulation",
+      "The team's average performance",
+      "The senior leader's rank"
+    ],
+    "e": "A leader's own behavior demonstrates the standard to the team.",
+    "ch": 4
+  },
+  {
+    "q": "What transition must a new cadet NCO make?",
+    "a": "From being cared for to caring for others, and from being taught to teaching",
+    "w": [
+      "From following regulations to writing them",
+      "From individual work to avoiding team responsibilities",
+      "From learning basic drill to leaving drill instruction to others"
+    ],
+    "e": "Becoming an NCO means taking responsibility for developing others.",
+    "ch": 4
+  },
+  {
+    "q": "Which three areas make up the Air Force's NCO readiness requirements?",
+    "a": "Technical, physical, and mental readiness",
+    "w": [
+      "Academic, financial, and social readiness",
+      "Operational, administrative, and ceremonial readiness",
+      "Technical, tactical, and political readiness"
+    ],
+    "e": "NCOs must know their jobs, be physically prepared, and maintain mental focus.",
+    "ch": 4
+  },
+  {
+    "q": "What is technical readiness?",
+    "a": "Having the technical knowledge needed to accomplish the mission",
+    "w": [
+      "Being physically able to complete a fitness test",
+      "Having the authority to issue orders",
+      "Being able to resolve every interpersonal disagreement"
+    ],
+    "e": "It includes knowing the mission, task procedures, standards, and applicable requirements.",
+    "ch": 4
+  },
+  {
+    "q": "How does the chapter define servant leadership?",
+    "a": "A leadership approach in which the leader sees themself primarily as a servant of the team",
+    "w": [
+      "A system where the leader performs every task personally",
+      "A style where followers make all decisions and leaders have no responsibility",
+      "A method of using rank to demand obedience"
+    ],
+    "e": "Servant leadership focuses on helping individuals grow and strengthening teamwork.",
+    "ch": 4
+  },
+  {
+    "q": "What is coaching in leadership?",
+    "a": "The process through which leaders solve performance problems and develop their people",
+    "w": [
+      "A formal punishment for poor performance",
+      "A one-way lecture that does not allow questions",
+      "A method for assigning rank and promotions"
+    ],
+    "e": "Coaching is a supportive person-to-person relationship that helps someone improve.",
+    "ch": 4
+  },
+  {
+    "q": "Which is an example of intrinsic motivation from the chapter's volunteer toolkit?",
+    "a": "Allowing a cadet to make a difference",
+    "w": [
+      "Awarding a trophy",
+      "Promoting the cadet",
+      "Giving the cadet a prestigious staff position"
+    ],
+    "e": "Intrinsic motivators include meaningful contribution, esprit de corps, and progress toward personal goals.",
+    "ch": 4
+  },
+  {
+    "q": "Which is an example of extrinsic motivation from the chapter's volunteer toolkit?",
+    "a": "Publicly praising a cadet",
+    "w": [
+      "Helping a cadet achieve a personal goal",
+      "Giving a cadet a sense of purpose",
+      "Building esprit de corps"
+    ],
+    "e": "Extrinsic motivators include praise, awards, promotion, and prestigious assignments.",
+    "ch": 4
+  },
+  {
+    "q": "How does the textbook define critical thinking?",
+    "a": "Self-guided, self-disciplined thinking that reasons at a high level of quality in a fair-minded way",
+    "w": [
+      "Finding fault with every idea presented",
+      "Choosing the quickest answer without examining evidence",
+      "Accepting information from the most confident speaker"
+    ],
+    "e": "Critical thinking relies on reason, fairness, and respect for truth rather than unchecked emotion.",
+    "ch": 5
+  },
+  {
+    "q": "Why does the textbook say critical thinking is a lifelong endeavor?",
+    "a": "People can fall into lazy or irrational thinking, so the ability must continually be developed",
+    "w": [
+      "The correct answer to every problem changes daily",
+      "Only experienced officers can think critically",
+      "Critical thinking cannot be learned through practice"
+    ],
+    "e": "The chapter describes critical thinking as an ongoing process developed through study and practice.",
+    "ch": 5
+  },
+  {
+    "q": "What does a logical fallacy represent?",
+    "a": "An error in reasoning that weakens an argument",
+    "w": [
+      "A verified fact that supports a conclusion",
+      "A neutral question used to gather information",
+      "A method for organizing a speech"
+    ],
+    "e": "Recognizing fallacies helps leaders avoid accepting flawed arguments.",
+    "ch": 5
+  },
+  {
+    "q": "What is the post hoc fallacy?",
+    "a": "Assuming that because one event happened before another, it caused the later event",
+    "w": [
+      "Assuming that a popular belief must be true",
+      "Attacking a person's character instead of their argument",
+      "Using an example to explain a general principle"
+    ],
+    "e": "Post hoc reasoning incorrectly assumes that sequence proves causation.",
+    "ch": 5
+  },
+  {
+    "q": "What is brainstorming used for?",
+    "a": "Generating a range of ideas before evaluating them",
+    "w": [
+      "Selecting a final answer before discussion begins",
+      "Finding errors in a completed essay",
+      "Measuring how much a student remembers"
+    ],
+    "e": "Brainstorming encourages idea generation; evaluation can follow after possibilities have been collected.",
+    "ch": 5
+  },
+  {
+    "q": "What is a learning objective?",
+    "a": "A statement of what a student should know, feel, or be able to do by the end of a lesson",
+    "w": [
+      "A list of topics the instructor prefers to discuss",
+      "A schedule showing when a class will meet",
+      "A grade assigned before instruction begins"
+    ],
+    "e": "Learning objectives describe the intended result of instruction.",
+    "ch": 5
+  },
+  {
+    "q": "What qualities should a good learning objective have?",
+    "a": "It should be specific and measurable",
+    "w": [
+      "It should be broad and impossible to test",
+      "It should focus only on the instructor's activities",
+      "It should avoid action verbs"
+    ],
+    "e": "Specificity tells what is to be accomplished; measurability makes success testable.",
+    "ch": 5
+  },
+  {
+    "q": "Why do learning objectives often begin with action verbs?",
+    "a": "Action verbs identify observable outcomes that can be evaluated",
+    "w": [
+      "They make objectives sound more formal without changing meaning",
+      "They prevent students from asking questions",
+      "They describe the instructor's personality"
+    ],
+    "e": "Verbs such as identify, demonstrate, and state describe outcomes that can be assessed.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of evaluating learning?",
+    "a": "To determine whether students achieved the intended learning objectives",
+    "w": [
+      "To compare students without regard to lesson goals",
+      "To decide whether the instructor is popular",
+      "To replace the need for clear objectives"
+    ],
+    "e": "Evaluation checks whether the lesson produced the knowledge or skills it set out to teach.",
+    "ch": 5
+  },
+  {
+    "q": "Why can the status quo become an obstacle to creativity?",
+    "a": "People may resist changing familiar methods even when better approaches are possible",
+    "w": [
+      "It ensures that every new idea is tested fairly",
+      "It forces teams to consider more alternatives",
+      "It makes all current procedures unsafe"
+    ],
+    "e": "Established habits and assumptions can block innovation.",
+    "ch": 5
+  },
+  {
+    "q": "How does the textbook define personality?",
+    "a": "The sum of the thoughts, feelings, and behaviors that make someone unique",
+    "w": [
+      "A person's rank, title, and position",
+      "Only the traits other people can observe",
+      "A fixed set of habits that never changes"
+    ],
+    "e": "Personality includes visible and less visible aspects of a person.",
+    "ch": 6
+  },
+  {
+    "q": "What does the nature-versus-nurture debate examine?",
+    "a": "Whether inborn qualities or personal experiences shape who people become",
+    "w": [
+      "Whether leaders should use rewards or punishments",
+      "Whether teams should be large or small",
+      "Whether personality is determined only by education"
+    ],
+    "e": "Nature refers to inborn influences; nurture refers to experiences and environment.",
+    "ch": 6
+  },
+  {
+    "q": "Which is an example of a nature influence on personality?",
+    "a": "Genetic inheritance",
+    "w": [
+      "A school a person attends",
+      "A friendship formed during childhood",
+      "A leadership role assigned in a squadron"
+    ],
+    "e": "Genes and inherited physical traits are examples of nature.",
+    "ch": 6
+  },
+  {
+    "q": "Which is an example of a nurture influence on personality?",
+    "a": "Experiences with family, friends, and school",
+    "w": [
+      "Inherited eye color",
+      "A genetic disorder",
+      "DNA passed from parents"
+    ],
+    "e": "Nurture refers to the experiences and environment that shape an individual.",
+    "ch": 6
+  },
+  {
+    "q": "What is the Johari Window used to explore?",
+    "a": "What people know and do not know about themselves and what others know about them",
+    "w": [
+      "How a team moves through its life cycle",
+      "How leaders assign tasks according to rank",
+      "How an organization measures physical readiness"
+    ],
+    "e": "The Johari Window is a model for understanding self-awareness and interpersonal knowledge.",
+    "ch": 6
+  },
+  {
+    "q": "What does the open area of the Johari Window contain?",
+    "a": "Information known both to the individual and to others",
+    "w": [
+      "Information known only to the individual",
+      "Information known only to other people",
+      "Information unknown to everyone"
+    ],
+    "e": "The open area includes information shared between the person and others.",
+    "ch": 6
+  },
+  {
+    "q": "What does Maslow's hierarchy of needs suggest?",
+    "a": "Human needs are arranged in levels, with basic needs generally requiring attention before higher-level needs",
+    "w": [
+      "People are motivated only by money",
+      "All people are motivated by exactly the same reward",
+      "Leaders should address recognition before safety"
+    ],
+    "e": "The hierarchy helps explain how different needs can influence motivation and behavior.",
+    "ch": 6
+  },
+  {
+    "q": "What did the Milgram experiment investigate?",
+    "a": "How far people would go in obeying an authority figure",
+    "w": [
+      "How people develop creative ideas",
+      "How personality changes with birth order",
+      "How teams learn through shared vision"
+    ],
+    "e": "The experiment is discussed in connection with obedience and authority.",
+    "ch": 6
+  },
+  {
+    "q": "What is prejudice?",
+    "a": "A preconceived judgment or attitude toward a person or group",
+    "w": [
+      "A decision based on verified individual performance",
+      "A formal leadership responsibility",
+      "A disagreement about how to complete a task"
+    ],
+    "e": "The chapter examines prejudice and hatred as barriers leaders must recognize and address.",
+    "ch": 6
+  },
+  {
+    "q": "Why is diversity described as a strength?",
+    "a": "Different backgrounds and perspectives can contribute to a stronger team",
+    "w": [
+      "It guarantees that all team members will agree",
+      "It removes the need for shared standards",
+      "It means individual differences should be ignored"
+    ],
+    "e": "The chapter's goals include defending the idea that diversity strengthens a team.",
+    "ch": 6
+  },
+  {
+    "q": "What are the five components of emotional intelligence listed in Chapter 7?",
+    "a": "Self-awareness, managing emotions, self-motivation, empathy for others, and interpersonal skills",
+    "w": [
+      "Integrity, service, excellence, respect, and discipline",
+      "Planning, organizing, directing, controlling, and evaluating",
+      "Power, authority, reward, coercion, and expertise"
+    ],
+    "e": "These are the five components identified in the chapter.",
+    "ch": 7
+  },
+  {
+    "q": "What does emotional intelligence describe in a leader?",
+    "a": "How well the leader handles themself and their relationships",
+    "w": [
+      "How quickly the leader can memorize regulations",
+      "How much formal authority the leader holds",
+      "How well the leader performs physical tasks"
+    ],
+    "e": "Emotional intelligence involves understanding and using emotions to guide behavior and relationships.",
+    "ch": 7
+  },
+  {
+    "q": "Which four behaviors are associated with transformational leadership in the chapter?",
+    "a": "Idealized influence, inspirational motivation, intellectual stimulation, and individualized consideration",
+    "w": [
+      "Contingent reward, management by exception, laissez-faire, and coercion",
+      "Planning, staffing, budgeting, and inspecting",
+      "Self-awareness, empathy, self-motivation, and discipline"
+    ],
+    "e": "These are the four transformational leadership components outlined in the chapter.",
+    "ch": 7
+  },
+  {
+    "q": "What is idealized influence?",
+    "a": "A transformational leader serves as a respected role model",
+    "w": [
+      "A leader rewards only the highest-performing cadet",
+      "A leader avoids making decisions",
+      "A leader intervenes only after every task has failed"
+    ],
+    "e": "Idealized influence involves followers respecting and identifying with the leader's example.",
+    "ch": 7
+  },
+  {
+    "q": "What is inspirational motivation?",
+    "a": "Encouraging followers with an appealing vision and confidence in shared goals",
+    "w": [
+      "Offering rewards only after a task is complete",
+      "Avoiding communication about the team's purpose",
+      "Correcting minor errors before they occur"
+    ],
+    "e": "Inspirational motivation helps followers commit to a meaningful shared direction.",
+    "ch": 7
+  },
+  {
+    "q": "What is intellectual stimulation?",
+    "a": "Encouraging followers to question assumptions and think creatively",
+    "w": [
+      "Requiring followers to repeat instructions without questions",
+      "Using rewards to control every decision",
+      "Avoiding new ideas to preserve existing routines"
+    ],
+    "e": "Transformational leaders stimulate followers to examine problems and develop new solutions.",
+    "ch": 7
+  },
+  {
+    "q": "What is contingent reward in transactional leadership?",
+    "a": "Providing a reward when followers meet agreed-upon expectations",
+    "w": [
+      "Inspiring people through a shared vision without conditions",
+      "Allowing the team to operate without guidance",
+      "Changing a follower's personality through coaching"
+    ],
+    "e": "Contingent reward links performance to an agreed reward or recognition.",
+    "ch": 7
+  },
+  {
+    "q": "What is laissez-faire leadership?",
+    "a": "A largely hands-off approach in which the leader avoids active leadership",
+    "w": [
+      "A style based on close coaching and feedback",
+      "A style that inspires followers with a vision",
+      "A system where rewards are tied to performance"
+    ],
+    "e": "The chapter includes laissez-faire as a passive leadership approach.",
+    "ch": 7
+  },
+  {
+    "q": "What is a learning organization?",
+    "a": "An organization where people continually learn together",
+    "w": [
+      "An organization that provides training only to new members",
+      "An organization where only senior leaders may suggest improvements",
+      "An organization that follows procedures without reviewing them"
+    ],
+    "e": "The chapter draws on Peter Senge's description of organizations that continually expand their capacity through shared learning.",
+    "ch": 7
+  },
+  {
+    "q": "Which five disciplines are associated with building a learning organization?",
+    "a": "Systems thinking, personal mastery, shared vision, team learning, and mental models",
+    "w": [
+      "Self-awareness, empathy, motivation, influence, and reward",
+      "Planning, staffing, inspection, discipline, and promotion",
+      "Critical thinking, brainstorming, outlining, teaching, and testing"
+    ],
+    "e": "These five disciplines are identified in the chapter's discussion of Peter Senge.",
+    "ch": 7
+  },
+  {
+    "q": "What three purposes can a speech or essay serve, according to Chapter 8?",
+    "a": "To entertain, inform, and persuade",
+    "w": [
+      "To command, punish, and reward",
+      "To describe, memorize, and inspect",
+      "To recruit, promote, and evaluate"
+    ],
+    "e": "Communication may entertain, inform, persuade, or combine these purposes.",
+    "ch": 8
+  },
+  {
+    "q": "What is a specific purpose in communication?",
+    "a": "An exact statement of what the audience should understand, do, or believe",
+    "w": [
+      "A list of every fact the speaker knows",
+      "A summary of the speaker's personal background",
+      "A description of the room where the speech will be given"
+    ],
+    "e": "A clear purpose guides the content and organization of a speech or essay.",
+    "ch": 8
+  },
+  {
+    "q": "Who is the audience?",
+    "a": "The people to whom you will speak or write",
+    "w": [
+      "The person preparing the outline",
+      "The organization that approves the presentation",
+      "The instructor who assigns the topic"
+    ],
+    "e": "The audience is the group receiving the communication.",
+    "ch": 8
+  },
+  {
+    "q": "Why should a communicator analyze the audience before preparing a presentation?",
+    "a": "To match the content and level of detail to the audience's needs and knowledge",
+    "w": [
+      "To avoid including information that is accurate",
+      "To ensure every audience member already agrees",
+      "To determine which visual effects will be most impressive"
+    ],
+    "e": "The chapter's rocketry example shows that material for beginners may not meet the needs of an advanced audience.",
+    "ch": 8
+  },
+  {
+    "q": "What is an outline?",
+    "a": "A diagram or plan showing how a communication will be organized",
+    "w": [
+      "A complete transcript of every word to be spoken",
+      "A list of questions asked after a presentation",
+      "A final evaluation of the speaker"
+    ],
+    "e": "An outline helps organize ideas before writing or speaking.",
+    "ch": 8
+  },
+  {
+    "q": "What does the F in the FOCUS principles stand for?",
+    "a": "Focused",
+    "w": [
+      "Formal",
+      "Factual",
+      "Flexible"
+    ],
+    "e": "Focused communication addresses the issue and stays on topic.",
+    "ch": 8
+  },
+  {
+    "q": "What does the O in the FOCUS principles stand for?",
+    "a": "Organized",
+    "w": [
+      "Original",
+      "Objective",
+      "Open"
+    ],
+    "e": "Organized communication presents information and ideas systematically.",
+    "ch": 8
+  },
+  {
+    "q": "What does the C in the FOCUS principles stand for?",
+    "a": "Clear",
+    "w": [
+      "Concise only",
+      "Creative",
+      "Conversational"
+    ],
+    "e": "Clear communication makes meaning easy to understand and makes each word count.",
+    "ch": 8
+  },
+  {
+    "q": "What does the U in the FOCUS principles stand for?",
+    "a": "Understanding",
+    "w": [
+      "Urgency",
+      "Unity",
+      "Usefulness"
+    ],
+    "e": "Understanding means considering the audience and its expectations.",
+    "ch": 8
+  },
+  {
+    "q": "What does the S in the FOCUS principles stand for?",
+    "a": "Supported",
+    "w": [
+      "Simple",
+      "Sequential",
+      "Spontaneous"
+    ],
+    "e": "Supported communication uses logic and evidence to make its point.",
+    "ch": 8
   }
 ]
