@@ -499,12 +499,12 @@ const trackDeckFile=()=>ACTIVE_TRACK==='leadership'?'ldeck.json':'aedeck.json';
 const trackStorageKey=k=>'mp-'+ACTIVE_TRACK+'-'+String(k).replace(/^mp-/,'');
 let deck=[],admin=false,pend=[];
 const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(trackStorageKey(k)));return v==null?d:v}catch(e){return d}};
-const lsSet=(k,v)=>{try{localStorage.setItem(trackStorageKey(k),JSON.stringify(v))}catch(e){};if(['mp-learn','mp-know','mp-miss','mp-wrong','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab'].includes(k))scheduleCloudSave();};
+const lsSet=(k,v)=>{try{localStorage.setItem(trackStorageKey(k),JSON.stringify(v))}catch(e){};if(['mp-learn','mp-know','mp-miss','mp-wrong','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab','mp-bookmarks','mp-goal','mp-daily-progress','mp-test-history'].includes(k))scheduleCloudSave();};
 
 /* Supabase progress sync. The publishable key is designed to be used in browser code. */
 const SB_URL='https://fbvwcdhxcicoqgajwivz.supabase.co';
 const SB_KEY='sb_publishable_rMmh3ajvtkb-2cnO3XWTag_QyuxQeHj';
-const SYNC_KEYS=['mp-learn','mp-know','mp-miss','mp-wrong','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab'];
+const SYNC_KEYS=['mp-learn','mp-know','mp-miss','mp-wrong','mp-days','mp-last','mp-activity','mp-audio-progress','mp-last-study-tab','mp-bookmarks','mp-goal','mp-daily-progress','mp-test-history'];
 let cloudReady=false,cloudTimer=null,cloudBusy=false,cloudQueued=false;
 let staffSession=localStorage.getItem('mp-staff-session')||'',instructorDashboardData=null;
 const STAFF_FUNCTION_URL=SB_URL+'/functions/v1/mitchell-access';
@@ -589,7 +589,7 @@ function drawSync(){
 
 /* study streak and missed-question tracking (saved in this browser) */
 const dkey=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-function markStudy(){const t=dkey(new Date()),d=lsGet('mp-days',[]);if(!d.includes(t)){d.push(t);lsSet('mp-days',d.slice(-400));}lsSet('mp-activity',Date.now());drawStreak();}
+function markStudy(countItem=true){const t=dkey(new Date()),d=lsGet('mp-days',[]);if(!d.includes(t)){d.push(t);lsSet('mp-days',d.slice(-400));}lsSet('mp-activity',Date.now());if(countItem){const prior=lsGet('mp-daily-progress',{}),daily=prior.date===t?prior:{date:t,count:0};daily.count=Math.max(0,Number(daily.count)||0)+1;lsSet('mp-daily-progress',daily);}drawStreak();}
 function streakInfo(){
   const d=new Set(lsGet('mp-days',[])),x=new Date(),today=d.has(dkey(x));
   if(!today)x.setDate(x.getDate()-1);
@@ -875,7 +875,7 @@ function markCard(v){
   else{k[c.q]=0;F.no++;F.missed[idx]=1;F.pile.push(F.pile.shift());F.note=F.pile.length===1?'That card stays in the pile until you mark it \u2713.':'Sent to the back of the pile. It comes around again.';}
   if(v===1)F.note='';lsSet('mp-know',k);F.back=false;if(!F.pile.length)F.done=true;drawFlash();
 }
-function flipCard(){if(!F.pile.length)return;F.back=!F.back;if(F.back)markStudy();drawFlash();}
+function flipCard(){if(!F.pile.length)return;F.back=!F.back;if(F.back)markStudy(false);drawFlash();}
 function drawFlash(){
   const el=$('#flash'),only=lsGet('mp-fonly',false);
   if(!deck.length){el.innerHTML='<div class="box"><p>No questions have been added yet. Check back soon.</p></div>';return;}
@@ -915,7 +915,7 @@ document.addEventListener('keydown',e=>{
 /* quiz: 2x2 grid (1 column on phones), answers shuffled every time */
 let Q=null;
 const qPool=()=>deck.filter(c=>c.w&&c.w.length);
-const qLen=()=>{const n=lsGet('mp-qn',20);return n>0?n:0;};
+const qLen=()=>{const n=lsGet('mp-qn',50);return n>0?n:0;};
 const qTime=()=>Number(lsGet('mp-qtime',0))||0;
 let quizClock=null;
 function stopQuizClock(){if(quizClock){clearInterval(quizClock);quizClock=null;}}
@@ -929,14 +929,14 @@ function startQuizClock(){
 function finishQuiz(timedOut=false){
   if(!Q)return;
   stopQuizClock();Q.timedOut=timedOut;Q.i=Q.order.length;
-  if(Q.mode==='full'){const n=Q.order.length,pct=Math.round(Q.score/n*100),o=lsGet('mp-last',{});lsSet('mp-last',{pct,n,d:Date.now(),best:Math.max(o.best||0,pct),timedOut});}
+  if(Q.mode==='full'){const n=Q.order.length,pct=Math.round(Q.score/n*100),d=Date.now(),o=lsGet('mp-last',{}),history=lsGet('mp-test-history',[]);lsSet('mp-last',{pct,n,d,best:Math.max(o.best||0,pct),timedOut});history.push({pct,n,d,timedOut});lsSet('mp-test-history',history.slice(-30));}
   drawQuiz();
 }
 function startQuiz(mode,topic){
   if(!deck.some(c=>c.w&&c.w.length)){$('#quiz').innerHTML='<div class="box"><p>No practice test questions have been added yet.</p></div>';Q=null;return;}
   const all=qPool();
   if(mode===undefined){Q=null;return quizMenu(all.length);}
-  const m=lsGet('mp-miss',{});let pool=shuf(mode==='misses'?all.filter(c=>m[c.q]):mode==='weak'?all.filter(c=>(c.ch?'Module '+c.ch:'Uncategorized')===topic):all);
+  const m=lsGet('mp-miss',{}),saved=new Set(lsGet('mp-bookmarks',[]));let pool=shuf(mode==='misses'?all.filter(c=>m[c.q]):mode==='bookmarks'?all.filter(c=>saved.has(c.q)):mode==='weak'?all.filter(c=>(c.ch?'Module '+c.ch:'Uncategorized')===topic):all);
   if(!pool.length){Q=null;return quizMenu(all.length);}
   const n=qLen();if(mode==='full'&&n&&n<pool.length)pool=pool.slice(0,n);
   const minutes=qTime();
@@ -947,26 +947,30 @@ function quizMenu(total){
   $('#quiz').innerHTML='<div class="box"><h2>Practice Test</h2><div class="facts">'+
     '<div><b>Questions</b><span>'+len+' question'+(len===1?'':'s')+', picked at random from all modules</span></div>'+
     '<div><b>Passing score</b><span>80% or higher ('+need+' of '+len+' correct)</span></div></div>'+
-    '<label class="field">Time limit <select id="quizTimeChoice"><option value="60"'+(qTime()===60?' selected':'')+'>1:00 (1 hour)</option><option value="90"'+(qTime()===90?' selected':'')+'>1:30 (1 hour 30 minutes)</option><option value="120"'+(qTime()===120?' selected':'')+'>2:00 (2 hours)</option><option value="0"'+(qTime()===0?' selected':'')+'>No time limit</option></select></label>'+
+    '<label class="field">Time limit <select id="quizTimeChoice"><option value="60"'+(qTime()===60?' selected':'')+'>1:00 (1 hour)</option><option value="90"'+(qTime()===90?' selected':'')+'>1:30 (1 hour 30 minutes)</option><option value="120"'+(qTime()===120?' selected':'')+'>2:00 (2 hours)</option><option value="0"'+(qTime()===0?' selected':'')+'>No time limit</option></select></label>'+(qTime()===0?'<label class="field">Number of questions<input id="quizQuestionCount" type="number" min="1" max="'+total+'" value="'+Math.min(qLen()||total,total)+'"></label><p class="sub">No time limit is selected, so you can choose how many questions to practice. Default: 50.</p>':'')+
     '<button class="b" onclick="startQuiz(\'full\')">Begin practice test</button>'+
     '<button class="b alt" '+(k?'':'disabled')+' onclick="startQuiz(\'misses\')">Practice my misses ('+k+')</button>'+
     '<p class="sub">You can change the number of questions in Settings. <span class="kb">On a computer, press 1 to 4 to answer.</span></p></div>';
-  const timeChoice=$('#quizTimeChoice');if(timeChoice)timeChoice.onchange=()=>{lsSet('mp-qtime',Number(timeChoice.value));};
+  const timeChoice=$('#quizTimeChoice');if(timeChoice)timeChoice.onchange=()=>{lsSet('mp-qtime',Number(timeChoice.value));quizMenu(total);};
+  const countChoice=$('#quizQuestionCount');if(countChoice)countChoice.onchange=()=>{const n=Math.max(1,Math.min(total,Math.floor(Number(countChoice.value)||50)));lsSet('mp-qn',n);countChoice.value=n;};
 }
+function isBookmarked(q){return lsGet('mp-bookmarks',[]).includes(q);}
+function toggleBookmarkCurrent(){if(!Q||!Q.order[Q.i])return;const q=Q.order[Q.i].q,list=lsGet('mp-bookmarks',[]),next=list.includes(q)?list.filter(x=>x!==q):list.concat(q);lsSet('mp-bookmarks',next);drawQuiz();}
+function removeBookmark(i){const list=lsGet('mp-bookmarks',[]);list.splice(i,1);lsSet('mp-bookmarks',list);drawStats();}
 function qAsk(){const c=Q.order[Q.i];Q.res=null;Q.opts=shuf([c.a,...shuf(c.w).slice(0,3)]);drawQuiz();}
-function qPick(k){const c=Q.order[Q.i],ok=Q.opts[k]===c.a;if(ok)Q.score++;else Q.missed.push({q:c.q,a:c.a,got:Q.opts[k],e:c.e});noteMiss(c.q,ok,Q.opts[k]);markStudy();Q.res=null;qNext();}
+function qPick(k){const c=Q.order[Q.i],ok=Q.opts[k]===c.a;if(ok)Q.score++;else Q.missed.push({q:c.q,a:c.a,got:Q.opts[k],e:c.e});noteMiss(c.q,ok,Q.opts[k]);markStudy();Q.res={ok,k,given:Q.opts[k]};drawQuiz();}
 function showMistakes(){Q.show=true;drawQuiz();}
 function qNext(){Q.i++;if(Q.i<Q.order.length)qAsk();else finishQuiz(false);}
 function drawQuiz(){
   const el=$('#quiz');
   if(Q.i>=Q.order.length){
-    const n=Q.order.length,pct=Math.round(Q.score/n*100),pass=pct>=80,full=Q.mode==='full';
+    const n=Q.order.length,pct=Math.round(Q.score/n*100),pass=pct>=80,full=Q.mode==='full',modeTitle=Q.mode==='misses'?'Misses practice':Q.mode==='bookmarks'?'Saved questions practice':Q.mode==='weak'?'Weak-module practice':'Practice test';
     stopQuizClock();
-    el.innerHTML='<div class="box '+(full?(pass?'pass':'fail'):'')+'"><h2>'+(Q.timedOut?'Time is up':(full?'Practice test finished':'Misses practice finished'))+'</h2><div class="score">'+pct+'%</div>'+
+    el.innerHTML='<div class="box '+(full?(pass?'pass':'fail'):'')+'"><h2>'+(Q.timedOut?'Time is up':modeTitle+' finished')+'</h2><div class="score">'+pct+'%</div>'+
       '<p>You got '+Q.score+' of '+n+' correct.</p>'+
       (full?'<p class="'+(pass?'good':'badtxt')+'">'+(Q.timedOut?'The time limit expired. Unanswered questions count as incorrect. ': '')+(pass?'PASS: You scored 80% or higher. You are ready for the Mitchell exam. Keep reviewing so it stays fresh.'
         :'NOT YET: You need 80% to pass. Use Show mistakes to review what you missed, then try again.')+'</p>'
-        :'<p class="sub">Questions you got right are off your misses list now.</p>')+
+         :(Q.mode==='misses'?'<p class="sub">Questions you got right are off your misses list now.</p>':'') )+
       (Q.missed.length&&!Q.show?'<button class="b alt" onclick="showMistakes()">Show mistakes ('+Q.missed.length+')</button>':'')+'<button class="b" onclick="startQuiz(\''+Q.mode+'\')">Try again</button><button class="b alt" onclick="startQuiz()">Back to menu</button></div>'+
       (Q.missed.length&&Q.show?'<div class="box"><h2>Mistakes</h2>'+Q.missed.map(m=>'<div class="miss"><b>'+esc(m.q)+'</b><div class="badtxt">Your answer: '+esc(m.got)+'</div><div class="good">Correct: '+esc(m.a)+'</div>'+(m.e?'<div class="expl"><b>Why:</b> '+esc(m.e)+'</div>':'')+'</div>').join('')+'</div>':'');
     return;
@@ -975,7 +979,8 @@ function drawQuiz(){
   el.innerHTML='<div class="box">'+(Q.duration?'<p class="sub" style="text-align:right">Time remaining: <b id="quizTimer">'+formatQuizTime(quizRemaining())+'</b></p>':'')+'<p class="sub">Question '+(Q.i+1)+' of '+Q.order.length+'</p><h2>'+esc(c.q)+'</h2><div class="grid">'+
     Q.opts.map((o,k)=>{let cls='';if(r){if(o===c.a)cls=' ok';else if(k===r.k)cls=' no';}
       return '<button class="opt'+cls+'" '+(r?'disabled':'onclick="qPick('+k+')"')+'>'+esc(o)+'</button>';}).join('')+'</div>'+
-    (r?'<p class="'+(r.ok?'good':'badtxt')+'">'+(r.ok?'Correct':'Not quite')+'</p>'+(!r.ok&&c.e?'<p class="expl"><b>Why:</b> '+esc(c.e)+'</p>':'')+'<button class="b" id="qn" onclick="qNext()">'+(Q.i+1<Q.order.length?'Next question':'See score')+'</button>':'')+'</div>';
+    '<div class="row" style="justify-content:space-between;margin-top:.65rem"><button class="b alt" onclick="toggleBookmarkCurrent()">'+(isBookmarked(c.q)?'★ Saved':'☆ Bookmark question')+'</button></div>'+
+    (r?'<p class="'+(r.ok?'good':'badtxt')+'">'+(r.ok?'Correct':'Not quite')+'</p>'+(c.e?'<p class="expl"><b>Explanation:</b> '+esc(c.e)+'</p>':'')+'<button class="b" id="qn" onclick="qNext()">'+(Q.i+1<Q.order.length?'Next question':'See score')+'</button>':'')+'</div>';
   const n=$('#qn');if(n)n.focus();
   if(Q.duration)startQuizClock();
 }
@@ -1153,7 +1158,7 @@ function applyTheme(){const t=themeNow(),d=THEMES.find(x=>x[0]===t)?t:'cap';docu
   const m=document.querySelector('meta[name=theme-color]');if(m)m.content=(THEMES.find(x=>x[0]===d)||THEMES[0])[3];}
 applyTheme();
 function drawSettings(){
-  const el=$('#settings'),qn=lsGet('mp-qn',20),savedCode=syncCode(),track=localStorage.getItem('mp-study-track')==='leadership'?'leadership':'aerospace';
+  const el=$('#settings'),qn=lsGet('mp-qn',50),savedCode=syncCode(),track=localStorage.getItem('mp-study-track')==='leadership'?'leadership':'aerospace';
   let h='<div class="box"><h2>Settings</h2><p class="sub">Your preferences and study progress are saved on this device.</p></div>';
   h+='<div class="box"><h2>Mitchell Prep profile &amp; sync</h2><p class="sub">Your Mitchell Prep profile is separate from WBprep. Your study progress syncs across devices when you use the same Mitchell Prep code.</p>';
   if(savedCode){
@@ -1166,10 +1171,11 @@ function drawSettings(){
   }
   h+='</div>';
 
+  h+='<div class="box"><h2>Daily study goal</h2><label class="field">Questions or cards per day <select id="mpDailyGoal">'+[5,10,15,20,30,50].map(n=>'<option value="'+n+'"'+(n===Number(lsGet('mp-goal',10))?' selected':'')+'>'+n+' per day</option>').join('')+'</select></label><p class="sub">Progress counts questions answered and flashcards or memorization items reviewed. Your goal resets each day.</p></div>';
   if(modules().length)h+='<div class="box"><h2>Study module</h2><p class="sub">Flashcards and Memorize use the module you pick. The Practice Test always uses all modules.</p>'+chapBar()+'</div>';
   {const t=themeNow(),cur=THEMES.find(x=>x[0]===t)||THEMES[0];
    h+='<div class="box"><h2>Look of the site</h2><div class="chips" role="group" aria-label="Look of the site">'+THEMES.map(x=>'<button class="chip'+(x[0]===cur[0]?' on':'')+'" aria-pressed="'+(x[0]===cur[0])+'" onclick="setTheme(\''+x[0]+'\')"><span class="sw" style="background:'+x[3]+'"></span>'+x[1]+'</button>').join('')+'</div><p class="sub">'+cur[2]+' Saved on this device only.</p></div>';}
-  h+='<div class="box"><h2>Practice test length</h2><label class="field">Questions per test <select id="sqn">'+[10,20,30,40,50,0].map(n=>'<option value="'+n+'"'+(n===qn?' selected':'')+'>'+(n||'All')+'</option>').join('')+'</select></label><p class="sub">Each test pulls random questions. If there are fewer available, it uses all of them.</p></div>';
+  h+='<div class="box"><h2>Practice test length</h2><label class="field">Questions per test <select id="sqn">'+[10,20,30,40,50,75,100,0].map(n=>'<option value="'+n+'"'+(n===qn?' selected':'')+'>'+(n||'All')+'</option>').join('')+'</select></label><p class="sub">Default is 50. When No time limit is selected, you can also set a custom count on the test screen.</p></div>';
   h+='<div class="box"><h2>Your progress</h2><div class="row"><button class="b alt" id="r1">Reset Memorize progress</button><button class="b alt" id="r2">Reset flashcard marks</button><button class="b alt" id="r3">Clear my misses list</button><button class="b alt" id="r4">Reset study streak</button></div></div>';
   el.innerHTML=h;
   const create=$('#mpShareSubmit');if(create)create.onclick=async()=>{
@@ -1188,6 +1194,7 @@ function drawSettings(){
   };
   const retrySync=$('#mpRetrySync');if(retrySync)retrySync.onclick=async()=>{retrySync.disabled=true;setSyncStatus('Reconnecting to your Mitchell Prep profile…');const connected=await initCloudSync();if(connected){const saved=await saveCloudProgress();drawSettings();setSyncStatus(saved?'Your Mitchell Prep progress is synced.':'Connected, but progress could not be uploaded yet.');}else{setSyncStatus('Could not reconnect. Your sync code was kept; try again when your connection is stable.');retrySync.disabled=false;}};
   $('#sqn').onchange=e=>lsSet('mp-qn',+e.target.value);
+  const dailyGoal=$('#mpDailyGoal');if(dailyGoal)dailyGoal.onchange=()=>{lsSet('mp-goal',Number(dailyGoal.value));drawStats();};
   $('#r1').onclick=()=>wipe([LKEY],'Reset all Memorize progress?');
   $('#r2').onclick=()=>wipe(['mp-know'],'Reset all flashcard marks?');
   $('#r3').onclick=()=>wipe(['mp-miss'],'Clear your misses list?');
@@ -1229,8 +1236,8 @@ function statData(progress){
     topics[k].misses+=Math.max(0,Number(miss[c.q]||0)||0);
   });
   const weak=Object.entries(topics).sort((a,b)=>b[1].misses-a[1].misses||((a[1].total?a[1].known/a[1].total:0)-(b[1].total?b[1].known/b[1].total:0)));
-  const activity=Number(p['mp-activity']||0);
-  return {total,learned,known,missed:missedQuestions.length,missCount,days:days.length,streak:streakForDays(days),last:p['mp-last']||null,topics,weak,lastActivity:Number.isFinite(activity)?activity:0};
+  const activity=Number(p['mp-activity']||0),tests=value('mp-test-history'),testHistory=Array.isArray(tests)?tests:[];
+  return {total,learned,known,missed:missedQuestions.length,missCount,days:days.length,streak:streakForDays(days),last:p['mp-last']||null,topics,weak,lastActivity:Number.isFinite(activity)?activity:0,tests:testHistory};
 }
 function drawStats(){
   const el=$('#stats');if(!el)return;
@@ -1238,6 +1245,7 @@ function drawStats(){
   const learnPct=p.total?Math.round(p.learned/p.total*100):0;
   const lastDate=p.last&&p.last.d?new Date(p.last.d).toLocaleDateString():'';
   const activityText=p.lastActivity?new Date(p.lastActivity).toLocaleString():'No recent activity recorded yet';
+  const dailyProgress=lsGet('mp-daily-progress',{}),today=dkey(new Date()),dailyCount=dailyProgress.date===today?Math.max(0,Number(dailyProgress.count)||0):0,dailyGoal=Math.max(1,Number(lsGet('mp-goal',10))||10),dailyPct=Math.min(100,Math.round(dailyCount/dailyGoal*100)),savedQuestions=lsGet('mp-bookmarks',[]),savedCards=deck.map((c,i)=>({c,i})).filter(x=>savedQuestions.includes(x.c.q));
   const cards=[
     ['Questions mastered',p.known+'/'+p.total,pct+'% of the deck'],
     ['Memorize started',p.learned+'/'+p.total,learnPct+'% started'],
@@ -1246,17 +1254,20 @@ function drawStats(){
   ];
   let h='<div class="box"><h2>Personal Progress Dashboard</h2><p class="sub">Your personal study report, based on the questions currently published on this site. Your progress stays with your profile when sync is connected.</p></div>'+
     '<div class="tiles">'+cards.map(x=>'<div class="box"><p class="sub">'+x[0]+'</p><div class="score">'+x[1]+'</div><p class="sub">'+x[2]+'</p></div>').join('')+'</div>'+
+    '<div class="box"><h2>Daily study goal</h2><p><b>'+dailyCount+' / '+dailyGoal+'</b> questions or cards today</p><div class="bar" role="progressbar" aria-valuenow="'+dailyPct+'" aria-valuemax="100" aria-label="Daily study goal"><i style="width:'+dailyPct+'%"></i></div><p class="sub">'+(dailyCount>=dailyGoal?'Daily goal reached — great work!':(dailyGoal-dailyCount)+' more to reach today’s goal')+'</p></div>'+
     '<div class="box"><h2>Overall mastery</h2><div class="bar" role="progressbar" aria-valuenow="'+pct+'" aria-valuemax="100" aria-label="Flashcard mastery"><i style="width:'+pct+'%"></i></div><p><b>'+pct+'%</b> of the current question deck is marked as known in Flashcards.</p><p class="sub">The practice-test pass target is 80%. This bar tracks flashcard mastery, not a practice-test score.</p>'+
     (p.last?'<div class="facts"><div><b>Latest practice test</b><span><strong>'+Number(p.last.pct||0)+'%</strong> · '+Number(p.last.n||0)+' questions'+(lastDate?' · '+lastDate:'')+'</span></div><div><b>Best recorded score</b><span><strong>'+Number(p.last.best||p.last.pct||0)+'%</strong></span></div></div>':'<p class="sub">No completed practice test is recorded yet.</p>')+
     '<p class="sub">Last study activity: '+esc(activityText)+'</p></div>'+
     '<div class="box"><h2>Module breakdown</h2>'+(Object.keys(p.topics).length?Object.entries(p.topics).map(([k,v])=>{const n=v.total?Math.round(v.known/v.total*100):0;return '<div class="item"><div style="flex:1"><b>'+esc(k)+'</b><div class="bar"><i style="width:'+n+'%"></i></div><span class="sub">'+v.known+'/'+v.total+' mastered · '+v.learned+' started in Memorize · '+v.misses+' recorded misses</span></div><b>'+n+'%</b></div>';}).join(''):'<p class="sub">No questions are loaded yet.</p>')+'</div>'+
     '<div class="box"><h2>Smart weakness tracker</h2><p class="sub">Your focus areas are ranked using recorded wrong answers and questions you have not mastered yet.</p>'+(p.weak.length?p.weak.slice(0,5).map(([k,v],i)=>{const mastery=v.total?Math.round(v.known/v.total*100):0;return '<div class="item"><div style="flex:1"><b>'+(i+1)+'. '+esc(k)+'</b><div class="bar"><i style="width:'+mastery+'%"></i></div><span class="sub">'+v.misses+' recorded misses · '+(v.total-v.known)+' not mastered</span></div><b>'+mastery+'%</b></div>';}).join(''):'<p class="sub">Your weakness tracker will appear once study questions are loaded.</p>')+'<button class="b" id="statsWeakest" '+(p.weak.length?'':'disabled')+'>Practice weakest module</button></div>'+
+    '<div class="box"><h2>Saved questions</h2><p class="sub">Questions you bookmarked while studying. They stay saved with this study track.</p>'+(savedCards.length?savedCards.map((x)=>'<div class="item"><div style="flex:1"><b>'+esc(x.c.q)+'</b><p class="sub">'+esc(x.c.a)+'</p>'+(x.c.e?'<p class="sub">'+esc(x.c.e)+'</p>':'')+'</div><button class="b alt" onclick="removeBookmark('+savedQuestions.indexOf(x.c.q)+')">Remove</button></div>').join(''):'<p class="sub">No saved questions yet. Use the Bookmark question button during a practice question.</p>')+'<button class="b" id="statsBookmarks" '+(savedCards.length?'':'disabled')+'>Practice saved questions ('+savedCards.length+')</button></div>'+
     '<div class="box"><h2>Recommended next steps</h2>'+(p.weak.some(x=>x[1].misses>0)?p.weak.filter(x=>x[1].misses>0).slice(0,3).map(([k,v])=>'<p><b>'+esc(k)+'</b> — '+v.misses+' recorded misses and '+(v.total-v.known)+' questions not yet mastered.</p>').join(''):'<p class="sub">No weak module has been identified from your recorded misses. Keep working through the deck and take a practice test when you are ready.</p>')+
     '<button class="b" id="statsMissed" '+(p.missed?'':'disabled')+'>Practice missed questions ('+p.missed+')</button><button class="b alt" id="statsFlash">Review flashcards</button><button class="b alt" id="statsLearn">Continue Memorize</button></div>';
   if(admin&&staffSession){
     h+='<div class="box"><div class="row"><div><h2 style="margin:0">Squadron Statistics Dashboard</h2><p class="sub">Staff-only view · includes profiles with study-data sharing enabled</p></div><button class="b alt" id="staffStatsRefresh">Refresh data</button></div><div id="instructorReport"><p class="sub">Loading squadron data…</p></div></div>';
   }
   el.innerHTML=h;
+  const savedPractice=$('#statsBookmarks');if(savedPractice)savedPractice.onclick=()=>{show('quiz');startQuiz('bookmarks');};
   const weakest=$('#statsWeakest');if(weakest)weakest.onclick=()=>{show('quiz');startQuiz('weak',p.weak[0]?.[0]);};
   const missed=$('#statsMissed');if(missed)missed.onclick=()=>{show('quiz');startQuiz('misses');};
   const flash=$('#statsFlash');if(flash)flash.onclick=()=>show('flash');
@@ -1345,6 +1356,7 @@ async function loadInstructorDashboard(){
         '<div class="box"><p class="sub">Combined study days</p><div class="score">'+studyDays+'</div></div>'+ 
         '<div class="box"><p class="sub">Active in last 7 days</p><div class="score">'+active7+'</div><p class="sub">of '+cadets.length+' cadets</p></div></div>'+
         analysisHtml+
+        '<div class="box"><h2>Practice-test performance trend</h2>'+(stats.some(x=>x.tests.length)?(()=>{const latest=stats.filter(x=>x.tests.length).map(x=>x.tests[x.tests.length-1].pct),pairs=stats.filter(x=>x.tests.length>=2).map(x=>x.tests[x.tests.length-1].pct-x.tests[x.tests.length-2].pct),avgLatest=latest.length?Math.round(latest.reduce((a,b)=>a+b,0)/latest.length):0,avgChange=pairs.length?Math.round(pairs.reduce((a,b)=>a+b,0)/pairs.length):0;return '<div class="tiles"><div class="box"><p class="sub">Average latest score</p><div class="score">'+avgLatest+'%</div><p class="sub">'+latest.length+' cadets with a recorded practice test</p></div><div class="box"><p class="sub">Average change</p><div class="score">'+(avgChange>0?'+':'')+avgChange+'%</div><p class="sub">Compared with each cadet’s previous recorded test · '+pairs.length+' cadets with 2+ tests</p></div></div><p class="sub">Trend tracking starts with tests completed after this update.</p>';})():'<p class="sub">Practice-test trends will appear after cadets complete tests. New scores will be recorded over time.</p>')+'</div>'+
         '<div class="box"><h2>Cadet overview</h2>'+(cadets.length?cadetRows:'<p class="sub">No cadets have enabled study-data sharing yet.</p>')+'</div>'+
         '<div class="box"><h2>Squad stats</h2><p>Average flashcard mastery: <b>'+avg+'%</b> · Recorded missed-question events: <b>'+totalMisses+'</b> · Combined study days: <b>'+studyDays+'</b></p><h3>Modules needing the most attention</h3>'+(attention.length?attention.map(x=>'<div class="activity-row"><b>'+esc(x.subject)+'</b><span>'+x.misses+' misses</span></div>').join(''):'<p class="sub">No missed-question trends have been recorded yet.</p>')+'</div>'+
         '<div class="box"><h2>Activity monitoring</h2><p class="sub">Recent activity from flashcards, Memorize, practice tests, and audiobook listening. Older profiles may show a study date without an exact time.</p><p><b>'+active7+'</b> cadets active in the last 7 days · <b>'+withActivity+'</b> profiles with exact activity timestamps.</p>'+(recent.length?recent.map(x=>'<div class="activity-row"><div><b>'+esc((x.c.first_initial||'?')+'. '+(x.c.last_name||x.c.last_initial||'Cadet'))+'</b><div class="sub">'+esc(x.when)+'</div></div><span class="tag">'+(x.active?'Active · 7 days':x.lastMs?'No recent activity':'No activity')+'</span></div>').join(''):'<p class="sub">No activity to display yet.</p>')+'</div>'+
