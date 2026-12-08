@@ -1,335 +1,5 @@
 [
   {
-    "q": "What is the primary purpose of customs and courtesies in the Air Force tradition?",
-    "a": "To show respect and maintain professional discipline",
-    "w": [
-      "To create unnecessary rules",
-      "To replace leadership judgment",
-      "To determine a person's technical skill"
-    ],
-    "e": "Customs and courtesies reinforce respect, professionalism, and unit cohesion.",
-    "ch": 1
-  },
-  {
-    "q": "What does the term 'chain of command' describe?",
-    "a": "The ordered line of authority and responsibility",
-    "w": [
-      "A list of every person in a squadron",
-      "The order of uniform inspections",
-      "A system for assigning awards"
-    ],
-    "e": "The chain of command clarifies who leads, supervises, and reports to whom.",
-    "ch": 1
-  },
-  {
-    "q": "Why are military customs and courtesies important to cadets?",
-    "a": "They help cadets practice respect, discipline, and professionalism",
-    "w": [
-      "They guarantee promotion",
-      "They eliminate the need for teamwork",
-      "They apply only to senior members"
-    ],
-    "e": "Cadets learn professional habits by practicing established courtesies.",
-    "ch": 1
-  },
-  {
-    "q": "What is the purpose of the salute?",
-    "a": "A formal sign of respect and recognition",
-    "w": [
-      "A greeting required between all cadets regardless of setting",
-      "A signal to begin drill",
-      "A way to request permission to leave"
-    ],
-    "e": "The salute is a military courtesy exchanged according to regulations and context.",
-    "ch": 1
-  },
-  {
-    "q": "What does 'service before self' emphasize?",
-    "a": "Putting legitimate service responsibilities ahead of personal convenience",
-    "w": [
-      "Ignoring personal safety",
-      "Always agreeing with everyone",
-      "Seeking recognition before helping"
-    ],
-    "e": "Service before self is one of the Air Force core values.",
-    "ch": 1
-  },
-  {
-    "q": "What are the three core values of the Air Force?",
-    "a": "Integrity First, Service Before Self, and Excellence In All We Do",
-    "w": [
-      "Courage, Honor, and Loyalty",
-      "Duty, Respect, and Teamwork",
-      "Integrity, Discipline, and Courage"
-    ],
-    "e": "These are the Air Force's three core values.",
-    "ch": 1
-  },
-  {
-    "q": "What does integrity mean in the context of leadership?",
-    "a": "Doing what is right, even when no one is watching",
-    "w": [
-      "Doing whatever is easiest",
-      "Following orders without thinking",
-      "Avoiding responsibility for mistakes"
-    ],
-    "e": "Integrity requires honesty and moral courage.",
-    "ch": 1
-  },
-  {
-    "q": "Why does a cadet leader need to set a good example?",
-    "a": "Followers often model the behavior they see from their leaders",
-    "w": [
-      "Leaders are exempt from standards",
-      "It makes communication unnecessary",
-      "It guarantees that no one will make mistakes"
-    ],
-    "e": "A leader's actions influence the team's standards and culture.",
-    "ch": 1
-  },
-  {
-    "q": "What is the purpose of military drill and ceremonies?",
-    "a": "To build discipline, teamwork, confidence, and respect for traditions",
-    "w": [
-      "To replace all classroom learning",
-      "To test physical strength only",
-      "To eliminate the need for leadership"
-    ],
-    "e": "Drill teaches coordinated action and disciplined response.",
-    "ch": 1
-  },
-  {
-    "q": "What is meant by 'excellence in all we do'?",
-    "a": "Striving to perform well and continually improve",
-    "w": [
-      "Expecting perfection without practice",
-      "Doing only the minimum required",
-      "Competing with teammates at all times"
-    ],
-    "e": "Excellence emphasizes high standards and continuous improvement.",
-    "ch": 1
-  },
-  {
-    "q": "What is followership?",
-    "a": "The ability to work effectively with and support a leader",
-    "w": [
-      "The act of avoiding responsibility",
-      "The process of giving orders",
-      "The refusal to question unsafe actions"
-    ],
-    "e": "Good teams need effective followers as well as effective leaders.",
-    "ch": 2
-  },
-  {
-    "q": "Why is teamwork important in a cadet unit?",
-    "a": "It allows people to combine skills and work toward shared goals",
-    "w": [
-      "It makes individual responsibility unnecessary",
-      "It prevents disagreements",
-      "It means everyone must perform identical tasks"
-    ],
-    "e": "Teams accomplish missions through coordinated contributions.",
-    "ch": 2
-  },
-  {
-    "q": "What should a cadet do when they do not understand an instruction?",
-    "a": "Ask a respectful clarifying question",
-    "w": [
-      "Guess and hope it is correct",
-      "Ignore the instruction",
-      "Tell others to decide"
-    ],
-    "e": "Clarifying instructions prevents avoidable mistakes.",
-    "ch": 2
-  },
-  {
-    "q": "What is the difference between a group and a team?",
-    "a": "A team coordinates individual efforts toward a shared goal",
-    "w": [
-      "A group always has more people",
-      "A team has no leader",
-      "A group cannot communicate"
-    ],
-    "e": "Teams depend on coordinated effort and shared purpose.",
-    "ch": 2
-  },
-  {
-    "q": "What is one responsibility of a good follower?",
-    "a": "Support the mission and communicate honestly",
-    "w": [
-      "Agree with every decision without thought",
-      "Avoid taking initiative",
-      "Hide problems from the leader"
-    ],
-    "e": "Effective followers are engaged, responsible, and candid.",
-    "ch": 2
-  },
-  {
-    "q": "How should a team handle a disagreement?",
-    "a": "Discuss the issue respectfully and focus on the mission",
-    "w": [
-      "Make it personal",
-      "Stop communicating",
-      "Let the disagreement disrupt the task"
-    ],
-    "e": "Respectful discussion helps teams reach sound decisions.",
-    "ch": 2
-  },
-  {
-    "q": "What does accountability mean?",
-    "a": "Taking responsibility for one's actions and duties",
-    "w": [
-      "Blaming others when things go wrong",
-      "Avoiding difficult tasks",
-      "Doing work only when watched"
-    ],
-    "e": "Accountability builds trust within a team.",
-    "ch": 2
-  },
-  {
-    "q": "Why is trust important on a team?",
-    "a": "It allows members to rely on one another",
-    "w": [
-      "It removes the need for standards",
-      "It means no one checks work",
-      "It guarantees every decision is correct"
-    ],
-    "e": "Trust supports cooperation, communication, and reliability.",
-    "ch": 2
-  },
-  {
-    "q": "What should a follower do if an order appears unsafe or unlawful?",
-    "a": "Raise the concern through the appropriate chain of command",
-    "w": [
-      "Carry it out without question",
-      "Post it online immediately",
-      "Ignore all future instructions"
-    ],
-    "e": "Responsible followers raise serious concerns respectfully and promptly.",
-    "ch": 2
-  },
-  {
-    "q": "What is a shared goal?",
-    "a": "An outcome that team members work together to achieve",
-    "w": [
-      "A personal reward for one member",
-      "A task unrelated to the mission",
-      "A rule that prevents cooperation"
-    ],
-    "e": "Shared goals align individual effort.",
-    "ch": 2
-  },
-  {
-    "q": "What does the 'art' of leadership involve?",
-    "a": "The human, interpersonal, and judgment aspects of leading",
-    "w": [
-      "Only memorizing regulations",
-      "Only using technical procedures",
-      "Avoiding decisions"
-    ],
-    "e": "Leadership involves applying knowledge to real people and situations.",
-    "ch": 3
-  },
-  {
-    "q": "What does the 'science' of leadership involve?",
-    "a": "The study of principles, concepts, and practices that can be learned",
-    "w": [
-      "Guessing what followers want",
-      "Relying only on personality",
-      "Avoiding feedback"
-    ],
-    "e": "Leadership science includes established concepts and methods.",
-    "ch": 3
-  },
-  {
-    "q": "Why is leadership described as both an art and a science?",
-    "a": "It combines learned principles with judgment and interpersonal skill",
-    "w": [
-      "It is based entirely on instinct",
-      "It requires no practice",
-      "It is only relevant to officers"
-    ],
-    "e": "Leaders apply knowledge while adapting to people and circumstances.",
-    "ch": 3
-  },
-  {
-    "q": "What is one way a cadet can develop leadership skills?",
-    "a": "Practice, seek feedback, and reflect on experience",
-    "w": [
-      "Wait until becoming an officer",
-      "Avoid challenging assignments",
-      "Copy others without understanding"
-    ],
-    "e": "Leadership develops through deliberate practice and learning.",
-    "ch": 3
-  },
-  {
-    "q": "Why should leaders know their own strengths and weaknesses?",
-    "a": "Self-awareness helps them improve and use team resources wisely",
-    "w": [
-      "It lets them avoid responsibility",
-      "It means they never need advice",
-      "It guarantees promotion"
-    ],
-    "e": "Self-awareness supports growth and better decisions.",
-    "ch": 3
-  },
-  {
-    "q": "What is constructive feedback?",
-    "a": "Specific information intended to help someone improve",
-    "w": [
-      "An insult about someone's personality",
-      "Praise with no details",
-      "A punishment without explanation"
-    ],
-    "e": "Constructive feedback focuses on behavior and improvement.",
-    "ch": 3
-  },
-  {
-    "q": "What should a leader do after making a mistake?",
-    "a": "Acknowledge it, correct it, and learn from it",
-    "w": [
-      "Hide it",
-      "Blame the newest team member",
-      "Pretend it did not happen"
-    ],
-    "e": "Owning mistakes builds credibility and improves performance.",
-    "ch": 3
-  },
-  {
-    "q": "What is the purpose of setting goals?",
-    "a": "To give effort direction and a way to measure progress",
-    "w": [
-      "To guarantee success without work",
-      "To eliminate flexibility",
-      "To replace communication"
-    ],
-    "e": "Clear goals help people focus and evaluate results.",
-    "ch": 3
-  },
-  {
-    "q": "Why should leaders adapt their approach to a situation?",
-    "a": "Different people and circumstances may require different methods",
-    "w": [
-      "Rules never matter",
-      "Consistency is always harmful",
-      "Leaders should avoid planning"
-    ],
-    "e": "Effective leadership balances consistency with situational judgment.",
-    "ch": 3
-  },
-  {
-    "q": "What is the value of reflection after an activity?",
-    "a": "It helps identify what worked and what should improve next time",
-    "w": [
-      "It assigns blame",
-      "It replaces preparation",
-      "It ensures the next activity is identical"
-    ],
-    "e": "Reflection turns experience into learning.",
-    "ch": 3
-  },
-  {
     "q": "What is the primary role of a cadet noncommissioned officer in a cadet unit?",
     "a": "To lead and develop junior cadets while helping accomplish the unit's mission",
     "w": [
@@ -2813,6 +2483,336 @@
       "Read the opening paragraph again without changes"
     ],
     "e": "A conclusion reinforces the message and gives the presentation a clear ending.",
+    "ch": 8
+  },
+  {
+    "q": "According to the NCO Creed, what is the NCO's 'watchword'?",
+    "a": "Competence",
+    "w": [
+      "Seniority",
+      "Authority",
+      "Tradition"
+    ],
+    "e": "The NCO Creed states that competence is the NCO's watchword.",
+    "ch": 4
+  },
+  {
+    "q": "What does the NCO Creed say an NCO should do when orders are absent?",
+    "a": "Exercise initiative and make decisive, accurate decisions",
+    "w": [
+      "Wait until a superior returns",
+      "Choose whichever action is easiest",
+      "Transfer responsibility to junior members"
+    ],
+    "e": "The Creed calls for initiative and sound decisions in the absence of orders.",
+    "ch": 4
+  },
+  {
+    "q": "What does the NCO Creed say about keeping people informed?",
+    "a": "Communicate with supervisors and team members and never leave them uninformed",
+    "w": [
+      "Share information only when asked",
+      "Keep decisions private until the mission ends",
+      "Communicate only with people of equal rank"
+    ],
+    "e": "The Creed emphasizes communication up and down the chain of command.",
+    "ch": 4
+  },
+  {
+    "q": "What does the NCO Creed say about prejudice and bias?",
+    "a": "An NCO should see the person and never show prejudice or bias",
+    "w": [
+      "Bias is acceptable if it improves discipline",
+      "Prejudice is a private matter unrelated to leadership",
+      "An NCO should treat people differently based on background"
+    ],
+    "e": "The Creed explicitly rejects prejudice and bias.",
+    "ch": 4
+  },
+  {
+    "q": "Who does the Chief Master Sergeant of the Air Force advise on enlisted-force matters?",
+    "a": "The Air Force Chief of Staff and the Secretary of the Air Force",
+    "w": [
+      "The Chairman of the Joint Chiefs only",
+      "The Chief of Naval Operations and the Secretary of Defense",
+      "The President's National Security Advisor only"
+    ],
+    "e": "The chapter describes the CMSAF as a personal adviser to the Air Force Chief of Staff and Secretary of the Air Force.",
+    "ch": 4
+  },
+  {
+    "q": "What does the chapter say is the purpose of mutual respect on a team?",
+    "a": "It helps the team work together and fulfill its goals",
+    "w": [
+      "It removes the need for accountability",
+      "It ensures all members have equal rank",
+      "It prevents leaders from correcting mistakes"
+    ],
+    "e": "The chapter explains that favoritism and disrespect weaken a team's ability to accomplish its goals.",
+    "ch": 4
+  },
+  {
+    "q": "What does the intellectual standard of logic ask a thinker to examine?",
+    "a": "Whether the parts of the reasoning fit together and support the conclusion",
+    "w": [
+      "Whether the speaker is well known",
+      "Whether the argument is emotionally moving",
+      "Whether the conclusion is easy to remember"
+    ],
+    "e": "Logic concerns whether the reasoning is internally consistent and follows from its premises.",
+    "ch": 5
+  },
+  {
+    "q": "What is a straw man fallacy?",
+    "a": "Misrepresenting an opposing argument to make it easier to attack",
+    "w": [
+      "Assuming popularity proves a claim",
+      "Attacking the person instead of the argument",
+      "Assuming sequence proves causation"
+    ],
+    "e": "A straw man substitutes a distorted version of an argument for the actual position.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of a PMI analysis?",
+    "a": "Examine the pluses, minuses, and interesting aspects of an idea",
+    "w": [
+      "Measure a student's physical readiness",
+      "Determine a team's morale score",
+      "Identify the main parts of an aircraft engine"
+    ],
+    "e": "PMI is a creative-thinking tool for examining an idea from several angles.",
+    "ch": 5
+  },
+  {
+    "q": "Why should a trainer ask questions during a lesson?",
+    "a": "To check understanding and encourage learners to think about the material",
+    "w": [
+      "To avoid explaining difficult concepts",
+      "To make the lesson longer without a purpose",
+      "To determine which student should lead the class"
+    ],
+    "e": "Questions can help instructors evaluate learning and keep students engaged.",
+    "ch": 5
+  },
+  {
+    "q": "What is one benefit of student-centered learning?",
+    "a": "Learners take an active role in their own learning",
+    "w": [
+      "The instructor does all the thinking",
+      "Students do not need learning objectives",
+      "Assessment is no longer necessary"
+    ],
+    "e": "The chapter discusses teaching methods that involve learners actively in the learning process.",
+    "ch": 5
+  },
+  {
+    "q": "What is the purpose of a lesson's opening or introduction?",
+    "a": "Gain attention, establish the subject, and prepare learners for the objective",
+    "w": [
+      "Present every detail before the objective is stated",
+      "Test students on material they have not studied",
+      "Replace the lesson's conclusion"
+    ],
+    "e": "An effective introduction prepares students to engage with the lesson.",
+    "ch": 5
+  },
+  {
+    "q": "What does the Myers-Briggs preference for extraversion generally describe?",
+    "a": "A tendency to focus attention and energy on the outer world and interaction",
+    "w": [
+      "A preference for abstract ideas only",
+      "A preference for making decisions solely through emotion",
+      "A preference for avoiding all social interaction"
+    ],
+    "e": "The chapter includes the Myers-Briggs Type Indicator as a framework for describing personality preferences.",
+    "ch": 6
+  },
+  {
+    "q": "What does the Myers-Briggs preference for introversion generally describe?",
+    "a": "A tendency to focus attention and energy on the inner world of thoughts and reflection",
+    "w": [
+      "A lack of leadership ability",
+      "A preference for physical activity over thought",
+      "A preference for making decisions without evidence"
+    ],
+    "e": "Introversion describes a preference for the inner world, not an inability to work with others.",
+    "ch": 6
+  },
+  {
+    "q": "What does the chapter's discussion of classical conditioning demonstrate?",
+    "a": "Behavior can be influenced by learned associations between stimuli",
+    "w": [
+      "Behavior is determined only by genetics",
+      "People cannot learn new responses",
+      "Leadership depends only on formal authority"
+    ],
+    "e": "Classical conditioning involves learning through associations between stimuli.",
+    "ch": 6
+  },
+  {
+    "q": "What is one lesson leaders can draw from the Milgram experiment?",
+    "a": "People may obey authority even when they should consider the ethical consequences",
+    "w": [
+      "Authority always produces ethical decisions",
+      "People never obey instructions that make them uncomfortable",
+      "Obedience is unrelated to leadership"
+    ],
+    "e": "The chapter uses the experiment to explore obedience and the influence of authority.",
+    "ch": 6
+  },
+  {
+    "q": "What is the purpose of the chapter's discussion of conflict defense mechanisms?",
+    "a": "Help leaders recognize how people may react psychologically to uncomfortable situations",
+    "w": [
+      "Provide a list of punishments for disagreements",
+      "Teach leaders to avoid all conflict",
+      "Explain how to assign team roles"
+    ],
+    "e": "Understanding reactions to conflict can help leaders respond constructively.",
+    "ch": 6
+  },
+  {
+    "q": "What does the chapter say about the effect of major life events on personality?",
+    "a": "Experiences such as moving or family economic changes may influence personality development",
+    "w": [
+      "Major life events have no effect on personality",
+      "Only birth order determines personality",
+      "Personality is fixed at birth and cannot be influenced"
+    ],
+    "e": "The chapter's discussion of birth order theory notes that other life events may be more influential.",
+    "ch": 6
+  },
+  {
+    "q": "Which emotional-intelligence component involves controlling disruptive impulses and moods?",
+    "a": "Managing emotions",
+    "w": [
+      "Self-motivation",
+      "Empathy for others",
+      "Interpersonal skills"
+    ],
+    "e": "Managing emotions is one of the five components of emotional intelligence listed in Chapter 7.",
+    "ch": 7
+  },
+  {
+    "q": "What does individualized consideration require of a transformational leader?",
+    "a": "Recognize each follower's needs and help them develop",
+    "w": [
+      "Apply identical coaching to everyone",
+      "Focus only on the team's production totals",
+      "Avoid one-on-one communication"
+    ],
+    "e": "Individualized consideration focuses on supporting each follower's development.",
+    "ch": 7
+  },
+  {
+    "q": "What is the purpose of idealized influence in transformational leadership?",
+    "a": "Set an example that followers respect and want to emulate",
+    "w": [
+      "Offer rewards for meeting standards",
+      "Wait for problems before intervening",
+      "Avoid influencing followers' values"
+    ],
+    "e": "Idealized influence involves role modeling and earning followers' respect.",
+    "ch": 7
+  },
+  {
+    "q": "What is the difference between legitimate power and expert power?",
+    "a": "Legitimate power comes from a formal position; expert power comes from knowledge or skill",
+    "w": [
+      "Legitimate power comes from admiration; expert power comes from punishment",
+      "Legitimate power comes from rewards; expert power comes from rank",
+      "They are two names for the same source of power"
+    ],
+    "e": "The chapter distinguishes position-based influence from influence based on competence.",
+    "ch": 7
+  },
+  {
+    "q": "Why is team learning important to a learning organization?",
+    "a": "It helps members develop the ability to think and learn together",
+    "w": [
+      "It ensures only the leader develops new skills",
+      "It replaces individual learning",
+      "It prevents team members from sharing ideas"
+    ],
+    "e": "Team learning is one of the five disciplines associated with learning organizations.",
+    "ch": 7
+  },
+  {
+    "q": "What is the purpose of the Leadership Grid?",
+    "a": "Compare leadership approaches based on concern for people and concern for production",
+    "w": [
+      "Measure a team's emotional intelligence",
+      "Calculate the power distance between ranks",
+      "Determine a person's personality type"
+    ],
+    "e": "The Leadership Grid examines the balance between concern for people and concern for production.",
+    "ch": 7
+  },
+  {
+    "q": "What is the main purpose of an essay thesis statement?",
+    "a": "State the central claim or position the essay will develop",
+    "w": [
+      "List every source used in the essay",
+      "Provide the final paragraph's summary",
+      "Introduce a counterargument without stating a position"
+    ],
+    "e": "A thesis gives the essay a central direction and helps organize the supporting argument.",
+    "ch": 8
+  },
+  {
+    "q": "Why should an essay writer use evidence to support claims?",
+    "a": "Evidence gives readers a reason to accept the writer's conclusions",
+    "w": [
+      "Evidence makes the essay longer without changing its strength",
+      "Evidence replaces the need for a clear claim",
+      "Evidence is needed only in the introduction"
+    ],
+    "e": "The chapter emphasizes supporting viewpoints with reasons and evidence.",
+    "ch": 8
+  },
+  {
+    "q": "What is manuscript speaking?",
+    "a": "Delivering a speech by reading a prepared text",
+    "w": [
+      "Speaking with no preparation",
+      "Speaking from brief notes after preparation",
+      "Delivering a speech entirely from memory"
+    ],
+    "e": "Manuscript speaking uses a complete written text as the basis for delivery.",
+    "ch": 8
+  },
+  {
+    "q": "What is memorized speaking?",
+    "a": "Delivering a speech from memory without reading a full script",
+    "w": [
+      "Reading a speech word for word",
+      "Speaking with no preparation",
+      "Using an outline as the only guide"
+    ],
+    "e": "Memorized speaking involves learning the speech in advance and delivering it from memory.",
+    "ch": 8
+  },
+  {
+    "q": "What should a speaker consider when choosing between manuscript, memorized, extemporaneous, and impromptu delivery?",
+    "a": "The purpose, audience, setting, and amount of preparation available",
+    "w": [
+      "Only the speaker's preferred font size",
+      "Only the length of the speech title",
+      "Whether the speaker has a microphone"
+    ],
+    "e": "The chapter discusses common speaking methods and the need to select an approach suited to the situation.",
+    "ch": 8
+  },
+  {
+    "q": "What does the chapter identify as one benefit of effective communication for a cadet's future?",
+    "a": "It can help with promotions, education, interviews, and other life opportunities",
+    "w": [
+      "It guarantees a leadership position",
+      "It removes the need for technical knowledge",
+      "It prevents all disagreements"
+    ],
+    "e": "The chapter connects communication skills with CAP advancement, school, college, and career opportunities.",
     "ch": 8
   }
 ]
