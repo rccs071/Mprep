@@ -1538,5 +1538,775 @@
     ],
     "e": "Photos can reveal names, CAPIDs, locations, schedules, screens, or other sensitive details.",
     "ch": 7
+  },
+  {
+    "q": "What is the largest percentage of gases in Earth's atmosphere?",
+    "a": "Nitrogen",
+    "w": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Argon"
+    ],
+    "e": "The study guide identifies nitrogen as the most abundant atmospheric gas.",
+    "ch": 1
+  },
+  {
+    "q": "What is the imaginary line connecting an airfoil's leading and trailing edges called?",
+    "a": "The chord line",
+    "w": [
+      "The camber line",
+      "The lift axis",
+      "The pressure line"
+    ],
+    "e": "The chord line runs from the leading edge to the trailing edge of the airfoil.",
+    "ch": 1
+  },
+  {
+    "q": "What is the curved shape of an airfoil's upper surface called?",
+    "a": "Camber",
+    "w": [
+      "Incidence",
+      "Dihedral",
+      "Sweep"
+    ],
+    "e": "Camber describes the curvature of an airfoil's surface.",
+    "ch": 1
+  },
+  {
+    "q": "What does the prefix 'sub-' indicate when describing speed relative to sound?",
+    "a": "Below the speed of sound",
+    "w": [
+      "Between the speed of sound",
+      "Above the speed of sound",
+      "At twice the speed of sound"
+    ],
+    "e": "The study guide pairs subsonic with below, transonic with between, and supersonic with above the speed of sound.",
+    "ch": 1
+  },
+  {
+    "q": "What does the term 'transonic' describe?",
+    "a": "A speed range around the speed of sound",
+    "w": [
+      "A speed well below the speed of sound",
+      "A speed far above the speed of sound",
+      "A speed at which an aircraft is stationary"
+    ],
+    "e": "Transonic refers to the range around the speed of sound.",
+    "ch": 1
+  },
+  {
+    "q": "Can an airplane generate the relative wind needed for flight when the air is calm?",
+    "a": "Yes, by moving through the air",
+    "w": [
+      "No, because flight requires a natural headwind",
+      "Only if it is flying above the clouds",
+      "Only if it has a balloon attached"
+    ],
+    "e": "An airplane's motion through the air creates airflow over its airfoils even when the surrounding air is calm.",
+    "ch": 1
+  },
+  {
+    "q": "Which natural forces act on an airplane in flight?",
+    "a": "Weight and drag",
+    "w": [
+      "Lift and thrust",
+      "Thrust and weight",
+      "Lift and drag"
+    ],
+    "e": "The study guide distinguishes weight and drag as natural forces, and lift and thrust as artificial forces.",
+    "ch": 1
+  },
+  {
+    "q": "Which artificial forces act on an airplane in flight?",
+    "a": "Lift and thrust",
+    "w": [
+      "Weight and drag",
+      "Weight and lift",
+      "Drag and thrust"
+    ],
+    "e": "Lift and thrust are produced by the aircraft's aerodynamic surfaces and propulsion system.",
+    "ch": 1
+  },
+  {
+    "q": "A pilot experiences a force equivalent to eight times body weight. How many Gs is that?",
+    "a": "8 Gs",
+    "w": [
+      "4 Gs",
+      "6 Gs",
+      "10 Gs"
+    ],
+    "e": "The example compares 1,280 pounds of apparent weight with a 160-pound body weight: 1,280 ÷ 160 = 8.",
+    "ch": 1
+  },
+  {
+    "q": "What is the principle that allows a hot-air balloon to rise?",
+    "a": "Buoyancy",
+    "w": [
+      "Magnetism",
+      "Centrifugal force",
+      "Surface tension"
+    ],
+    "e": "A balloon rises because heated air inside the envelope is less dense than the surrounding air, producing buoyant lift.",
+    "ch": 1
+  },
+  {
+    "q": "What are the four strokes in a reciprocating aircraft engine's operating cycle?",
+    "a": "Intake, compression, power, and exhaust",
+    "w": [
+      "Ignition, cooling, thrust, and recovery",
+      "Intake, combustion, expansion, and braking",
+      "Compression, exhaust, ignition, and lubrication"
+    ],
+    "e": "The study guide lists the four-stroke cycle as intake, compression, power, and exhaust.",
+    "ch": 2
+  },
+  {
+    "q": "What is the correct name for the fuel-to-air ratio in which all fuel is burned during combustion?",
+    "a": "Stoichiometric ratio",
+    "w": [
+      "Compression ratio",
+      "Thrust ratio",
+      "Mixture gradient"
+    ],
+    "e": "The study guide identifies the ideal fuel-to-air ratio for complete combustion as the stoichiometric ratio.",
+    "ch": 2
+  },
+  {
+    "q": "What is an afterburner used for in a jet engine?",
+    "a": "To add fuel to the exhaust stream to produce additional thrust",
+    "w": [
+      "To cool the compressor before startup",
+      "To remove moisture from intake air",
+      "To reverse the direction of the turbine"
+    ],
+    "e": "Fuel sprayed into the exhaust stage burns and increases thrust.",
+    "ch": 2
+  },
+  {
+    "q": "What is a rich fuel-air mixture?",
+    "a": "A mixture containing more fuel than is needed for normal combustion",
+    "w": [
+      "A mixture containing less fuel than is needed",
+      "A mixture containing no oxygen",
+      "A mixture with equal volumes of fuel and air"
+    ],
+    "e": "The study guide defines a rich mixture as having excess fuel.",
+    "ch": 2
+  },
+  {
+    "q": "What is a lean fuel-air mixture?",
+    "a": "A mixture containing less fuel than is needed for normal combustion",
+    "w": [
+      "A mixture containing more fuel than is needed",
+      "A mixture containing no air",
+      "A mixture that has already ignited"
+    ],
+    "e": "The study guide defines a lean mixture as having less fuel than the normal combustion requirement.",
+    "ch": 2
+  },
+  {
+    "q": "What force helps fuel flow from tanks mounted above an aircraft engine toward the power plant?",
+    "a": "Gravity",
+    "w": [
+      "Magnetism",
+      "Centrifugal force",
+      "Aerodynamic lift"
+    ],
+    "e": "In high-wing aircraft, gravity helps feed fuel from elevated tanks toward the engine.",
+    "ch": 2
+  },
+  {
+    "q": "What is the carburetor restriction that speeds up airflow and lowers pressure called?",
+    "a": "Venturi",
+    "w": [
+      "Manifold",
+      "Diffuser",
+      "Afterburner"
+    ],
+    "e": "The venturi is the narrowed section where air speeds up and pressure drops, illustrating Bernoulli's principle.",
+    "ch": 2
+  },
+  {
+    "q": "What are the four basic stages of a jet engine?",
+    "a": "Compression, combustion, turbine, and exhaust",
+    "w": [
+      "Intake, compression, power, and exhaust",
+      "Ignition, cooling, intake, and thrust",
+      "Fueling, compression, braking, and exhaust"
+    ],
+    "e": "Air is compressed, fuel is burned in the combustion chamber, the turbine extracts energy, and exhaust produces thrust.",
+    "ch": 2
+  },
+  {
+    "q": "What are the two primary functions of an aircraft engine's oil system?",
+    "a": "Lubrication and cooling",
+    "w": [
+      "Ignition and fuel mixing",
+      "Pressurization and navigation",
+      "Thrust production and braking"
+    ],
+    "e": "Engine oil reduces friction between moving parts and carries away heat.",
+    "ch": 2
+  },
+  {
+    "q": "What does a blue airport symbol on a sectional chart indicate?",
+    "a": "The airport has a hard-surfaced runway",
+    "w": [
+      "The airport is military only",
+      "The airport has no control tower",
+      "The airport is closed at night"
+    ],
+    "e": "The study guide explains that blue airport symbols indicate hard-surfaced runways; magenta indicates other runway surfaces.",
+    "ch": 2
+  },
+  {
+    "q": "What is the Coriolis force?",
+    "a": "The apparent deflection of moving air caused by Earth's rotation",
+    "w": [
+      "The force that lifts an aircraft wing",
+      "The pull of gravity on ocean tides",
+      "The heating of air by the Sun"
+    ],
+    "e": "Earth's rotation causes freely moving objects to be deflected from their intended path; in the Northern Hemisphere, the deflection is to the right.",
+    "ch": 3
+  },
+  {
+    "q": "In which direction is moving air deflected by the Coriolis force in the Northern Hemisphere?",
+    "a": "To the right of its intended path",
+    "w": [
+      "To the left of its intended path",
+      "Directly upward",
+      "Directly toward the equator"
+    ],
+    "e": "The study guide states that the Northern Hemisphere's rotation deflects moving air to the right.",
+    "ch": 3
+  },
+  {
+    "q": "What is the calm region near the equator where converging trade winds meet called?",
+    "a": "The doldrums",
+    "w": [
+      "The jet stream",
+      "The horse latitudes",
+      "The polar front"
+    ],
+    "e": "The study guide identifies the calm area produced by converging trade winds as the doldrums.",
+    "ch": 3
+  },
+  {
+    "q": "What is the jet stream?",
+    "a": "A narrow band of strong winds high in the atmosphere",
+    "w": [
+      "A surface breeze caused by ocean tides",
+      "A rotating column of air extending from a thunderstorm",
+      "A warm current flowing through the ocean"
+    ],
+    "e": "Jet streams are high-altitude winds that influence weather systems and their movement.",
+    "ch": 3
+  },
+  {
+    "q": "What are the three stages of a thunderstorm?",
+    "a": "Building, mature, and dissipating",
+    "w": [
+      "Developing, rotating, and collapsing",
+      "Cumulus, stratus, and cirrus",
+      "Warm, cold, and stationary"
+    ],
+    "e": "The study guide lists the building, mature, and dissipating stages.",
+    "ch": 3
+  },
+  {
+    "q": "Which stage of a thunderstorm is dominated by updrafts?",
+    "a": "The building stage",
+    "w": [
+      "The mature stage",
+      "The dissipating stage",
+      "The stationary stage"
+    ],
+    "e": "Updrafts dominate the building stage as the storm develops.",
+    "ch": 3
+  },
+  {
+    "q": "According to the study guide, what is the most dangerous part of a thunderstorm?",
+    "a": "Lightning",
+    "w": [
+      "Cloud shadows",
+      "Light rain",
+      "A decrease in visibility after the storm"
+    ],
+    "e": "The answer key identifies lightning as the most dangerous thunderstorm hazard.",
+    "ch": 3
+  },
+  {
+    "q": "Which scale is used in the study guide to classify tornado wind speed and expected damage?",
+    "a": "Fujita Wind Damage Scale",
+    "w": [
+      "Beaufort Scale",
+      "Saffir-Simpson Scale",
+      "Richter Scale"
+    ],
+    "e": "The study guide identifies the Fujita Wind Damage Scale for tornadoes.",
+    "ch": 3
+  },
+  {
+    "q": "If a tornado approaches and time permits, where should a person seek shelter?",
+    "a": "In a basement or underground",
+    "w": [
+      "Near windows on the upper floor",
+      "Inside a vehicle under an overpass",
+      "In a large open room with a wide roof"
+    ],
+    "e": "The study guide advises getting to a basement or underground when time permits.",
+    "ch": 3
+  },
+  {
+    "q": "At what wind speed does a storm meet the study guide's threshold for hurricane classification?",
+    "a": "Above 74 miles per hour",
+    "w": [
+      "Above 50 miles per hour",
+      "Above 60 miles per hour",
+      "Above 100 miles per hour"
+    ],
+    "e": "The study guide's answer key gives 74 mph as the threshold.",
+    "ch": 3
+  },
+  {
+    "q": "Who is credited in the study guide with developing the first rocket engine?",
+    "a": "Hero of Alexandria",
+    "w": [
+      "Roger Bacon",
+      "Jean Froissart",
+      "Robert Goddard"
+    ],
+    "e": "The study guide identifies the Greek inventor Hero as the developer of the first rocket engine.",
+    "ch": 4
+  },
+  {
+    "q": "Which people first developed gunpowder, according to the rocket history chapter?",
+    "a": "The Chinese",
+    "w": [
+      "The Greeks",
+      "The British",
+      "The Romans"
+    ],
+    "e": "The study guide credits the Chinese with the first development of gunpowder.",
+    "ch": 4
+  },
+  {
+    "q": "Who increased the range of rockets in England?",
+    "a": "Roger Bacon",
+    "w": [
+      "Jean Froissart",
+      "Wernher von Braun",
+      "Robert Goddard"
+    ],
+    "e": "The study guide's rocket history answer key identifies Roger Bacon.",
+    "ch": 4
+  },
+  {
+    "q": "Who became known as the Father of Modern Rocketry?",
+    "a": "Dr. Robert Goddard",
+    "w": [
+      "Colonel William Congreve",
+      "Yuri Gagarin",
+      "Hero of Alexandria"
+    ],
+    "e": "The study guide identifies Dr. Robert Goddard as the Father of Modern Rocketry.",
+    "ch": 4
+  },
+  {
+    "q": "What two propellants powered Robert Goddard's first successful rocket flight?",
+    "a": "Liquid oxygen and gasoline",
+    "w": [
+      "Liquid hydrogen and liquid oxygen",
+      "Solid fuel and compressed air",
+      "Kerosene and liquid nitrogen"
+    ],
+    "e": "The study guide's answer key lists liquid oxygen and gasoline.",
+    "ch": 4
+  },
+  {
+    "q": "Who directed the development of the V-2 rocket?",
+    "a": "Wernher von Braun",
+    "w": [
+      "Robert Goddard",
+      "Roger Bacon",
+      "John Glenn"
+    ],
+    "e": "The study guide identifies Wernher von Braun as the director of the V-2 rocket program.",
+    "ch": 4
+  },
+  {
+    "q": "What was the name of the first artificial satellite, launched by the Soviet Union on October 4, 1957?",
+    "a": "Sputnik I",
+    "w": [
+      "Explorer I",
+      "Telstar I",
+      "Transit"
+    ],
+    "e": "Sputnik I was the first artificial satellite, launched by the Soviet Union on October 4, 1957.",
+    "ch": 4
+  },
+  {
+    "q": "What was the name of the United States' first artificial satellite?",
+    "a": "Explorer I",
+    "w": [
+      "Sputnik I",
+      "Skylab",
+      "Telstar I"
+    ],
+    "e": "The study guide identifies Explorer I as the first U.S. artificial satellite.",
+    "ch": 4
+  },
+  {
+    "q": "Who was the first human to orbit Earth?",
+    "a": "Yuri Gagarin",
+    "w": [
+      "Alan Shepard",
+      "John Glenn",
+      "Neil Armstrong"
+    ],
+    "e": "The study guide identifies Soviet cosmonaut Yuri Gagarin as the first person to orbit Earth.",
+    "ch": 4
+  },
+  {
+    "q": "Which rocket launched John Glenn on his first orbital flight around Earth?",
+    "a": "Atlas",
+    "w": [
+      "Saturn V",
+      "V-2",
+      "Space Shuttle"
+    ],
+    "e": "The study guide's answer key identifies the Atlas rocket as John Glenn's launch vehicle.",
+    "ch": 4
+  },
+  {
+    "q": "At approximately what altitude does the study guide say many people consider space to begin?",
+    "a": "About 250 miles",
+    "w": [
+      "About 50 miles",
+      "About 100 miles",
+      "About 1,000 miles"
+    ],
+    "e": "The study guide's answer key gives approximately 250 miles for the question in its Space chapter.",
+    "ch": 5
+  },
+  {
+    "q": "What is the term for the small or low gravity environment described in the space module?",
+    "a": "Microgravity",
+    "w": [
+      "Hypergravity",
+      "Centrifugal force",
+      "Inertia"
+    ],
+    "e": "The module identifies microgravity as the condition of very small or apparent low gravity.",
+    "ch": 5
+  },
+  {
+    "q": "What are the three main shapes of galaxies listed in the study guide?",
+    "a": "Elliptical, spiral, and irregular",
+    "w": [
+      "Circular, oval, and triangular",
+      "Spiral, ring, and barred only",
+      "Dwarf, giant, and binary"
+    ],
+    "e": "The study guide groups galaxies into elliptical, spiral, and irregular shapes.",
+    "ch": 5
+  },
+  {
+    "q": "What type of galaxy is the Milky Way?",
+    "a": "Spiral",
+    "w": [
+      "Elliptical",
+      "Irregular",
+      "Ring-shaped"
+    ],
+    "e": "The study guide identifies the Milky Way as a spiral galaxy.",
+    "ch": 5
+  },
+  {
+    "q": "What are the giant clouds of gas and dust found in galaxies called?",
+    "a": "Nebulae",
+    "w": [
+      "Constellations",
+      "Asteroids",
+      "Meteoroids"
+    ],
+    "e": "The study guide identifies nebulae as clouds of gas and dust.",
+    "ch": 5
+  },
+  {
+    "q": "What is a grouping of stars that appears to form an imaginary figure called?",
+    "a": "A constellation",
+    "w": [
+      "A nebula",
+      "A galaxy cluster",
+      "A solar system"
+    ],
+    "e": "The study guide defines a constellation as a recognizable pattern of stars.",
+    "ch": 5
+  },
+  {
+    "q": "What are the two elements that make up most stars?",
+    "a": "Hydrogen and helium",
+    "w": [
+      "Oxygen and nitrogen",
+      "Carbon and oxygen",
+      "Iron and silicon"
+    ],
+    "e": "The study guide states that most stars are composed primarily of hydrogen and helium.",
+    "ch": 5
+  },
+  {
+    "q": "Which moon of Saturn is identified in the study guide as having its own atmosphere?",
+    "a": "Titan",
+    "w": [
+      "Europa",
+      "Phobos",
+      "Triton"
+    ],
+    "e": "The study guide's answer key identifies Titan as the Saturnian moon with an atmosphere.",
+    "ch": 5
+  },
+  {
+    "q": "Which planet is identified as having the strongest recorded winds in the study guide?",
+    "a": "Neptune",
+    "w": [
+      "Jupiter",
+      "Saturn",
+      "Uranus"
+    ],
+    "e": "The study guide's answer key identifies Neptune and records winds of about 1,340 mph.",
+    "ch": 5
+  },
+  {
+    "q": "What are meteors called after they survive passage through the atmosphere and reach Earth's surface?",
+    "a": "Meteorites",
+    "w": [
+      "Meteoroids",
+      "Asteroids",
+      "Comets"
+    ],
+    "e": "A meteoroid entering the atmosphere is a meteor; one that reaches the ground is a meteorite.",
+    "ch": 5
+  },
+  {
+    "q": "What was the first artificial satellite launched in 1957?",
+    "a": "Sputnik",
+    "w": [
+      "Explorer I",
+      "Telstar I",
+      "TIROS 1"
+    ],
+    "e": "The spacecraft study guide identifies Sputnik as the first artificial satellite.",
+    "ch": 6
+  },
+  {
+    "q": "Which satellite carried the first commercial communications satellite service in 1962?",
+    "a": "Telstar I",
+    "w": [
+      "Sputnik",
+      "Explorer I",
+      "TIROS 1"
+    ],
+    "e": "The study guide identifies Telstar I as the first commercial satellite.",
+    "ch": 6
+  },
+  {
+    "q": "What does TDRSS stand for?",
+    "a": "Tracking and Data Relay Satellite System",
+    "w": [
+      "Telemetry and Deep-space Radio Signal System",
+      "Tracking and Distance Radar Satellite Service",
+      "Transmission and Data Recovery Space System"
+    ],
+    "e": "TDRSS provides relay communications coverage for spacecraft, including the Space Shuttle.",
+    "ch": 6
+  },
+  {
+    "q": "Which early satellite navigation system was developed to help Polaris missile submarines determine their positions?",
+    "a": "Transit",
+    "w": [
+      "NAVSTAR GPS",
+      "LANDSAT",
+      "GOES"
+    ],
+    "e": "The study guide identifies Transit as the first navigational satellite system.",
+    "ch": 6
+  },
+  {
+    "q": "What does NAVSTAR GPS provide?",
+    "a": "A precise positioning service",
+    "w": [
+      "Long-range weather imaging",
+      "Deep-space planetary photographs",
+      "Television broadcasts from orbit"
+    ],
+    "e": "The study guide describes GPS as the NAVSTAR Global Positioning System that offers a precise positioning service.",
+    "ch": 6
+  },
+  {
+    "q": "Which satellite series is used to locate natural resources and monitor conditions on Earth's surface?",
+    "a": "LANDSAT",
+    "w": [
+      "GOES",
+      "Explorer",
+      "TDRSS"
+    ],
+    "e": "The study guide identifies LANDSAT as the natural-resources satellite series.",
+    "ch": 6
+  },
+  {
+    "q": "What does GOES stand for?",
+    "a": "Geostationary Operational Environmental Satellites",
+    "w": [
+      "Global Orbiting Earth Survey",
+      "Geographic Observation and Environmental System",
+      "Ground Operations and Emergency Satellite"
+    ],
+    "e": "GOES satellites provide cloud imagery and information useful for weather forecasting.",
+    "ch": 6
+  },
+  {
+    "q": "Which space project included the first American and Soviet joint manned spacecraft mission?",
+    "a": "Apollo-Soyuz Test Project",
+    "w": [
+      "Project Gemini",
+      "Project Mercury",
+      "Project Skylab"
+    ],
+    "e": "The study guide identifies Apollo-Soyuz as the joint U.S.-Soviet mission.",
+    "ch": 6
+  },
+  {
+    "q": "Which project was designed for long-duration human spaceflight and used America's first space station?",
+    "a": "Project Skylab",
+    "w": [
+      "Project Mercury",
+      "Project Gemini",
+      "Project Apollo"
+    ],
+    "e": "The study guide identifies Skylab as the long-duration spaceflight project.",
+    "ch": 6
+  },
+  {
+    "q": "What does EVA stand for in spaceflight?",
+    "a": "Extravehicular Activity",
+    "w": [
+      "External Vehicle Alignment",
+      "Earth Velocity Adjustment",
+      "Emergency Vehicle Approach"
+    ],
+    "e": "EVA is activity performed by an astronaut outside a spacecraft or space station.",
+    "ch": 6
+  },
+  {
+    "q": "What are the two layers of cyberspace described in Module 7?",
+    "a": "Physical and digital",
+    "w": [
+      "Public and private",
+      "Local and global",
+      "Hardware and wireless"
+    ],
+    "e": "The physical layer consists of touchable Internet-capable devices; the digital layer is the virtual environment accessed through them.",
+    "ch": 7
+  },
+  {
+    "q": "What is a network?",
+    "a": "A link connecting two or more devices so they can share data",
+    "w": [
+      "A single computer with no connections",
+      "A program that blocks all Internet traffic",
+      "A physical cable used only for telephone calls"
+    ],
+    "e": "Module 7 defines a network as a channel linking computers, servers, peripherals, and other devices.",
+    "ch": 7
+  },
+  {
+    "q": "What is a node in a network?",
+    "a": "A connection point that relays information through the network",
+    "w": [
+      "A password used to access a server",
+      "A type of malicious software",
+      "A file stored on a personal computer"
+    ],
+    "e": "A node is a point in a distributed network that forwards information.",
+    "ch": 7
+  },
+  {
+    "q": "What is packet switching?",
+    "a": "Breaking a message into smaller units that travel through a network and are reassembled at the destination",
+    "w": [
+      "Encrypting a message so no one can read it",
+      "Sending an entire message through one fixed cable",
+      "Blocking messages from unknown devices"
+    ],
+    "e": "Packet switching divides data into packets that may travel along different routes before being reconstructed.",
+    "ch": 7
+  },
+  {
+    "q": "In a client-server network, what does a client do?",
+    "a": "Requests access to a service or shared resource",
+    "w": [
+      "Provides centralized resources to all other devices",
+      "Routes every packet across the Internet",
+      "Encrypts all traffic entering the network"
+    ],
+    "e": "A client requests services such as data access or printing from a server.",
+    "ch": 7
+  },
+  {
+    "q": "What is the role of a server in a client-server network?",
+    "a": "It manages access to shared resources requested by clients",
+    "w": [
+      "It only displays webpages for a single user",
+      "It prevents clients from communicating",
+      "It replaces the need for a network"
+    ],
+    "e": "Servers provide or manage centralized resources such as shared storage and printers.",
+    "ch": 7
+  },
+  {
+    "q": "In what month and year was the first version of ARPANET developed?",
+    "a": "September 1969",
+    "w": [
+      "October 1957",
+      "January 1982",
+      "August 1991"
+    ],
+    "e": "Module 7 states that ARPANET was developed in September 1969.",
+    "ch": 7
+  },
+  {
+    "q": "Which four institutions hosted the original ARPANET network?",
+    "a": "UCLA, UC Santa Barbara, Stanford Research Institute, and the University of Utah",
+    "w": [
+      "MIT, Harvard, Yale, and Princeton",
+      "NASA, the Pentagon, the FAA, and the FCC",
+      "Stanford, Caltech, Berkeley, and Columbia"
+    ],
+    "e": "Module 7 lists these four original ARPANET host sites.",
+    "ch": 7
+  },
+  {
+    "q": "What is cyber ethics?",
+    "a": "Moral, legal, and social principles that guide user behavior with computers",
+    "w": [
+      "A method for encrypting network traffic",
+      "A list of approved computer brands",
+      "A system for assigning network addresses"
+    ],
+    "e": "Module 7 defines cyber ethics as principles that guide responsible behavior online.",
+    "ch": 7
+  },
+  {
+    "q": "Which of the following is identified as a basic cyber ethics rule in Module 7?",
+    "a": "Do not use someone else's password without permission",
+    "w": [
+      "Share passwords with trusted friends",
+      "Download copyrighted software without permission",
+      "Attempt to infect another person's computer"
+    ],
+    "e": "The chapter lists respecting passwords, avoiding malware, and respecting copyright among basic cyber ethics practices.",
+    "ch": 7
   }
 ]
