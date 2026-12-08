@@ -116,6 +116,7 @@ select,input[type=date],input[type=time]{font:inherit;color:var(--ink);backgroun
 #cog.on{color:var(--navtop)}
 .tiles .go{margin:.7rem 0}
 .tc{display:none}
+.home-hero{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:150px;background:linear-gradient(115deg,var(--panel),var(--bg));border-left:6px solid var(--gold)}.home-hero-copy{max-width:760px}.home-hero-mark{font-size:4rem;opacity:.16;padding:0 1rem}.home-dashboard-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);gap:.9rem;margin:.9rem 0}.home-progress-box,.home-next-box{margin:0}.home-stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin:1rem 0}.home-stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.75rem;min-width:0}.home-stat .score{font-size:1.65rem;line-height:1.2;margin-bottom:.25rem}.home-stat b{display:block;font-size:.9rem}.home-stat .sub{display:block;font-size:.78rem;margin-top:.2rem}.home-progress-row{margin:.7rem 0}.home-activity{border-top:1px solid var(--line);padding-top:.65rem;margin-top:.8rem}.home-activity p{margin:.25rem 0 0}.home-action-strip{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.85rem 1rem;margin:.8rem 0;background:var(--panel);border:1px solid var(--line);border-radius:10px}.home-module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin-top:.9rem}.home-module{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:.8rem}.home-module p{margin:.45rem 0 0}.home-tip{border-left:4px solid var(--gold)}@media(max-width:900px){.home-dashboard-grid{grid-template-columns:1fr}.home-module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.home-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-module-grid{grid-template-columns:1fr}.home-action-strip{align-items:flex-start;flex-direction:column}.home-hero{min-height:0}.home-hero-mark{font-size:2.5rem;padding:0}.home-hero h2{font-size:1.45rem!important}}
 /* computer: wider page, two-column home tiles, bigger cards */
 @media(min-width:900px){
   .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
@@ -314,21 +315,23 @@ nav#tabs .track-nav-group button.on::after{
 <main>
 
 <section id="home" class="on">
-  <div class="box">
-    <h2>Welcome, cadets</h2>
-    <p>This site helps you prepare for the Mitchell Award exam. Work through the seven modules, review the study materials, and test your knowledge as you go.</p>
-    <p class="sub">How to use it: read the book, learn the material with Flashcards and Memorize, then check yourself with a Practice Test.</p>
-    <p class="sub" id="streak"></p>
+  <div class="box home-hero">
+    <div class="home-hero-copy"><p class="sub" style="margin:0 0 .35rem;letter-spacing:.1em;font-weight:700">MITCHELL AWARD PREPARATION</p><h2 style="font-size:1.8rem;margin:.1rem 0">Welcome back, Cadet.</h2><p class="sub">Build your knowledge, track your progress, and get ready for your next achievement.</p><p class="sub" id="streak"></p></div>
+    <div class="home-hero-mark" aria-hidden="true">✦</div>
   </div>
-  <div class="tiles home-tools">
-  <button class="go" data-go="requirements"><b>Mitchell Promotion Checklist</b><span>Review and check off every promotion requirement.</span></button>
-  <button class="go" data-go="promotionProgress"><b>Promotion Progress</b><span>See what is complete and what you still need.</span></button>
-  <button class="go" data-go="book"><b>Read</b><span>Open the study library and search module materials.</span></button>
-  <button class="go" data-go="flash"><b>Flashcards</b><span>Flip through questions and answers at your own pace.</span></button>
-  <button class="go" data-go="quiz"><b>Practice Test</b><span>Multiple-choice questions with a score at the end.</span></button>
-  <button class="go" data-go="learn"><b>Memorize</b><span>Practice that repeats what you miss until you know it.</span></button>
+  <div id="prog"></div>
+  <div class="box"><div class="row" style="justify-content:space-between;align-items:center"><div><h2 style="margin:0">Study tools</h2><p class="sub" style="margin:.2rem 0 0">Choose where you want to focus today.</p></div></div>
+    <div class="tiles home-tools">
+      <button class="go" data-go="book"><b>Read</b><span>Open the study library and search module materials.</span></button>
+      <button class="go" data-go="flash"><b>Flashcards</b><span>Review questions and answers at your own pace.</span></button>
+      <button class="go" data-go="quiz"><b>Practice Test</b><span>Test your knowledge with multiple-choice questions.</span></button>
+      <button class="go" data-go="learn"><b>Memorize</b><span>Repeat material until you can confidently recall it.</span></button>
+      <button class="go" data-go="requirements"><b>Mitchell Promotion Checklist</b><span>Review and check off promotion requirements.</span></button>
+      <button class="go" data-go="promotionProgress"><b>Promotion Progress</b><span>See what is complete and what remains.</span></button>
+    </div>
   </div>
-  <div class="box" id="reqs"><h2>Mitchell Prep</h2><p>Use the seven modules to organize your reading, notes, practice questions, and review materials. Module content can be added as it becomes available.</p></div>
+  <div id="homeModules"></div>
+  <div class="box home-tip"><h2>Cadet study tip</h2><p id="homeTip" style="margin-bottom:0"></p></div>
   <p class="sub tc">Tip: add this site to your home screen. In Chrome tap the menu (three dots), then Add to Home screen. On iPhone tap Share, then Add to Home Screen.</p>
   <p class="sub">Practice questions are study aids and are not the official Mitchell Award exam.</p>
 </section>
@@ -499,19 +502,29 @@ function streakInfo(){
   return {n,today};
 }
 function drawHome(){
-  const el=$('#prog');if(!el)return;
-  if(!deck.length){el.innerHTML='';return;}
+  const el=$('#prog'),modulesEl=$('#homeModules');if(!el)return;
   const k=lsGet('mp-know',{}),lp=loadProg(),last=lsGet('mp-last',null),miss=missCount();
   const known=deck.filter(c=>k[c.q]===1).length,mast=deck.filter(c=>(lp[c.q]||[0])[0]>=2).length,N=deck.length;
-  const row=(lab,v,t)=>'<div style="margin:.55rem 0"><div class="row" style="justify-content:space-between"><span>'+lab+'</span><span class="sub">'+(v?v+' of '+t:'Not started')+'</span></div><div class="bar" role="progressbar" aria-label="'+lab+'" aria-valuenow="'+v+'" aria-valuemax="'+t+'"><i style="width:'+(t?v/t*100:0)+'%"></i></div></div>';
-  const resumeTab=lsGet('mp-last-study-tab','');
-  const resumeNames={book:'Read',flash:'Flashcards',quiz:'Practice Test',learn:'Memorize'};
-  el.innerHTML='<h2>Your progress</h2><p class="sub">'+(syncCode()?'Synced across devices.':'Saved on this device only.')+'</p>'+(resumeNames[resumeTab]?'<div class="resume-card"><div><b>Pick up where you left off</b><div class="sub">Continue with '+resumeNames[resumeTab]+'</div></div><button class="b" id="resumeStudy">Continue</button></div>':'')+row('Flashcards understood',known,N)+row('Questions memorized',mast,N)+
-    '<p style="margin:.8rem 0 .2rem">'+(last?'Practice test, last score: <b class="'+(last.pct>=80?'good':'badtxt')+'">'+last.pct+'%</b> ('+(last.pct>=80?'pass':'not yet')+'). Best: <b>'+last.best+'%</b>.':'Practice test: <span class="sub">Not started</span>')+'</p>'+
-    (miss?'<button class="b alt" id="hmiss">Practice my '+miss+' missed question'+(miss===1?'':'s')+'</button>':'')+'<p style="margin-top:.8rem"><button class="b alt" id="homeStatsLink">View detailed statistics →</button></p>';
+  const days=lsGet('mp-days',[]),streak=streakInfo(),mitchellDone=mitchellDoneCount(),mitchellTotal=MITCHELL_REQUIREMENTS.length,mitchellPct=Math.round(mitchellDone/mitchellTotal*100);
+  const pct=N?Math.round(known/N*100):0,masterPct=N?Math.round(mast/N*100):0;
+  const resumeTab=lsGet('mp-last-study-tab',''),resumeNames={book:'Read',flash:'Flashcards',quiz:'Practice Test',learn:'Memorize'};
+  const activity=Number(lsGet('mp-activity',0)),activityText=activity?new Date(activity).toLocaleString():'No study activity yet';
+  const row=(lab,v,t)=>'<div class="home-progress-row"><div class="row" style="justify-content:space-between"><span>'+lab+'</span><span class="sub">'+v+' / '+t+'</span></div><div class="bar" role="progressbar" aria-label="'+lab+'" aria-valuenow="'+v+'" aria-valuemax="'+t+'"><i style="width:'+(t?v/t*100:0)+'%"></i></div></div>';
+  const stat=(value,label,sub)=>'<div class="home-stat"><div class="score">'+value+'</div><b>'+label+'</b><span class="sub">'+sub+'</span></div>';
+  const next=resumeNames[resumeTab]?'Continue '+resumeNames[resumeTab]:'Start studying';
+  const hasScore=last&&Number.isFinite(Number(last.pct));
+  el.innerHTML='<div class="home-dashboard-grid"><div class="box home-progress-box"><div class="row" style="justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0">Your study progress</h2><p class="sub" style="margin:.2rem 0 0">'+(syncCode()?'Progress synced to your profile.':'Progress saved on this device.')+'</p></div><span class="tag">'+(N?N+' questions':'No questions loaded')+'</span></div><div class="home-stats-grid">'+stat(known,'Flashcards understood','of '+N+' questions')+stat(mast,'Questions mastered','of '+N+' questions')+stat(miss,'To revisit','missed questions')+stat(streak.n+' day'+(streak.n===1?'':'s'),'Study streak',streak.today?'You studied today':'Keep it going')+'</div>'+row('Flashcards understood',known,N)+row('Memorize mastery',mast,N)+(hasScore?'<p class="sub" style="margin:.7rem 0 0">Last practice test: <b class="'+(last.pct>=80?'good':'badtxt')+'">'+last.pct+'%</b> · Best: <b>'+last.best+'%</b></p>':'<p class="sub">No practice test score recorded yet. Take a test when you are ready.</p>')+'</div><div class="box home-next-box"><h2 style="margin-top:0">Your next step</h2><p class="sub">'+(resumeNames[resumeTab]?'Last used study tool':'A good place to begin')+'</p><h3>'+next+'</h3><p class="sub">'+(resumeNames[resumeTab]?'Pick up with the study activity you last opened.':'Choose a study tool and start building your streak.')+'</p><button class="b" id="resumeStudy">'+(resumeNames[resumeTab]?'Continue':'Open study tools')+'</button><div class="home-activity"><b>Recent activity</b><p class="sub">'+activityText+'</p></div><div class="home-activity"><b>Mitchell Award checklist</b><p class="sub">'+mitchellDone+' of '+mitchellTotal+' requirements marked complete · '+mitchellPct+'%</p><div class="bar" role="progressbar" aria-label="Mitchell checklist progress" aria-valuenow="'+mitchellPct+'" aria-valuemax="100"><i style="width:'+mitchellPct+'%"></i></div><button class="b alt" id="homeMitchellLink" style="margin-top:.6rem">View promotion progress</button></div></div></div>'+(miss?'<div class="home-action-strip"><span><b>Questions to review:</b> '+miss+' question'+(miss===1?'':'s')+' currently need another look.</span><button class="b alt" id="hmiss">Practice missed questions</button></div>':'');
+  if(modulesEl){
+    const byModule={};deck.forEach(c=>{if(!c.ch)return;const id=Number(c.ch);byModule[id]??={total:0,known:0,mastered:0};byModule[id].total++;if(k[c.q]===1)byModule[id].known++;if((lp[c.q]||[])[0]>=2)byModule[id].mastered++;});
+    const rows=Object.entries(byModule).sort((a,b)=>Number(a[0])-Number(b[0]));
+    modulesEl.innerHTML='<div class="box"><div class="row" style="justify-content:space-between;align-items:center"><div><h2 style="margin:0">Module overview</h2><p class="sub" style="margin:.2rem 0 0">See where you have made progress and what still needs practice.</p></div><button class="b alt" id="homeStatsLink">Detailed stats</button></div>'+(rows.length?'<div class="home-module-grid">'+rows.map(([id,x])=>'<div class="home-module"><div class="row" style="justify-content:space-between"><b>Module '+id+'</b><span class="tag">'+x.known+'/'+x.total+' understood</span></div><div class="bar" role="progressbar" aria-label="Module '+id+' progress" aria-valuenow="'+(x.total?Math.round(x.known/x.total*100):0)+'" aria-valuemax="100"><i style="width:'+(x.total?x.known/x.total*100:0)+'%"></i></div><p class="sub">'+x.mastered+' mastered · '+(x.total-x.known)+' to review</p></div>').join('')+'</div>':'<p class="sub">Module progress will appear here once questions with module numbers are available in this study track.</p>')+'</div>';
+  }
   const hm=$('#hmiss');if(hm)hm.onclick=()=>{show('quiz');startQuiz('misses');};
   const hs=$('#homeStatsLink');if(hs)hs.onclick=()=>show('stats');
-  const resume=$('#resumeStudy');if(resume)resume.onclick=()=>show(resumeTab);
+  const resume=$('#resumeStudy');if(resume)resume.onclick=()=>resumeNames[resumeTab]?show(resumeTab):document.querySelector('.home-tools')?.scrollIntoView({behavior:'smooth',block:'center'});
+  const ml=$('#homeMitchellLink');if(ml)ml.onclick=()=>show('promotionProgress');
+  const tips=['Study in short, focused sessions. A few minutes of active recall can be more useful than rereading the same page.','When reviewing flashcards, try to say the answer before flipping the card.','After a practice test, spend extra time on the questions you missed and understand why the correct answer is right.','Space out your review. Returning to material over several days helps strengthen recall.','Use the module overview to spot topics that need more attention before moving on.'];
+  const tip=$('#homeTip');if(tip)tip.textContent=tips[Math.floor(Date.now()/86400000)%tips.length];
 }
 function drawStreak(){drawHome();
   const el=$('#streak');if(!el)return;const s=streakInfo();
