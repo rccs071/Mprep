@@ -1,0 +1,5040 @@
+[
+ {
+  "q": "What is the approximate composition of air?",
+  "a": "78% nitrogen, 21% oxygen, and 1% other gases",
+  "w": [
+   "78% oxygen, 21% nitrogen, and 1% other gases",
+   "50% nitrogen, 40% oxygen, and 10% other gases",
+   "90% nitrogen, 5% oxygen, and 5% other gases"
+  ],
+  "e": "Air is a mixture of gases containing approximately 78% nitrogen, 21% oxygen, and 1% other gases.",
+  "ch": 1
+ },
+ {
+  "q": "What is an airfoil?",
+  "a": "A component, such as a wing, designed to produce lift, thrust, or directional stability",
+  "w": [
+   "A line drawn through a wing from its leading to trailing edge",
+   "The upward movement of air ahead of a wing in flight",
+   "The curved part of a wing from front to back"
+  ],
+  "e": "An airfoil is a component, such as a wing, specifically designed to produce lift, thrust, or directional stability.",
+  "ch": 1
+ },
+ {
+  "q": "According to Greek myth, who flew with wings of feathers and wax from the island of Crete?",
+  "a": "Daedalus and his son Icarus",
+  "w": [
+   "Pilatre d'Rozier and Francois d'Arlandes",
+   "Joseph and Etienne Montgolfier",
+   "Marco Polo and his sailors"
+  ],
+  "e": "The father Daedalus and his son Icarus made wings from sea bird feathers and bee wax to escape imprisonment on Crete.",
+  "ch": 1
+ },
+ {
+  "q": "Around 1299 A.D., what did Marco Polo reportedly see that could be considered the first manned aircraft?",
+  "a": "Chinese sailors attached to kites used as military observers",
+  "w": [
+   "Chinese sailors riding in hot air balloons",
+   "Greek prisoners flying with feathered wings",
+   "French pilots gliding over Paris"
+  ],
+  "e": "Marco Polo wrote that he saw Chinese sailors attached to kites being used as military observers.",
+  "ch": 1
+ },
+ {
+  "q": "Which type of aircraft was the first to actually have directional control?",
+  "a": "Gliders",
+  "w": [
+   "Balloons",
+   "Jet airliners",
+   "Airplanes with propellers"
+  ],
+  "e": "Gliders were the first aircraft that actually had directional control.",
+  "ch": 1
+ },
+ {
+  "q": "How do the flight feathers of a bird work during flapping?",
+  "a": "Like an airplane propeller, pushing downward and backward to drive the air backward",
+  "w": [
+   "Like a rudder, turning the bird to the left or right",
+   "Like flaps, increasing drag so the bird can slow down",
+   "Like a venturi tube, speeding up the air inside the wing"
+  ],
+  "e": "The flight feathers work like the propeller of a plane, pushing downward and backward and driving the air backward to move the bird forward.",
+  "ch": 1
+ },
+ {
+  "q": "How are a bird's wing feathers arranged and how do they behave on the downbeat?",
+  "a": "Like roof shingles, pressed together so little air passes through",
+  "w": [
+   "Like roof shingles, opened wide so air passes through",
+   "Like a fan, folded flat against the body",
+   "Like a figure eight, twisting around the wing tip"
+  ],
+  "e": "Wing feathers are arranged like shingles and on the downbeat are pressed together so little air can pass through them.",
+  "ch": 1
+ },
+ {
+  "q": "What did Daniel Bernoulli discover that became the cornerstone of the theory of airfoil lift?",
+  "a": "The relationship between pressure and fluids in motion",
+  "w": [
+   "The relationship between force and mass",
+   "The relationship between gravity and weight",
+   "The relationship between action and reaction"
+  ],
+  "e": "His discovery of the relationship between pressure and fluids in motion became the cornerstone of the theory of airfoil lift.",
+  "ch": 1
+ },
+ {
+  "q": "According to Bernoulli, what happens to the pressure of a fluid such as air when it is accelerated?",
+  "a": "The pressure drops",
+  "w": [
+   "The pressure rises",
+   "The pressure stays the same",
+   "The pressure first doubles and then falls"
+  ],
+  "e": "Bernoulli found that the pressure of a fluid, like air, drops when it is accelerated.",
+  "ch": 1
+ },
+ {
+  "q": "What happens to air passing through the middle of a venturi tube?",
+  "a": "It accelerates and its pressure drops at the restriction",
+  "w": [
+   "It slows down and its pressure rises at the restriction",
+   "It speeds up and its pressure rises at the restriction",
+   "It keeps the same speed and pressure throughout"
+  ],
+  "e": "The restriction makes the air accelerate, so the velocity gauge shows an increase and the pressure gauge shows a decrease.",
+  "ch": 1
+ },
+ {
+  "q": "Which of Newton's Laws is used to explain how an aircraft is lifted against the force of gravity?",
+  "a": "The Third Law: for every action there is an equal and opposite reaction",
+  "w": [
+   "The First Law: an object at rest stays at rest unless acted upon",
+   "The Second Law: acceleration is proportional to force",
+   "The Law of Gravity: everything is pulled toward Earth's center"
+  ],
+  "e": "Newton's Third Law is used to explain how an aircraft is lifted against gravity, with the airflow as the action and lift as the reaction.",
+  "ch": 1
+ },
+ {
+  "q": "According to Newton's Second Law, acceleration is inversely proportional to what?",
+  "a": "The mass of the body being accelerated",
+  "w": [
+   "The force acting on the body",
+   "The direction of the force",
+   "The speed of the oncoming air"
+  ],
+  "e": "Acceleration is directly proportional to the force and inversely proportional to the mass of the body being accelerated.",
+  "ch": 1
+ },
+ {
+  "q": "What is the theory of equal transit time?",
+  "a": "Air splitting at the leading edge meets at the trailing edge at exactly the same time",
+  "w": [
+   "Air over the top of the wing travels farther and faster than the air below",
+   "Air splits at the trailing edge and rejoins at the chord",
+   "Air hugs the wing and bends toward the center as it leaves"
+  ],
+  "e": "Traditional textbooks said the upper and lower air molecules meet at the trailing edge at precisely the same moment, which the text says is wrong.",
+  "ch": 1
+ },
+ {
+  "q": "In reality, how does air flowing over the upper surface of a wing compare with the underside airflow?",
+  "a": "It goes much faster and much farther",
+  "w": [
+   "It goes slower but farther",
+   "It goes at the same speed and distance",
+   "It goes faster but a shorter distance"
+  ],
+  "e": "The air traveling over the upper surface goes much faster and much farther than the underside airflow.",
+  "ch": 1
+ },
+ {
+  "q": "What is the downward movement of air behind a wing in flight called?",
+  "a": "Downwash",
+  "w": [
+   "Upwash",
+   "Relative wind",
+   "Vortex"
+  ],
+  "e": "Downwash is the downward movement of air behind a wing in flight and creates a huge amount of dynamic force.",
+  "ch": 1
+ },
+ {
+  "q": "Which effect describes the tendency of a fluid to stick to a surface, such as water hugging a spoon, and bend toward its tip?",
+  "a": "The Coanda effect",
+  "w": [
+   "The venturi effect",
+   "The Bernoulli effect",
+   "The vortex effect"
+  ],
+  "e": "The water sticking to the spoon and bending toward its tip demonstrates the Coanda effect.",
+  "ch": 1
+ },
+ {
+  "q": "What is the relative wind?",
+  "a": "The air in motion created opposite the direction of an airplane's movement",
+  "w": [
+   "The wind blowing from the propeller across the tail",
+   "The spinning column of air behind the wingtip",
+   "The upward movement of air ahead of the wing"
+  ],
+  "e": "As an airplane moves forward it creates a wind in the opposite direction, called the relative wind.",
+  "ch": 1
+ },
+ {
+  "q": "What is the effect of increasing a wing's angle of attack?",
+  "a": "A substantial increase in the amount of lift created",
+  "w": [
+   "A substantial decrease in the amount of lift created",
+   "A decrease in downwash behind the wing",
+   "No change in lift but more drag only"
+  ],
+  "e": "An increase in the angle of attack creates a greater downwash and thus a substantial increase in lift.",
+  "ch": 1
+ },
+ {
+  "q": "What are the four forces acting upon an airplane in flight?",
+  "a": "Lift, gravity, thrust, and drag",
+  "w": [
+   "Lift, weight, pitch, and yaw",
+   "Thrust, roll, drag, and buoyancy",
+   "Gravity, camber, thrust, and lift"
+  ],
+  "e": "There are four forces acting upon an airplane in flight: lift, gravity, thrust, and drag.",
+  "ch": 1
+ },
+ {
+  "q": "Which force opposes thrust?",
+  "a": "Drag",
+  "w": [
+   "Lift",
+   "Gravity",
+   "Weight"
+  ],
+  "e": "Each force has an opposing force: lift opposes gravity and drag opposes thrust.",
+  "ch": 1
+ },
+ {
+  "q": "Which two of the four forces does the text call the artificial forces?",
+  "a": "Thrust and lift",
+  "w": [
+   "Drag and gravity",
+   "Lift and gravity",
+   "Thrust and drag"
+  ],
+  "e": "Thrust and lift are artificial because each requires a mechanical device to generate it.",
+  "ch": 1
+ },
+ {
+  "q": "Rotation of an airplane around the longitudinal axis is called what?",
+  "a": "Roll",
+  "w": [
+   "Pitch",
+   "Yaw",
+   "Lift"
+  ],
+  "e": "Rotation around the longitudinal axis, running nose to tail, is called roll.",
+  "ch": 1
+ },
+ {
+  "q": "Which axis runs from wingtip to wingtip?",
+  "a": "The lateral axis",
+  "w": [
+   "The vertical axis",
+   "The longitudinal axis",
+   "The center axis"
+  ],
+  "e": "The side to side line passing from wingtip to wingtip is the lateral axis, and rotation around it is pitch.",
+  "ch": 1
+ },
+ {
+  "q": "What is the point where the three axes of an airplane come together called?",
+  "a": "The center of gravity",
+  "w": [
+   "The center of lift",
+   "The chord point",
+   "The hub"
+  ],
+  "e": "The point where all three axes come together is called the center of gravity.",
+  "ch": 1
+ },
+ {
+  "q": "Which control surface causes the airplane's nose to pitch up or down?",
+  "a": "The elevator",
+  "w": [
+   "The rudder",
+   "The aileron",
+   "The flap"
+  ],
+  "e": "The elevator, hinged to the horizontal stabilizer, moves up and down to pitch the nose around the lateral axis.",
+  "ch": 1
+ },
+ {
+  "q": "What control surface causes yaw, and how is it moved by the pilot?",
+  "a": "The rudder, moved with the rudder pedals",
+  "w": [
+   "The rudder, moved by turning the yoke",
+   "The ailerons, moved with the rudder pedals",
+   "The elevator, moved by pushing the yoke forward"
+  ],
+  "e": "The rudder pedals move the rudder, producing nose right or nose left motion around the vertical axis called yaw.",
+  "ch": 1
+ },
+ {
+  "q": "How do the ailerons move when a pilot rotates the control yoke?",
+  "a": "One moves down while the one on the opposite wing moves up",
+  "w": [
+   "Both move down together",
+   "Both move up together",
+   "They stay fixed while the flaps move"
+  ],
+  "e": "When one aileron moves downward the other, on the opposite wing, moves upward, rotating the airplane around the longitudinal axis.",
+  "ch": 1
+ },
+ {
+  "q": "Why are flaps especially useful during landing?",
+  "a": "They increase lift so the airplane can fly slower and touch down at minimum speed",
+  "w": [
+   "They decrease drag so the airplane can approach faster",
+   "They reduce wing area so the airplane descends quickly",
+   "They move the airplane around its vertical axis"
+  ],
+  "e": "Flaps increase lift so an airplane can fly slower, which is desirable when landing at minimum speed.",
+  "ch": 1
+ },
+ {
+  "q": "Why is a propeller shaped like a wing on each side of the hub?",
+  "a": "It is an airfoil designed to lift forward, creating thrust",
+  "w": [
+   "It is designed to create drag so the engine runs cooler",
+   "It is designed to produce downwash for lift on the fuselage",
+   "It is designed to steer the airplane left and right"
+  ],
+  "e": "A propeller is a wing designed to lift forward, creating a force called thrust.",
+  "ch": 1
+ },
+ {
+  "q": "What does UAV stand for, and what is the MQ-9's primary mission?",
+  "a": "Unmanned Aerial Vehicle; surveillance",
+  "w": [
+   "Unmanned Air Velocity; transport",
+   "Unified Aerial Vehicle; refueling",
+   "Unmanned Aerial Vehicle; weather forecasting"
+  ],
+  "e": "UAV stands for Unmanned Aerial Vehicle, and the MQ-9's primary mission is surveillance.",
+  "ch": 1
+ },
+ {
+  "q": "How long can the MQ-9 UAV loiter in the target area?",
+  "a": "As much as 14 hours",
+  "w": [
+   "As much as 24 hours",
+   "As much as 7 hours",
+   "As much as 50 hours"
+  ],
+  "e": "One of the MQ-9's most notable features is its ability to loiter in the target area for as much as 14 hours.",
+  "ch": 1
+ },
+ {
+  "q": "Which UAV carries Synthetic Aperture Radar that penetrates heavy weather, including sand storms?",
+  "a": "The Global Hawk",
+  "w": [
+   "The Ikhana",
+   "The Reaper MQ-9",
+   "The Predator MQ-1"
+  ],
+  "e": "The Global Hawk is equipped with Synthetic Aperture Radar that penetrates heavy weather, including sand storms.",
+  "ch": 1
+ },
+ {
+  "q": "What is a thermal?",
+  "a": "A column of air that moves upwards",
+  "w": [
+   "The average rate of temperature decrease with altitude",
+   "The atmosphere's resistance to vertical motion",
+   "A wave created as air moves across mountain ranges"
+  ],
+  "e": "Thermal is defined as a column of air that moves upwards.",
+  "ch": 1
+ },
+ {
+  "q": "What is the average lapse rate?",
+  "a": "3 1/2 degrees F per 1000 feet increase in altitude",
+  "w": [
+   "3 1/2 degrees F per 100 feet increase in altitude",
+   "2 degrees F per 1000 feet increase in altitude",
+   "7 degrees C per 1000 feet increase in altitude"
+  ],
+  "e": "The average lapse rate is 3 1/2 degrees F per 1000 feet of altitude, which is 2 degrees C.",
+  "ch": 1
+ },
+ {
+  "q": "Why does air warmed by the Sun tend to rise?",
+  "a": "Its density decreases, making it lighter than an equal parcel of cold air",
+  "w": [
+   "Its density increases, making it heavier than cold air",
+   "Its molecules move closer together and sink",
+   "Its pressure rises until it pushes upward"
+  ],
+  "e": "Heated molecules spread out, so warm air is less dense and lighter than an equal parcel of cold air, and it rises.",
+  "ch": 1
+ },
+ {
+  "q": "What is convection?",
+  "a": "Fluid motion between regions of unequal heating",
+  "w": [
+   "The resistance of the atmosphere to vertical motion",
+   "Mass in a given volume",
+   "The art of staying aloft using atmospheric energy"
+  ],
+  "e": "Convection is fluid motion between regions of unequal heating, such as warm air rising and cool air sinking.",
+  "ch": 1
+ },
+ {
+  "q": "Which glide ratio statement is correct for an aircraft with a glide ratio of twenty to one that is one mile above the Earth?",
+  "a": "It should glide 20 miles before landing",
+  "w": [
+   "It should glide 10 miles before landing",
+   "It should glide 2 miles before landing",
+   "It should glide 200 miles before landing"
+  ],
+  "e": "With a twenty to one glide ratio, an aircraft one mile above the Earth should glide 20 miles before landing.",
+  "ch": 1
+ },
+ {
+  "q": "What technically distinguishes a sailplane from a glider?",
+  "a": "A sailplane soars on the energy of the environment, while a glider is towed up and glides down",
+  "w": [
+   "A sailplane is towed aloft, while a glider soars on thermals",
+   "A sailplane has an engine, while a glider has none",
+   "A sailplane carries soldiers, while a glider carries one pilot"
+  ],
+  "e": "By technical definition a glider is towed up and glides back to Earth due to gravity, while a sailplane soars on the energy of the environment.",
+  "ch": 1
+ },
+ {
+  "q": "What did the Allies use gliders for during World War II?",
+  "a": "Hauling soldiers into battle after being towed aloft by transport airplanes",
+  "w": [
+   "Dropping supplies by parachute over open water",
+   "Observing enemy positions with kite-like gliders",
+   "Flying reconnaissance for as long as 14 hours"
+  ],
+  "e": "Gliders were towed aloft by transport airplanes and released over drop zones to haul soldiers into battle.",
+  "ch": 1
+ },
+ {
+  "q": "At what age is a cadet eligible by federal aviation regulation to solo a glider?",
+  "a": "14",
+  "w": [
+   "12",
+   "16",
+   "18"
+  ],
+  "e": "A cadet is eligible by federal aviation regulation to solo a glider at age 14.",
+  "ch": 1
+ },
+ {
+  "q": "Who created the first successful manned hot air balloon in 1783?",
+  "a": "The Montgolfier brothers, Joseph and Etienne",
+  "w": [
+   "The Wright brothers, Orville and Wilbur",
+   "Pilatre d'Rozier and Francois d'Arlandes",
+   "Daniel Bernoulli and Isaac Newton"
+  ],
+  "e": "Montgolfier is the name of the two French brothers who created the first successful manned hot air balloon in 1783.",
+  "ch": 1
+ },
+ {
+  "q": "What passengers did the Montgolfiers send aloft in the September 1783 demonstration before King Louis XVI?",
+  "a": "A sheep, a rooster, and a duck",
+  "w": [
+   "A dog, a cat, and a goose",
+   "Two sailors and a sheep",
+   "A rooster, a duck, and a pigeon"
+  ],
+  "e": "They attached a cage with a sheep, a rooster, and a duck to a balloon, and all landed safely.",
+  "ch": 1
+ },
+ {
+  "q": "How long did the first manned balloon flight on November 21, 1783 last?",
+  "a": "About 25 minutes",
+  "w": [
+   "About 5 minutes",
+   "About 2 hours",
+   "About 14 hours"
+  ],
+  "e": "The flight launched in Paris lasted about 25 minutes and landed approximately five miles from the launch point.",
+  "ch": 1
+ },
+ {
+  "q": "Why is the flight of the Wright Brothers credited as the first manned, controlled, powered flight rather than the balloon flight?",
+  "a": "Hot air balloons cannot be completely controlled because of the unpredictability of the wind",
+  "w": [
+   "Balloons could not carry more than one person",
+   "Balloons were not powered by any fuel",
+   "The balloon flight took place before aircraft were invented"
+  ],
+  "e": "Since hot air balloons cannot be completely controlled due to unpredictable wind, the Wright Brothers' December 17, 1903 flight earned that status.",
+  "ch": 1
+ },
+ {
+  "q": "On what principle does a balloon operate?",
+  "a": "Buoyancy, because hot air is lighter than cold air",
+  "w": [
+   "Dynamic lift, because hot air creates downwash",
+   "Thrust, because hot air pushes the envelope upward",
+   "Drag, because cold air resists the envelope"
+  ],
+  "e": "A balloon operates on the principle of buoyancy because hot air is lighter, or more buoyant, than cold air.",
+  "ch": 1
+ },
+ {
+  "q": "What fuel is used in hot air balloon burners?",
+  "a": "Propane",
+  "w": [
+   "Hydrogen",
+   "Nylon-based fuel",
+   "Kerosene"
+  ],
+  "e": "Propane, a lightweight, low carbon fuel, is used in hot air balloon burners.",
+  "ch": 1
+ },
+ {
+  "q": "What are the panels sewn together to make the envelope of a balloon called?",
+  "a": "Gores",
+  "w": [
+   "Load tapes",
+   "Skirts",
+   "Crowns"
+  ],
+  "e": "A gore is one of several vertical panels that make up the envelope.",
+  "ch": 1
+ },
+ {
+  "q": "How does a balloon pilot descend?",
+  "a": "By pulling the parachute control to let hot air escape through the vent at the crown",
+  "w": [
+   "By lighting the burner to heat the air in the envelope",
+   "By pulling the load tapes to tighten the basket",
+   "By closing the vent opening at the top of the envelope"
+  ],
+  "e": "To descend, the pilot pulls down on the parachute control, which allows hot air to escape out the vent opening at the crown.",
+  "ch": 1
+ },
+ {
+  "q": "Which instrument measures the temperature at the top of the balloon and warns the pilot when it is dropping?",
+  "a": "The thermistor",
+  "w": [
+   "The variometer",
+   "The altimeter",
+   "The burner gauge"
+  ],
+  "e": "The thermistor is an electronic warning instrument that shows the pilot when the temperature is dropping and a descent is about to occur.",
+  "ch": 1
+ },
+ {
+  "q": "How do the two fabrics most widely used for balloon envelopes compare?",
+  "a": "Dacron withstands higher temperatures, but nylon is lighter and stronger",
+  "w": [
+   "Nylon withstands higher temperatures, but dacron is lighter and stronger",
+   "Dacron is lighter and stronger and also withstands higher temperatures",
+   "Nylon and dacron are identical in weight and strength"
+  ],
+  "e": "Dacron will withstand higher temperatures, but nylon is lighter and stronger.",
+  "ch": 1
+ },
+ {
+  "q": "What are the four cycles of the airplane engine?",
+  "a": "Intake, compression, power, and exhaust",
+  "w": [
+   "Intake, ignition, rotation, and cooling",
+   "Suction, venturi, power, and metering",
+   "Compression, combustion, lubrication, and exhaust"
+  ],
+  "e": "The engine has four cycles: intake, compression, power, and exhaust.",
+  "ch": 2
+ },
+ {
+  "q": "Why is a reciprocating engine also known as an internal combustion engine?",
+  "a": "A fuel mixture is burned within the engine",
+  "w": [
+   "It burns fuel in a separate external furnace",
+   "It uses a magneto to heat the cylinders",
+   "Its pistons rotate in a continuous circle"
+  ],
+  "e": "A reciprocating engine is called internal combustion because the fuel mixture is burned within the engine.",
+  "ch": 2
+ },
+ {
+  "q": "What is the job of the piston rings in a reciprocating engine?",
+  "a": "They seal the gases in the cylinder",
+  "w": [
+   "They link the piston to the crankshaft",
+   "They let the fuel/air mixture into the cylinder",
+   "They let the exhaust gases out of the cylinder"
+  ],
+  "e": "The rings seal the gases in the cylinder, preventing any loss of power around the sides of the piston.",
+  "ch": 2
+ },
+ {
+  "q": "Which engine part forms the link between the piston and the crankshaft?",
+  "a": "The connecting rod",
+  "w": [
+   "The intake valve",
+   "The exhaust valve",
+   "The cylinder"
+  ],
+  "e": "The connecting rod forms a link between the piston and the crankshaft.",
+  "ch": 2
+ },
+ {
+  "q": "Which cylinder arrangement presents each cylinder to the oncoming air for maximum cooling efficiency?",
+  "a": "Radial",
+  "w": [
+   "In-line",
+   "\"V\"",
+   "Horizontally opposed"
+  ],
+  "e": "The radial design presents each cylinder to the oncoming air for maximum cooling efficiency.",
+  "ch": 2
+ },
+ {
+  "q": "Why is the horizontally opposed engine the standard for general aviation aircraft?",
+  "a": "Its narrow silhouette allows low-drag cowlings and wing installations",
+  "w": [
+   "It is the tallest design, giving the nose a slim shape",
+   "It has the most cylinders of any arrangement",
+   "It exposes every cylinder to the oncoming air"
+  ],
+  "e": "The opposed engine has a very narrow silhouette, allowing cowlings with low frontal area drag and wing installations with minimum drag.",
+  "ch": 2
+ },
+ {
+  "q": "What is the streamlined enclosure that usually covers a wing-mounted engine called?",
+  "a": "A nacelle",
+  "w": [
+   "A cowling",
+   "A fairing ring",
+   "A manifold"
+  ],
+  "e": "The wing-mounted engine is usually covered with a streamlined enclosure called a nacelle.",
+  "ch": 2
+ },
+ {
+  "q": "At what point in the four-stroke cycle is the fuel/air mixture ignited by the spark?",
+  "a": "When the piston reaches full upward travel, top dead center",
+  "w": [
+   "When the intake valve first opens",
+   "When the piston is halfway down on the intake stroke",
+   "When the exhaust valve opens"
+  ],
+  "e": "A spark ignites the mixture when the piston has reached its full upward travel, known as top dead center.",
+  "ch": 2
+ },
+ {
+  "q": "How does a rocket differ from reciprocating and jet engines in getting oxygen for combustion?",
+  "a": "It carries its own oxygen with it",
+  "w": [
+   "It draws air through a carburetor",
+   "It compresses outside air with fan blades",
+   "It pulls air in with a piston"
+  ],
+  "e": "A rocket carries its oxygen with it, mixing fuel and oxygen and igniting them.",
+  "ch": 2
+ },
+ {
+  "q": "What is the stoichiometric ratio of air to gasoline?",
+  "a": "15 parts air to 1 part gasoline",
+  "w": [
+   "12 parts air to 1 part gasoline",
+   "1 part air to 15 parts gasoline",
+   "8 parts air to 1 part gasoline"
+  ],
+  "e": "The stoichiometric ratio is 15 parts air to one part gasoline, where all of the fuel is theoretically burned.",
+  "ch": 2
+ },
+ {
+  "q": "Why does a rich mixture work better during engine startup on a cold day?",
+  "a": "It has more gasoline and less air",
+  "w": [
+   "It has less gasoline and more air",
+   "It burns at a stoichiometric ratio",
+   "It cools the engine as the oil warms"
+  ],
+  "e": "A rich mixture contains more gasoline and less air, which works better in cold startup conditions.",
+  "ch": 2
+ },
+ {
+  "q": "What problem can occur with a stoichiometric mixture over prolonged periods?",
+  "a": "It can get very hot and damage the engine",
+  "w": [
+   "It starves the cylinders of oxygen",
+   "It leaves unburned fuel in the exhaust",
+   "It freezes the carburetor"
+  ],
+  "e": "A stoichiometric mixture can get very hot, and too much heat over prolonged periods can damage an engine.",
+  "ch": 2
+ },
+ {
+  "q": "What does the venturi in a carburetor do?",
+  "a": "Speeds up the air, dropping pressure so fuel is sucked into the airflow",
+  "w": [
+   "Holds gasoline until it is needed",
+   "Melts ice using exhaust-heated air",
+   "Meters the amount of air with a hand-operated gate"
+  ],
+  "e": "Air accelerating through the restriction drops in pressure, which sucks fuel into the airflow.",
+  "ch": 2
+ },
+ {
+  "q": "What is the purpose of the float chamber in a carburetor?",
+  "a": "To hold gasoline until it is needed",
+  "w": [
+   "To speed up incoming air",
+   "To heat air that enters the carburetor",
+   "To regulate engine speed"
+  ],
+  "e": "The float chamber holds gasoline until needed, and the float opens a gate to refill it from the fuel tank.",
+  "ch": 2
+ },
+ {
+  "q": "Why does the engine run rough momentarily when carburetor heat is applied?",
+  "a": "Hot air is less dense, making the mixture too rich",
+  "w": [
+   "Hot air is denser, making the mixture too lean",
+   "The filtered air is shut off completely",
+   "The melted ice stops the magnetos"
+  ],
+  "e": "Hot air is much less dense than cold air, so the fuel/air mixture becomes too rich.",
+  "ch": 2
+ },
+ {
+  "q": "Why must a pilot use the mixture control as the airplane climbs higher?",
+  "a": "There are fewer air molecules, so less fuel is needed",
+  "w": [
+   "The air becomes richer in oxygen, so more fuel is needed",
+   "The percentage of nitrogen drops sharply",
+   "The throttle valve closes at high altitude"
+  ],
+  "e": "As altitude increases the amount of air decreases, so less fuel is needed.",
+  "ch": 2
+ },
+ {
+  "q": "What supplies electrical power to the spark plugs of an airplane engine?",
+  "a": "Magnetos",
+  "w": [
+   "The battery",
+   "The alternator",
+   "The bus bar"
+  ],
+  "e": "Power to the spark plugs comes from magnetos, which are separate from the aircraft's main electrical system.",
+  "ch": 2
+ },
+ {
+  "q": "What must be true of the master switch for the starter to be engaged?",
+  "a": "It must be on",
+  "w": [
+   "It must be off",
+   "It must be isolated from the battery",
+   "It must be tied to the ammeter reading zero"
+  ],
+  "e": "The master switch has to be \"on\" to engage the starter.",
+  "ch": 2
+ },
+ {
+  "q": "How does a fuse differ from a circuit breaker?",
+  "a": "A fuse must be replaced once its metal piece breaks",
+  "w": [
+   "A fuse can be reset after an overload",
+   "A fuse only protects against low voltage",
+   "A fuse supplies current to the bus bar"
+  ],
+  "e": "A fuse has a thin metal piece that breaks in an overload and must be replaced, unlike a circuit breaker.",
+  "ch": 2
+ },
+ {
+  "q": "How many moving parts does a jet engine have, according to its description as a reliable powerplant?",
+  "a": "One",
+  "w": [
+   "Two",
+   "Four",
+   "Six"
+  ],
+  "e": "A jet has only one moving part, the shaft connecting the turbine, compressor and fan.",
+  "ch": 2
+ },
+ {
+  "q": "What are the two primary functions of oil in an engine?",
+  "a": "To lubricate moving parts and carry away heat",
+  "w": [
+   "To meter fuel and cool the propeller",
+   "To seal gases and spin the magneto",
+   "To raise pressure and charge the battery"
+  ],
+  "e": "Oil has two primary functions: to lubricate moving parts and to carry away heat.",
+  "ch": 2
+ },
+ {
+  "q": "How many of the six flight instruments work on the principle of gyroscopes?",
+  "a": "Three",
+  "w": [
+   "Two",
+   "Four",
+   "All six"
+  ],
+  "e": "Three work on pressure differential and the other three work on the principle of gyroscopes.",
+  "ch": 2
+ },
+ {
+  "q": "What is the standard sea level pressure used for airplane instruments?",
+  "a": "29.92 inches of Mercury",
+  "w": [
+   "14.7 inches of Mercury",
+   "50.00 inches of Mercury",
+   "18.00 inches of Mercury"
+  ],
+  "e": "For pressure at sea level, the standard is 29.92 inches of Mercury, or 1013.2 millibars.",
+  "ch": 2
+ },
+ {
+  "q": "How much does a one-square-inch column of air reaching to the top of the atmosphere average in weight?",
+  "a": "14.7 pounds",
+  "w": [
+   "29.92 pounds",
+   "1013.2 pounds",
+   "50 pounds"
+  ],
+  "e": "The parcel of air would average 14.7 pounds.",
+  "ch": 2
+ },
+ {
+  "q": "By how much does pressure drop, on average, for every 1000 feet of altitude gained?",
+  "a": "One inch",
+  "w": [
+   "Ten inches",
+   "Half an inch",
+   "29.92 inches"
+  ],
+  "e": "The average pressure drop for every 1000 feet of altitude gained is one inch.",
+  "ch": 2
+ },
+ {
+  "q": "What does a pilot do just before take-off so the altimeter will read correctly?",
+  "a": "Sets the altimeter to the local pressure",
+  "w": [
+   "Sets it to zero feet at sea level",
+   "Zeroes the vertical velocity indicator",
+   "Turns the knob to match the heading indicator"
+  ],
+  "e": "Just before take-off, a pilot sets the altimeter to the local pressure, and it then shows pressure changes as altitude.",
+  "ch": 2
+ },
+ {
+  "q": "What does the vertical velocity indicator show when an airplane levels off and pressure stabilizes?",
+  "a": "Zero",
+  "w": [
+   "The true airspeed",
+   "The ground speed",
+   "The altitude above sea level"
+  ],
+  "e": "When the airplane levels off and the pressure stabilizes, the VVI reads zero.",
+  "ch": 2
+ },
+ {
+  "q": "Which part of the pitot-static system provides information from undisturbed air?",
+  "a": "The static port",
+  "w": [
+   "The pitot tube",
+   "The altimeter",
+   "The inclinometer"
+  ],
+  "e": "A static port provides the system with information from an area of undisturbed air.",
+  "ch": 2
+ },
+ {
+  "q": "What does the ramming effect of air entering the pitot tube make possible?",
+  "a": "Showing airspeed from the pressure differential with still air",
+  "w": [
+   "Measuring altitude from sea level pressure",
+   "Giving the rate of climb",
+   "Showing the direction of the aircraft"
+  ],
+  "e": "Ram air compared with still air gives a pressure differential that can be displayed as speed.",
+  "ch": 2
+ },
+ {
+  "q": "What is calibrated airspeed?",
+  "a": "Indicated airspeed corrected for instrument errors",
+  "w": [
+   "Speed over the ground",
+   "Actual speed corrected for pressure and non-standard temperature",
+   "The speed read directly from the airspeed indicator"
+  ],
+  "e": "Calibrated airspeed is the indicated airspeed corrected for errors that may occur in the instrument itself.",
+  "ch": 2
+ },
+ {
+  "q": "What is true airspeed?",
+  "a": "The actual speed through the air, corrected for pressure and non-standard temperature",
+  "w": [
+   "The speed read directly from the airspeed indicator",
+   "The speed over the ground",
+   "The indicated speed corrected for instrument errors only"
+  ],
+  "e": "True airspeed is the actual speed of the airplane through the air, corrected for pressure and non-standard temperature.",
+  "ch": 2
+ },
+ {
+  "q": "How long is a nautical mile?",
+  "a": "6,076 feet",
+  "w": [
+   "5,280 feet",
+   "8,000 feet",
+   "1,013 feet"
+  ],
+  "e": "A nautical mile is 6,076 feet, while a statute mile is 5,280 feet.",
+  "ch": 2
+ },
+ {
+  "q": "What is the gyroscope principle called by which a spinning rotor resists changes and forces applied to it?",
+  "a": "Rigidity in space",
+  "w": [
+   "Pressure differential",
+   "Ram effect",
+   "Artificial horizon"
+  ],
+  "e": "Rigidity in space means a spinning rotor strongly resists changes and forces applied to it.",
+  "ch": 2
+ },
+ {
+  "q": "What do the gimbal rings do in a gyroscope?",
+  "a": "Allow the gyro to rotate freely",
+  "w": [
+   "Hold the rotor rigidly in place",
+   "Create a pressure differential",
+   "Keep the ball centered in a turn"
+  ],
+  "e": "The gimbal rings allow the gyro to rotate freely, or universally.",
+  "ch": 2
+ },
+ {
+  "q": "Which of these is NOT one of the three gyro-based flight instruments?",
+  "a": "Airspeed indicator",
+  "w": [
+   "Attitude indicator",
+   "Heading indicator",
+   "Turn coordinator"
+  ],
+  "e": "The gyro instruments are the attitude indicator, heading indicator and turn coordinator; the airspeed indicator uses pressure differential.",
+  "ch": 2
+ },
+ {
+  "q": "What is another name for the heading indicator?",
+  "a": "The directional gyro",
+  "w": [
+   "The artificial horizon",
+   "The inclinometer",
+   "The rate of climb"
+  ],
+  "e": "The heading indicator is also known as the directional gyro.",
+  "ch": 2
+ },
+ {
+  "q": "What does the inclinometer on the turn coordinator show?",
+  "a": "Whether the airplane is slipping or skidding in a turn",
+  "w": [
+   "How fast the airplane is climbing",
+   "The airplane's direction relative to north",
+   "The pressure outside the airplane"
+  ],
+  "e": "The inclinometer, a liquid-filled tube with a ball, shows whether the airplane is slipping or skidding in a turn.",
+  "ch": 2
+ },
+ {
+  "q": "What is a glass cockpit?",
+  "a": "A cockpit that features electronic instrument displays",
+  "w": [
+   "A cockpit with larger mechanical gauges",
+   "A cockpit with windows on all sides",
+   "A cockpit that has no instruments at all"
+  ],
+  "e": "A glass cockpit is an airplane cockpit that features electronic instrument displays.",
+  "ch": 2
+ },
+ {
+  "q": "Why did the glass cockpit replace crowded mechanical gauges?",
+  "a": "It reduces pilot workload and gives situational awareness",
+  "w": [
+   "It requires fewer pilots",
+   "It removes the need for GPS receivers",
+   "It makes every flight shorter"
+  ],
+  "e": "The glass cockpit reduces the pilot's workload and at the same time gives the pilot situational awareness.",
+  "ch": 2
+ },
+ {
+  "q": "What do Enhanced Vision Systems add to a glass cockpit display?",
+  "a": "Real-time information from external sensors, such as an infrared camera",
+  "w": [
+   "A database-based 3D depiction of terrain only",
+   "A mechanical backup gyroscope",
+   "Radio signals from the airport beacon"
+  ],
+  "e": "Enhanced Vision Systems add realtime information from external sensors, such as an infrared camera.",
+  "ch": 2
+ },
+ {
+  "q": "Who developed the Global Positioning System in 1973?",
+  "a": "The Department of Defense",
+  "w": [
+   "NASA",
+   "The Federal Aviation Administration",
+   "The Civil Air Patrol"
+  ],
+  "e": "The GPS was developed by the Department of Defense in 1973.",
+  "ch": 2
+ },
+ {
+  "q": "How are the 24 GPS satellites arranged?",
+  "a": "In six groups of four, each on a different orbital path",
+  "w": [
+   "In four groups of six, all on the same path",
+   "In two groups of twelve",
+   "In twenty-four separate orbital planes"
+  ],
+  "e": "The satellites are divided into six groups of four, each assigned a different path, creating six orbital planes.",
+  "ch": 2
+ },
+ {
+  "q": "What are the three distinct parts of the Global Positioning System?",
+  "a": "Satellites, ground stations, and data centers",
+  "w": [
+   "Satellites, beacons, and control towers",
+   "Receivers, magnetos, and transmitters",
+   "Antennas, altimeters, and radar"
+  ],
+  "e": "The GPS segments are the satellites, the ground station and the data center.",
+  "ch": 2
+ },
+ {
+  "q": "During which annual event does Wittman Field in Oshkosh, Wisconsin, become the busiest airport in the world?",
+  "a": "The Experimental Aircraft Association (EAA) fly-in called AirVenture",
+  "w": [
+   "The Civil Air Patrol national conference",
+   "The FAA annual air traffic summit",
+   "The Naples airshow"
+  ],
+  "e": "Wittman Field becomes the busiest airport in the world during the EAA's annual AirVenture fly-in.",
+  "ch": 2
+ },
+ {
+  "q": "What is a controlled airport?",
+  "a": "An airport with an operating control tower",
+  "w": [
+   "An airport with a rotating beacon",
+   "An airport with a wind sock",
+   "An airport with paved runways"
+  ],
+  "e": "A controlled airport is an airport with an operating control tower.",
+  "ch": 2
+ },
+ {
+  "q": "Which phase of the flight profile follows the climb?",
+  "a": "Cruise",
+  "w": [
+   "Descent",
+   "Taxi",
+   "Approach to landing"
+  ],
+  "e": "After the climb the pilot levels off and the aircraft enters the cruise part of the profile.",
+  "ch": 2
+ },
+ {
+  "q": "What is the pilot doing during the taxi phase of the flight profile at a controlled airport?",
+  "a": "Getting clearance from the ground controller and moving along a taxiway",
+  "w": [
+   "Performing the post-flight log entry",
+   "Following a glide slope angle to touchdown",
+   "Climbing to a desired altitude"
+  ],
+  "e": "In the taxi phase the pilot gets movement clearance from the ground controller and taxis along a taxiway.",
+  "ch": 2
+ },
+ {
+  "q": "Under Visual Flight Rules, how is all movement done?",
+  "a": "On a \"see and be seen\" basis",
+  "w": [
+   "By radar-guided directions only",
+   "By strict control of directions and altitudes",
+   "By instruments alone"
+  ],
+  "e": "Under VFR all movement is done on a \"see and be seen\" basis.",
+  "ch": 2
+ },
+ {
+  "q": "When are Instrument Flight Rules (IFR) used?",
+  "a": "In poor visibility conditions, such as bad weather or darkness",
+  "w": [
+   "Only during daylight in clear weather",
+   "Only at uncontrolled airports",
+   "Only during taxi"
+  ],
+  "e": "IFR are used in poor visibility conditions, and controllers monitor the system by radar.",
+  "ch": 2
+ },
+ {
+  "q": "Why do most flight training schools teach pilots to land just above stall speed?",
+  "a": "It puts the least stress on the airplane and does the least damage to tires",
+  "w": [
+   "It keeps the airplane in line with the glide slope",
+   "It shortens the preflight inspection",
+   "It reduces the need for a traffic pattern"
+  ],
+  "e": "Landing just above stall speed puts the least amount of stress on the airplane and does the least damage to tires.",
+  "ch": 2
+ },
+ {
+  "q": "Why do airport designers try to position a single runway according to the prevailing winds?",
+  "a": "So pilots take off and land into the wind most of the time",
+  "w": [
+   "So the runway points toward the control tower",
+   "So the runway can be painted with fewer markings",
+   "So noise abatement is not needed"
+  ],
+  "e": "Wind is a major factor in takeoff and landing, so designers want pilots to take off and land into the wind most of the time.",
+  "ch": 2
+ },
+ {
+  "q": "What do runway numbers between 01 and 36 represent?",
+  "a": "One tenth of the runway's magnetic heading",
+  "w": [
+   "The length of the runway in hundreds of feet",
+   "The runway's distance from the tower",
+   "The number of runways at the airport"
+  ],
+  "e": "The runway number is one tenth of the runway's magnetic heading.",
+  "ch": 2
+ },
+ {
+  "q": "A runway numbered 27 points in which direction?",
+  "a": "West, 270 degrees",
+  "w": [
+   "East, 90 degrees",
+   "South, 180 degrees",
+   "North, 360 degrees"
+  ],
+  "e": "A runway 27 has a magnetic heading of 270 degrees, which is west.",
+  "ch": 2
+ },
+ {
+  "q": "On a runway numbered 29 at one end, what number appears at the opposite end?",
+  "a": "11",
+  "w": [
+   "9",
+   "31",
+   "92"
+  ],
+  "e": "Runway 29 has a 290 degree heading and the opposite direction, 110 degrees, is marked 11.",
+  "ch": 2
+ },
+ {
+  "q": "How is the center runway marked when three runways are parallel?",
+  "a": "With a C, as in 29C",
+  "w": [
+   "With an M, as in 29M",
+   "With a 2, as in 292",
+   "With a T, as in 29T"
+  ],
+  "e": "If three runways are in parallel, the center would be designated C.",
+  "ch": 2
+ },
+ {
+  "q": "What do nonprecision instrument runways provide to a pilot?",
+  "a": "Lateral alignment markings but no vertical or glide angle markings",
+  "w": [
+   "Both lateral and vertical markings",
+   "Only an Instrument Landing System glide slope",
+   "Only distance remaining signs"
+  ],
+  "e": "Nonprecision runways only provide lateral markings, so the pilot relies on instruments for vertical and glide angle information.",
+  "ch": 2
+ },
+ {
+  "q": "What does the Instrument Landing System (ILS) glide slope instrument guide a pilot to?",
+  "a": "A precision runway",
+  "w": [
+   "A grass field",
+   "A nonprecision runway",
+   "A water airport"
+  ],
+  "e": "The pilot uses an ILS glide slope instrument in the cockpit for guidance to a precision runway.",
+  "ch": 2
+ },
+ {
+  "q": "What color scheme do Mandatory airport signs use?",
+  "a": "A red background with white numbers or letters",
+  "w": [
+   "A black background with yellow inscription",
+   "A yellow background with black lettering",
+   "A black background with a white number"
+  ],
+  "e": "Mandatory signs have a red background with white letters and denote an entrance to a runway, critical area, or prohibited area.",
+  "ch": 2
+ },
+ {
+  "q": "Which airport signs are black with yellow inscription and usually a yellow border, without arrows?",
+  "a": "Location signs",
+  "w": [
+   "Direction signs",
+   "Destination signs",
+   "Information signs"
+  ],
+  "e": "Location signs are black with yellow inscription and identify a taxiway or runway location.",
+  "ch": 2
+ },
+ {
+  "q": "Which airport signs give information such as noise abatement procedures and applicable radio frequencies?",
+  "a": "Information signs",
+  "w": [
+   "Mandatory signs",
+   "Runway distance remaining signs",
+   "Location signs"
+  ],
+  "e": "Information signs are yellow with black lettering and give information such as noise abatement procedures and radio frequencies.",
+  "ch": 2
+ },
+ {
+  "q": "At selected uncontrolled airports, how can pilots in flight control the intensity of runway edge lights?",
+  "a": "By clicking the microphone on a specified radio frequency",
+  "w": [
+   "By calling the Flight Service Station tower",
+   "By flashing the landing lights",
+   "By dropping a timer switch"
+  ],
+  "e": "This procedure, done by clicking the microphone on a specified frequency, is called pilot controlled lighting.",
+  "ch": 2
+ },
+ {
+  "q": "What color are runway edge lights on the last half of an instrument runway, or the last 2,000 feet, whichever is less?",
+  "a": "Amber",
+  "w": [
+   "Green",
+   "Red",
+   "Blue"
+  ],
+  "e": "On instrument runways, amber lights are used on the last half of the runway or the last 2,000 feet, whichever is less.",
+  "ch": 2
+ },
+ {
+  "q": "What color are threshold lights, and what do they show?",
+  "a": "Green, the beginning of the runway",
+  "w": [
+   "Red, the beginning of the runway",
+   "Green, the end of the runway",
+   "White, the center of the runway"
+  ],
+  "e": "Threshold lights are green and show the beginning of the runway.",
+  "ch": 2
+ },
+ {
+  "q": "What are Runway End Identifier Lights (REIL)?",
+  "a": "High intensity white strobe lights on each side of the runway end",
+  "w": [
+   "Red lights marking the end of the runway",
+   "Green flush lights that turn off the runway",
+   "Blue omnidirectional lights along the edges"
+  ],
+  "e": "REIL are high intensity white strobe lights placed on each side of the runway.",
+  "ch": 2
+ },
+ {
+  "q": "What does a pilot see on a tri-color VASI when above the recommended glide path?",
+  "a": "Amber",
+  "w": [
+   "Red",
+   "Green",
+   "White"
+  ],
+  "e": "On the tri-color VASI amber is displayed above the glide path, red below, and green on the path.",
+  "ch": 2
+ },
+ {
+  "q": "On a PAPI, what do the four lights show when the pilot is on the recommended glide path?",
+  "a": "The left two white and the right two red",
+  "w": [
+   "All four white",
+   "All four red",
+   "The left two red and the right two white"
+  ],
+  "e": "On the recommended glide path the left two lights are white and the right two are red.",
+  "ch": 2
+ },
+ {
+  "q": "What color are taxiway lights normally?",
+  "a": "Blue",
+  "w": [
+   "White",
+   "Amber",
+   "Red"
+  ],
+  "e": "Blue lights are the norm for taxiways.",
+  "ch": 2
+ },
+ {
+  "q": "What does an airport beacon flashing alternating white and green indicate?",
+  "a": "A civilian airport",
+  "w": [
+   "A water airport",
+   "A military airport",
+   "A heliport"
+  ],
+  "e": "A civilian airport beacon flashes alternating colors of white and green.",
+  "ch": 2
+ },
+ {
+  "q": "What distinctive beacon display do military airports have?",
+  "a": "White-white-green",
+  "w": [
+   "White and yellow",
+   "Green, yellow, and white",
+   "Alternating white and green"
+  ],
+  "e": "Military airports have a distinctive white-white-green display.",
+  "ch": 2
+ },
+ {
+  "q": "How does a wind sock show the wind?",
+  "a": "The wind enters the larger end, inflating it and aligning it with the wind",
+  "w": [
+   "It points a fixed arrow toward the runway",
+   "It flashes colors to show the direction",
+   "It only shows the wind after being set manually"
+  ],
+  "e": "The wind enters the larger end, inflates the sock, and rotates it to align with the wind.",
+  "ch": 2
+ },
+ {
+  "q": "What is the purpose of the phonetic alphabet used at airports?",
+  "a": "To make all oral communication clear",
+  "w": [
+   "To label runways with letters",
+   "To code the beacon colors",
+   "To name taxiway signs"
+  ],
+  "e": "A unique alphabet vocabulary is used so that all oral communication at the airport is clear.",
+  "ch": 2
+ },
+ {
+  "q": "What is the scale of a sectional chart?",
+  "a": "1:500,000, or approximately 8 statute miles to one inch",
+  "w": [
+   "1:1,000,000, or approximately 16 statute miles to one inch",
+   "1:50,000, or approximately 1 statute mile to one inch",
+   "1:250,000, or approximately 4 statute miles to one inch"
+  ],
+  "e": "A sectional has a scale of 1:500,000, approximately 8 statute miles to one inch.",
+  "ch": 2
+ },
+ {
+  "q": "What is the scale of the World Aeronautical Chart (WAC)?",
+  "a": "1:1,000,000",
+  "w": [
+   "1:500,000",
+   "1:100,000",
+   "1:250,000"
+  ],
+  "e": "The WAC scale is 1:1,000,000 or approximately 16 statute miles per one inch.",
+  "ch": 2
+ },
+ {
+  "q": "Which projection is the most widely used for aeronautical charts?",
+  "a": "Lambert Conformal Conic Projection",
+  "w": [
+   "Mercator Projection",
+   "Terminal Area Projection",
+   "Relief Projection"
+  ],
+  "e": "The most widely used projection in aeronautical charts is the Lambert Conformal Conic Projection.",
+  "ch": 2
+ },
+ {
+  "q": "How often are sectional charts revised within the 48 contiguous states?",
+  "a": "Every 6 months",
+  "w": [
+   "Every month",
+   "Every year",
+   "Every 5 years"
+  ],
+  "e": "The cartography is revised every 6 months, though a few outside the 48 contiguous states are revised annually.",
+  "ch": 2
+ },
+ {
+  "q": "What are lines of longitude called?",
+  "a": "Meridians",
+  "w": [
+   "Parallels",
+   "Ticks",
+   "Contours"
+  ],
+  "e": "Longitude lines are known as meridians; latitude lines are parallels.",
+  "ch": 2
+ },
+ {
+  "q": "What does a small blotch within the area of a large city on a sectional indicate?",
+  "a": "A Terminal Area Chart with additional airport information is available",
+  "w": [
+   "The city has a control tower",
+   "The maximum elevation of the sectional",
+   "A group obstruction"
+  ],
+  "e": "Blotches over cities such as Las Vegas or Chicago mean additional information is available for their large airports in Terminal Area Charts.",
+  "ch": 2
+ },
+ {
+  "q": "What does the gradient tint band on a sectional chart show?",
+  "a": "Relief, the elevation tints for each one thousand feet",
+  "w": [
+   "The scale of the chart",
+   "The airport lighting colors",
+   "The boundary of controlled airspace"
+  ],
+  "e": "The band shows gradient tints assigned to each one thousand feet of elevation, called relief.",
+  "ch": 2
+ },
+ {
+  "q": "On a sectional, what color indicates a controlled airport and what color an uncontrolled airport?",
+  "a": "Controlled airports are blue; uncontrolled airports are magenta",
+  "w": [
+   "Controlled airports are magenta; uncontrolled airports are blue",
+   "Both are shown in black",
+   "Controlled airports are green; uncontrolled airports are yellow"
+  ],
+  "e": "Uncontrolled airports are magenta and controlled airports are blue.",
+  "ch": 2
+ },
+ {
+  "q": "In the Cherokee airport data, what does the \"38\" mean?",
+  "a": "The longest runway is 3800 feet long",
+  "w": [
+   "The elevation is 38 feet",
+   "The UNICOM frequency is 38",
+   "The airport has 38 hangars"
+  ],
+  "e": "The 38 is the length of the longest runway in hundreds of feet.",
+  "ch": 2
+ },
+ {
+  "q": "What is UNICOM, as shown in the airport data on a sectional?",
+  "a": "An aeronautical advisory station, not a control tower",
+  "w": [
+   "A rotating airport beacon",
+   "A tower-controlled frequency",
+   "A location identifier"
+  ],
+  "e": "UNICOM is an aeronautical advisory station that advises on wind direction, services and traffic pattern directions, not a control tower.",
+  "ch": 2
+ },
+ {
+  "q": "What do ticks around a basic airport symbol indicate?",
+  "a": "Fuel is available and the field is tended during normal working hours",
+  "w": [
+   "The airport has a rotating beacon",
+   "The airport has a hard-surfaced runway",
+   "The airport is uncontrolled"
+  ],
+  "e": "Ticks around the basic airport symbol indicate services: fuel available and field tended during normal working hours.",
+  "ch": 2
+ },
+ {
+  "q": "What percentage of the atmosphere's gases is nitrogen?",
+  "a": "78 percent",
+  "w": [
+   "21 percent",
+   "1 percent",
+   "50 percent"
+  ],
+  "e": "Nitrogen accounts for 78 percent of the gases in any given volume of air.",
+  "ch": 3
+ },
+ {
+  "q": "Which gas makes up 21 percent of the atmosphere?",
+  "a": "Oxygen",
+  "w": [
+   "Nitrogen",
+   "Argon",
+   "Carbon dioxide"
+  ],
+  "e": "Oxygen makes up 21 percent of the atmosphere's gases.",
+  "ch": 3
+ },
+ {
+  "q": "What is the standard lapse rate for temperature in the troposphere?",
+  "a": "About 3.5°F (2°C) per 1,000 feet of altitude gain",
+  "w": [
+   "About 1°F per 1,000 feet of altitude gain",
+   "About 10°F (5°C) per 1,000 feet of altitude gain",
+   "About 3.5°F per 10,000 feet of altitude gain"
+  ],
+  "e": "Temperatures in the troposphere decrease about 3.5°F or 2°C for every 1,000 feet gained, called the standard lapse rate.",
+  "ch": 3
+ },
+ {
+  "q": "Which layer of the atmosphere contains most of the Earth's weather?",
+  "a": "Troposphere",
+  "w": [
+   "Stratosphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "e": "The troposphere holds most of the atmosphere and the vast majority of weather, clouds, and storms.",
+  "ch": 3
+ },
+ {
+  "q": "What is the tropopause?",
+  "a": "The boundary between the troposphere and the stratosphere",
+  "w": [
+   "The boundary between the stratosphere and the mesosphere",
+   "The region where ozone is created",
+   "The top layer of the atmosphere"
+  ],
+  "e": "The tropopause is the dividing area between the troposphere and the stratosphere.",
+  "ch": 3
+ },
+ {
+  "q": "How does temperature change with altitude in the stratosphere?",
+  "a": "It gets warmer, usually from about -76°F to about -40°F",
+  "w": [
+   "It gets colder at a constant rate of 3.5°F per 1,000 feet",
+   "It stays exactly the same throughout the layer",
+   "It first rises and then falls to about -130°F"
+  ],
+  "e": "In the stratosphere the temperature actually gets warmer with altitude, usually moving from -76°F to about -40°F.",
+  "ch": 3
+ },
+ {
+  "q": "What important function does the ozonosphere perform?",
+  "a": "Shielding us from ultraviolet and infrared radiation",
+  "w": [
+   "Creating most of the Earth's weather",
+   "Reflecting radio waves back to the ground",
+   "Holding most of the atmosphere's water vapor"
+  ],
+  "e": "The ozonosphere shields us from ultraviolet and infrared radiation.",
+  "ch": 3
+ },
+ {
+  "q": "Why is the ionosphere named as it is?",
+  "a": "Atmospheric particles interacting with the Sun's radiation gain or lose electrons, forming ions",
+  "w": [
+   "It is the layer where ozone molecules pick up a third atom",
+   "It is the layer closest to the Earth's surface",
+   "It is the layer where the temperature is highest"
+  ],
+  "e": "Interactions between particles and the Sun's radiation cause a loss or gain of electrons, thus the word \"ion.\"",
+  "ch": 3
+ },
+ {
+  "q": "What method does the Sun use to heat the Earth?",
+  "a": "Radiation",
+  "w": [
+   "Conduction",
+   "Advection",
+   "Condensation"
+  ],
+  "e": "The Sun heats the Earth through a method known as radiation.",
+  "ch": 3
+ },
+ {
+  "q": "About how much of the Sun's radiation is absorbed by the Earth's surface?",
+  "a": "About 50 percent",
+  "w": [
+   "About 10 percent",
+   "About 75 percent",
+   "About 90 percent"
+  ],
+  "e": "About 50% of the Sun's radiation is absorbed by the Earth's surface; the rest is reflected and absorbed in the atmosphere and space.",
+  "ch": 3
+ },
+ {
+  "q": "Why do airplane engines work more efficiently in dense, colder weather?",
+  "a": "Warm air has fewer molecules spaced farther apart, so it is thinner",
+  "w": [
+   "Cold air contains more water vapor than warm air",
+   "Warm air rises faster than cold air does",
+   "Cold air has fewer molecules than warm air"
+  ],
+  "e": "Warm air molecules are spaced farther apart, making the air less dense or thinner.",
+  "ch": 3
+ },
+ {
+  "q": "What causes the Earth's seasonal changes?",
+  "a": "The Earth's rotational tilt combined with its revolution around the Sun",
+  "w": [
+   "The Earth's distance from the Sun changing each day",
+   "The Earth's rotation alone",
+   "The movement of the jet stream"
+  ],
+  "e": "The rotational tilt causes days to vary in length, and rotation plus revolution causes the seasonal changes.",
+  "ch": 3
+ },
+ {
+  "q": "What is the summer solstice?",
+  "a": "The longest day of the year, when the Sun is at its northernmost point from the equator",
+  "w": [
+   "The day the Sun's direct rays strike the equator",
+   "The shortest day, when the Sun is farthest south of the equator",
+   "The day the Northern Hemisphere is tilted away from the Sun"
+  ],
+  "e": "The summer solstice, usually June 21st or 22nd, is the longest day when the Sun is at its northernmost point.",
+  "ch": 3
+ },
+ {
+  "q": "What does the Coriolis Force do to a freely moving object in the Northern Hemisphere?",
+  "a": "Deflects it to the right of its intended path",
+  "w": [
+   "Deflects it to the left of its intended path",
+   "Pushes it straight toward the equator",
+   "Slows it until it stops"
+  ],
+  "e": "Winds associated with the Earth's rotation cause objects moving freely in the Northern Hemisphere to be deflected to the right.",
+  "ch": 3
+ },
+ {
+  "q": "What is the doldrums?",
+  "a": "A global area of calm winds near the equator where trade winds meet",
+  "w": [
+   "A warm steady wind blowing toward the equator",
+   "A strong wind that develops at 30,000-35,000 feet",
+   "Global winds that flow from the poles to the west"
+  ],
+  "e": "Converging trade winds produce general upward winds, so there are no steady surface winds, an area of calm called the doldrums.",
+  "ch": 3
+ },
+ {
+  "q": "Which global winds are responsible for many weather movements across the US and Canada?",
+  "a": "Prevailing westerlies",
+  "w": [
+   "Trade winds",
+   "Polar easterlies",
+   "Doldrums"
+  ],
+  "e": "Prevailing westerlies in the Northern Hemisphere are responsible for many of the weather movements across the US and Canada.",
+  "ch": 3
+ },
+ {
+  "q": "At what altitude does the jet stream usually cross the US?",
+  "a": "30,000-35,000 feet",
+  "w": [
+   "10,000-15,000 feet",
+   "20,000-25,000 feet",
+   "50,000-55,000 feet"
+  ],
+  "e": "The jet stream usually crosses the US at 30,000-35,000 feet, generally moving west to east.",
+  "ch": 3
+ },
+ {
+  "q": "Why can an airplane flying east save time and fuel?",
+  "a": "It can ride the jet stream, which moves from west to east",
+  "w": [
+   "It is helped by the Coriolis Force pushing east",
+   "It avoids the doldrums near the equator",
+   "It flies lower where the winds are stronger"
+  ],
+  "e": "Since the jet stream moves west to east, a plane flying east can save time and fuel by riding it.",
+  "ch": 3
+ },
+ {
+  "q": "How is wind direction defined?",
+  "a": "The direction from which the wind is blowing",
+  "w": [
+   "The direction toward which the wind is blowing",
+   "The direction of the nearest low pressure area",
+   "The direction of the Earth's rotation"
+  ],
+  "e": "Wind direction is the direction from which the wind is blowing, so a wind from the west is a west wind.",
+  "ch": 3
+ },
+ {
+  "q": "One knot equals one nautical mile per hour, which is how many feet?",
+  "a": "6,076 feet",
+  "w": [
+   "5,280 feet",
+   "5,808 feet",
+   "6,760 feet"
+  ],
+  "e": "One knot equals one nautical mile per hour, which is 6,076 feet.",
+  "ch": 3
+ },
+ {
+  "q": "What is the Beaufort Scale used for?",
+  "a": "Estimating wind speed on land or sea",
+  "w": [
+   "Measuring atmospheric pressure",
+   "Calculating wind chill",
+   "Rating tornado damage"
+  ],
+  "e": "The Beaufort Scale is a tool for estimating wind speed on land or sea.",
+  "ch": 3
+ },
+ {
+  "q": "On the Beaufort Scale, a wind speed of 73 mph or higher is called what?",
+  "a": "Hurricane force",
+  "w": [
+   "Storm",
+   "Whole gale",
+   "Strong gale"
+  ],
+  "e": "Beaufort number 12 is 73 mph or higher, called hurricane force.",
+  "ch": 3
+ },
+ {
+  "q": "Why does wind make the air feel colder than the actual temperature?",
+  "a": "Moving air blows away the warm air next to the body, carrying heat away faster",
+  "w": [
+   "Wind lowers the actual temperature of the air",
+   "Wind makes the body produce less heat",
+   "Wind removes moisture from the air"
+  ],
+  "e": "The faster the wind blows, the faster the warm air next to the body is carried away, so you feel colder.",
+  "ch": 3
+ },
+ {
+  "q": "Why do airplanes take off into the wind?",
+  "a": "The wind gives the plane more lift, so it leaves the ground faster",
+  "w": [
+   "Wind lowers the weight of the plane",
+   "Wind makes the engines burn less fuel on the ground",
+   "Wind keeps crosswinds from affecting the runway"
+  ],
+  "e": "Taking off into the wind gives the plane more lift, which lets it leave the ground faster.",
+  "ch": 3
+ },
+ {
+  "q": "What is a tailwind?",
+  "a": "A wind blowing from behind the plane",
+  "w": [
+   "A wind blowing toward the side of the plane",
+   "A wind blowing directly against the plane's nose",
+   "A wind blowing straight down onto the plane"
+  ],
+  "e": "A tailwind blows from behind the plane and can increase air speed without using more fuel.",
+  "ch": 3
+ },
+ {
+  "q": "What is a microburst?",
+  "a": "A downdraft or downburst associated with unstable air, cumulus clouds, and thunderstorms",
+  "w": [
+   "A sudden shift in crosswind direction on the runway",
+   "A rapid drop in air pressure inside a hurricane",
+   "A narrow band of very fast winds in the upper troposphere"
+  ],
+  "e": "A microburst is defined as a downdraft or downburst associated with unstable air, cumulus clouds, and thunderstorms.",
+  "ch": 3
+ },
+ {
+  "q": "What are the downdraft speeds of a microburst that reaches the surface?",
+  "a": "100-150 mph",
+  "w": [
+   "10-30 mph",
+   "40-60 mph",
+   "200-300 mph"
+  ],
+  "e": "A microburst that reaches the surface spreads out horizontally with downdraft speeds of 100-150 mph.",
+  "ch": 3
+ },
+ {
+  "q": "What is conduction?",
+  "a": "Heating by direct contact",
+  "w": [
+   "Heat transfer by vertical motion",
+   "The lateral transfer of heat",
+   "Heat energy from the Sun"
+  ],
+  "e": "When a heated molecule contacts another molecule, which absorbs some of the heat, it is called conduction.",
+  "ch": 3
+ },
+ {
+  "q": "What is advection?",
+  "a": "The lateral transfer of heat",
+  "w": [
+   "Heat transfer by vertical motion",
+   "Heating by direct contact",
+   "Heat energy from the Sun"
+  ],
+  "e": "When wind brings parcels of air into contact, the lateral transfer of heat is called advection.",
+  "ch": 3
+ },
+ {
+  "q": "Which temperature scale is used for scientific purposes?",
+  "a": "Kelvin",
+  "w": [
+   "Fahrenheit",
+   "Celsius",
+   "Beaufort"
+  ],
+  "e": "Kelvin is used for scientific purposes.",
+  "ch": 3
+ },
+ {
+  "q": "What are the freezing and boiling points of water on the Celsius scale?",
+  "a": "0° and 100°",
+  "w": [
+   "32° and 212°",
+   "273° and 373°",
+   "0° and 212°"
+  ],
+  "e": "Celsius freezing point is 0° and boiling point is 100°.",
+  "ch": 3
+ },
+ {
+  "q": "In hypothermia, the body temperature drops below what value?",
+  "a": "95°",
+  "w": [
+   "85°",
+   "98°",
+   "90°"
+  ],
+  "e": "In hypothermia the body temperature drops below 95° and a person can become unconscious and even die.",
+  "ch": 3
+ },
+ {
+  "q": "Which instrument gives a permanent record of pressure readings at weather stations?",
+  "a": "Aneroid barograph",
+  "w": [
+   "Aneroid barometer",
+   "Mercury barometer",
+   "Beaufort scale"
+  ],
+  "e": "An aneroid barograph is found in weather stations because it gives a permanent record of pressure readings.",
+  "ch": 3
+ },
+ {
+  "q": "Which barometer is more stable and reliable but not as quick, and is mainly used by scientists and meteorologists?",
+  "a": "Mercury barometer",
+  "w": [
+   "Aneroid barometer",
+   "Aneroid barograph",
+   "Wind chill index"
+  ],
+  "e": "A mercury barometer is not as quick but is more stable and reliable.",
+  "ch": 3
+ },
+ {
+  "q": "What is saturation?",
+  "a": "The condition of air holding as much water vapor as it can at the air temperature at that time",
+  "w": [
+   "The conversion of water vapor to liquid",
+   "The amount of water vapor in the air",
+   "Tiny droplets of liquid water at the surface"
+  ],
+  "e": "Saturation is the air holding as much water vapor as it can at the air temperature at that time.",
+  "ch": 3
+ },
+ {
+  "q": "What is the dew point?",
+  "a": "The temperature at which the air becomes saturated with water vapor",
+  "w": [
+   "The temperature at which water boils",
+   "The amount of water vapor in the air as a percentage",
+   "The temperature at which fog always forms"
+  ],
+  "e": "The temperature at which the air becomes saturated is called the dew point.",
+  "ch": 3
+ },
+ {
+  "q": "What happens when the temperature falls below the dew point?",
+  "a": "Condensation occurs",
+  "w": [
+   "Evaporation increases",
+   "The relative humidity drops to zero",
+   "The air becomes unstable"
+  ],
+  "e": "If the temperature decreases below its dew point, condensation occurs.",
+  "ch": 3
+ },
+ {
+  "q": "What does relative humidity compare?",
+  "a": "The amount of water vapor in the air to its total capacity at a given temperature",
+  "w": [
+   "The amount of water vapor at sea level to that at altitude",
+   "The dew point to the air temperature",
+   "The amount of rain to the amount of fog"
+  ],
+  "e": "Relative humidity is the amount of humidity in the air compared to its total water vapor capacity at a given temperature, expressed as a percentage.",
+  "ch": 3
+ },
+ {
+  "q": "What is fog?",
+  "a": "A cloud very near or touching the ground, made of tiny liquid water droplets",
+  "w": [
+   "A cloud made only of ice crystals high in the sky",
+   "Water vapor that has not yet condensed",
+   "Rain that falls and stays in liquid form"
+  ],
+  "e": "Fog is composed of tiny droplets of liquid water at or near the surface; it is actually a cloud very near or touching the ground.",
+  "ch": 3
+ },
+ {
+  "q": "Fog generally forms when the temperature and dew point are within how many degrees of each other and winds are how light?",
+  "a": "Five degrees; five knots or less",
+  "w": [
+   "Ten degrees; ten knots or less",
+   "Five degrees; fifteen knots or less",
+   "Twenty degrees; five knots or less"
+  ],
+  "e": "Fog generally forms when temperature and dew point are within five degrees and winds are five knots or less.",
+  "ch": 3
+ },
+ {
+  "q": "What is freezing rain?",
+  "a": "Precipitation that falls as liquid but freezes upon contact with surfaces",
+  "w": [
+   "Rain that turns to snow before reaching the ground",
+   "Ice crystals that fall from high clouds",
+   "Small balls of ice produced by thunderstorms"
+  ],
+  "e": "Precipitation that freezes upon contact with surfaces such as the ground, a highway, or cars is called freezing rain.",
+  "ch": 3
+ },
+ {
+  "q": "How can ice in an airplane's carburetor affect the engine?",
+  "a": "It reduces or stops fuel flow to the engine",
+  "w": [
+   "It increases the fuel flow to the engine",
+   "It blocks the airflow over the wings",
+   "It causes the propeller to spin faster"
+  ],
+  "e": "Ice can form in the carburetor, reducing or stopping fuel flow to the engine.",
+  "ch": 3
+ },
+ {
+  "q": "What does engine manufacturers' recommended carburetor heat do?",
+  "a": "Helps solve the carburetor ice problem",
+  "w": [
+   "Prevents ice from forming on runways",
+   "Increases the engine's fuel supply",
+   "Clears fog from the windshield"
+  ],
+  "e": "Engine manufacturers recommend that carburetor heat be applied to help solve the ice problem.",
+  "ch": 3
+ },
+ {
+  "q": "What is the water cycle?",
+  "a": "The continuous movement of water between the Earth and its atmosphere",
+  "w": [
+   "The process of converting water vapor to liquid",
+   "The heat transfer caused by rising water",
+   "The temperature at which water becomes saturated"
+  ],
+  "e": "The water cycle is the continuous movement of water between the Earth and its atmosphere.",
+  "ch": 3
+ },
+ {
+  "q": "Which are the three basic cloud forms?",
+  "a": "Cumulus, stratus, and cirrus",
+  "w": [
+   "Cumulus, nimbus, and alto",
+   "Stratus, cirrus, and mammatus",
+   "Cirrus, lenticular, and nimbostratus"
+  ],
+  "e": "There are three basic cloud forms: cumulus, stratus, and cirrus.",
+  "ch": 3
+ },
+ {
+  "q": "Why are cirrus clouds composed of ice crystals?",
+  "a": "They are very high in the sky",
+  "w": [
+   "They form only in winter",
+   "They are produced by cold fronts",
+   "They form near the ground"
+  ],
+  "e": "Because of their great height, cirrus clouds are composed of ice crystals.",
+  "ch": 3
+ },
+ {
+  "q": "What does the cloud root \"nimbo-\" mean?",
+  "a": "Rain, precipitation",
+  "w": [
+   "Heap",
+   "Layer",
+   "Mid"
+  ],
+  "e": "Nimbo- means rain or precipitation in the cloud classification system.",
+  "ch": 3
+ },
+ {
+  "q": "Which cloud produces thunder and lightning?",
+  "a": "Cumulonimbus",
+  "w": [
+   "Nimbostratus",
+   "Altostratus",
+   "Cirrostratus"
+  ],
+  "e": "Thunder and lightning come only from cumulonimbus clouds.",
+  "ch": 3
+ },
+ {
+  "q": "What do mammatus formations at the base of a cumulonimbus cloud indicate?",
+  "a": "The degree of instability in the area",
+  "w": [
+   "That the storm is dissipating",
+   "That fair weather is approaching",
+   "That a warm front is arriving"
+  ],
+  "e": "Mammatus formations, which look like bulges or pouches, indicate the degree of instability in the area.",
+  "ch": 3
+ },
+ {
+  "q": "Cumulus clouds are formed by what process, which also causes turbulence?",
+  "a": "Convection, or warm air rising",
+  "w": [
+   "Advection, or lateral heat transfer",
+   "Conduction, or direct contact",
+   "Radiation from the Sun"
+  ],
+  "e": "Cumulus clouds are formed by convection, warm air rising, which comes in contact with cooler air causing turbulence.",
+  "ch": 3
+ },
+ {
+  "q": "High-level clouds occur above about what altitude?",
+  "a": "20,000 feet",
+  "w": [
+   "6,500 feet",
+   "10,000 feet",
+   "35,000 feet"
+  ],
+  "e": "High-level clouds occur above about 20,000 feet and are given the prefix \"cirro.\"",
+  "ch": 3
+ },
+ {
+  "q": "Between which altitudes do the bases of mid-level \"alto\" clouds appear?",
+  "a": "6,500 and 20,000 feet",
+  "w": [
+   "2,000 and 6,500 feet",
+   "20,000 and 40,000 feet",
+   "1,000 and 10,000 feet"
+  ],
+  "e": "The bases of mid-level clouds appear between 6,500 and 20,000 feet.",
+  "ch": 3
+ },
+ {
+  "q": "Why do sailplane pilots seek out lenticular clouds while power pilots avoid them?",
+  "a": "The standing waves give gliders smooth lift, but the rotor systems cause turbulence",
+  "w": [
+   "The clouds mark calm air that is safe for any aircraft",
+   "The clouds produce ice that helps gliders climb",
+   "The clouds signal tailwinds for long trips"
+  ],
+  "e": "Standing waves involve large vertical air movements that lift gliders, but accompanying rotor systems cause turbulence that power pilots avoid.",
+  "ch": 3
+ },
+ {
+  "q": "What is an air mass?",
+  "a": "A huge body of air with the same temperature and moisture characteristics",
+  "w": [
+   "A boundary between two air masses",
+   "A tropical cyclone of low pressure",
+   "A whirling funnel of very low pressure air"
+  ],
+  "e": "An air mass is a huge body of air, usually 1,000 miles or more across, with the same temperature and moisture characteristics.",
+  "ch": 3
+ },
+ {
+  "q": "Which locations are the best source regions for air masses?",
+  "a": "Tropical and polar locations",
+  "w": [
+   "Land next to water",
+   "Mountain ranges",
+   "Coastal cities"
+  ],
+  "e": "Tropical and polar locations are the best source regions; land next to water is not a good one.",
+  "ch": 3
+ },
+ {
+  "q": "In an air mass code such as mT, what does the lowercase letter m stand for?",
+  "a": "Maritime, meaning high moisture and wet",
+  "w": [
+   "Moderate, meaning mild temperature",
+   "Mountain, meaning high elevation",
+   "Monsoon, meaning seasonal rain"
+  ],
+  "e": "The lowercase letter is either m (maritime, water, wet) or c (continental, land, dry).",
+  "ch": 3
+ },
+ {
+  "q": "What is a front?",
+  "a": "A boundary between two air masses",
+  "w": [
+   "A huge body of air with the same moisture",
+   "A whirling funnel of air",
+   "The center of a hurricane"
+  ],
+  "e": "A front is a boundary between two air masses.",
+  "ch": 3
+ },
+ {
+  "q": "What happens when a cold front moves into an area of warmer air?",
+  "a": "The heavier colder air pushes the warmer air up and out of the way",
+  "w": [
+   "The warm air slides over the cold air",
+   "Neither air mass moves, creating a standoff",
+   "The cold air rises above the warm air"
+  ],
+  "e": "At a cold front, the heavier, colder air pushes the warmer air up and out of the way.",
+  "ch": 3
+ },
+ {
+  "q": "What is a stationary front?",
+  "a": "A boundary where neither air mass advances, creating a standoff",
+  "w": [
+   "A front where cold air overtakes warm air rapidly",
+   "A front involving three differing air masses",
+   "A front where warm air slides over cold air"
+  ],
+  "e": "When the difference between air masses is not enough to force movement, neither advances and it is a stationary front.",
+  "ch": 3
+ },
+ {
+  "q": "How many differing air masses are involved in an occluded front?",
+  "a": "Three",
+  "w": [
+   "Two",
+   "Four",
+   "Five"
+  ],
+  "e": "Occluded fronts involve three differing air masses.",
+  "ch": 3
+ },
+ {
+  "q": "What are the three stages of a thunderstorm, in order?",
+  "a": "Building, mature, dissipating",
+  "w": [
+   "Mature, building, dissipating",
+   "Dissipating, building, mature",
+   "Building, dissipating, mature"
+  ],
+  "e": "Thunderstorms have three stages: building, mature, and dissipating.",
+  "ch": 3
+ },
+ {
+  "q": "Which thunderstorm stage has downdrafts only?",
+  "a": "Dissipating stage",
+  "w": [
+   "Building stage",
+   "Mature stage",
+   "Updraft stage"
+  ],
+  "e": "The last stage has downdrafts only and is called the dissipating stage.",
+  "ch": 3
+ },
+ {
+  "q": "What is thunder?",
+  "a": "The sound sent out by rapidly expanding gases along the lightning's trail",
+  "w": [
+   "A flash of light from electrical discharges",
+   "The sound of hail striking the ground",
+   "The roar of updrafts in a cumulonimbus cloud"
+  ],
+  "e": "Thunder is the sound sent out by rapidly expanding gases along the lightning's trail.",
+  "ch": 3
+ },
+ {
+  "q": "To what temperature does lightning heat the air?",
+  "a": "60,000°F",
+  "w": [
+   "6,000°F",
+   "600°F",
+   "1,380°F"
+  ],
+  "e": "Lightning discharges millions of volts and heats the air to 60,000°F.",
+  "ch": 3
+ },
+ {
+  "q": "What should a person do if caught in a car during a thunderstorm?",
+  "a": "Stay in the car",
+  "w": [
+   "Get out and lie on the ground",
+   "Stand beside the car",
+   "Move to a nearby tree"
+  ],
+  "e": "The safety rules say that if you are in a car, stay there.",
+  "ch": 3
+ },
+ {
+  "q": "A tornado must do what to be called a tornado?",
+  "a": "Touch the ground",
+  "w": [
+   "Reach 100 knots in wind speed",
+   "Produce lightning",
+   "Last more than a week"
+  ],
+  "e": "A tornado must touch the ground to be called a tornado.",
+  "ch": 3
+ },
+ {
+  "q": "About how many tornadoes are reported in the US annually?",
+  "a": "About 700",
+  "w": [
+   "About 70",
+   "About 7,000",
+   "About 200"
+  ],
+  "e": "About 700 tornadoes are reported in the US annually.",
+  "ch": 3
+ },
+ {
+  "q": "What wind speeds make a tornado an F-3 on the Fujita Wind Damage Scale?",
+  "a": "158 to 206 mph",
+  "w": [
+   "73 to 112 mph",
+   "113 to 157 mph",
+   "207 to 260 mph"
+  ],
+  "e": "F-3 is 158 to 206 mph with severe damage.",
+  "ch": 3
+ },
+ {
+  "q": "What should you do if you are in open country and know a tornado is coming?",
+  "a": "Move at right angles (90°) away from it",
+  "w": [
+   "Run directly away from it in a straight line",
+   "Lie flat in the open field",
+   "Shelter under a single tree"
+  ],
+  "e": "If in open country, move at right angles (90°) away from it.",
+  "ch": 3
+ },
+ {
+  "q": "A tropical cyclone is called a hurricane when its winds go above what speed?",
+  "a": "74 mph",
+  "w": [
+   "39 mph",
+   "55 mph",
+   "111 mph"
+  ],
+  "e": "A tropical storm's winds must be between 39 and 74 mph; above 74 mph it is a hurricane.",
+  "ch": 3
+ },
+ {
+  "q": "What is the eye of a hurricane?",
+  "a": "The calm center of the storm with light winds and clear or nearly clear skies",
+  "w": [
+   "The area of strongest winds and heaviest rain",
+   "A funnel of air touching the ground",
+   "The outer edge of the storm surge"
+  ],
+  "e": "The eye is the center of the storm, consisting of calm or very light winds and clear skies or very few clouds.",
+  "ch": 3
+ },
+ {
+  "q": "What is the average width of a hurricane's eye?",
+  "a": "About 10-15 miles",
+  "w": [
+   "About 1-2 miles",
+   "About 50-60 miles",
+   "About 100-200 miles"
+  ],
+  "e": "The average eye of a hurricane is about 10-15 miles wide.",
+  "ch": 3
+ },
+ {
+  "q": "Which scale rates hurricanes in five categories using wind, pressure, and storm surge?",
+  "a": "Saffir-Simpson Hurricane Damage Potential Scale",
+  "w": [
+   "Fujita Wind Damage Scale",
+   "Beaufort Scale",
+   "Wind Chill Index"
+  ],
+  "e": "The five hurricane categories are on the Saffir-Simpson Hurricane Damage Potential Scale.",
+  "ch": 3
+ },
+ {
+  "q": "Which of the following is NOT one of the three stages that tropical cyclones pass through before becoming hurricanes?",
+  "a": "Tropical blizzard",
+  "w": [
+   "Tropical disturbance",
+   "Tropical depression",
+   "Tropical storm"
+  ],
+  "e": "The categories before a hurricane are tropical disturbance, tropical depression, and tropical storm.",
+  "ch": 3
+ },
+ {
+  "q": "Which Greek built a flying wooden pigeon propelled by escaping steam around 400 BC?",
+  "a": "Archytas",
+  "w": [
+   "Hero",
+   "Tsiolkovsky",
+   "Congreve"
+  ],
+  "e": "The history of rockets began around 400 BC when a Greek named Archytas built a flying wooden pigeon propelled by escaping steam.",
+  "ch": 4
+ },
+ {
+  "q": "How does a Hero Engine make its sphere rotate?",
+  "a": "Steam escaping from two L-shaped tubes on opposite sides creates thrust",
+  "w": [
+   "Burning gunpowder inside the sphere pushes it around",
+   "A wire pulls the sphere in a circle",
+   "Liquid oxygen sprays out of a single nozzle"
+  ],
+  "e": "Steam from a heated pot travels into the sphere and escapes through two L-shaped tubes on opposite sides, creating a thrust that rotates it.",
+  "ch": 4
+ },
+ {
+  "q": "What did the stick on an early Chinese rocket do?",
+  "a": "Acted as a guidance system keeping the rocket headed in one general direction",
+  "w": [
+   "Held the gunpowder inside the tube",
+   "Ignited the powder at the open end",
+   "Increased the range of the rocket by adding thrust"
+  ],
+  "e": "The stick acted as a guidance system that kept the rocket headed in one general direction as it flew.",
+  "ch": 4
+ },
+ {
+  "q": "In what year were early Chinese rockets used as arrows of flying fire in a war with the Mongols?",
+  "a": "1232",
+  "w": [
+   "1812",
+   "1898",
+   "1403"
+  ],
+  "e": "In 1232, with the Chinese and Mongols at war, early rockets were used as arrows of flying fire.",
+  "ch": 4
+ },
+ {
+  "q": "Who improved the accuracy of rockets by launching them through tubes, an idea that was the forerunner of the bazooka?",
+  "a": "Jean Froissart",
+  "w": [
+   "Roger Bacon",
+   "William Hale",
+   "William Congreve"
+  ],
+  "e": "In France, Jean Froissart achieved more accuracy by launching rockets through tubes.",
+  "ch": 4
+ },
+ {
+  "q": "How did Roger Bacon increase the range of rockets?",
+  "a": "By improving forms of gunpowder",
+  "w": [
+   "By adding fins to the rocket",
+   "By launching them through tubes",
+   "By making them spin in flight"
+  ],
+  "e": "In England, Roger Bacon improved forms of gunpowder, which increased the range of the rocket.",
+  "ch": 4
+ },
+ {
+  "q": "Whose work during the latter part of the 17th century laid the scientific foundations for modern rocketry?",
+  "a": "Sir Isaac Newton",
+  "w": [
+   "Robert Goddard",
+   "Hermann Oberth",
+   "Wernher von Braun"
+  ],
+  "e": "Newton laid the scientific foundations for modern rocketry when he developed his laws of motion.",
+  "ch": 4
+ },
+ {
+  "q": "Colonel William Congreve's rockets increased the range of rockets from 200 yards to how many yards?",
+  "a": "3,000 yards",
+  "w": [
+   "1,000 yards",
+   "5,000 yards",
+   "300 yards"
+  ],
+  "e": "His rockets increased the range from 200 to 3,000 yards.",
+  "ch": 4
+ },
+ {
+  "q": "Why were Congreve rockets successful in battle?",
+  "a": "Because of the sheer numbers that could be fired",
+  "w": [
+   "Because of their great accuracy",
+   "Because they used liquid propellants",
+   "Because they were launched through tubes"
+  ],
+  "e": "They were successful not because of accuracy but because of the sheer numbers that could be fired.",
+  "ch": 4
+ },
+ {
+  "q": "What is spin stabilization, the technique developed by William Hale?",
+  "a": "Exhaust gases strike small vanes at the bottom of the rocket, making it spin like a bullet",
+  "w": [
+   "Fins at the top of the rocket make it spin",
+   "A gyroscope spins to steer the rocket",
+   "A stick on the rocket keeps it spinning"
+  ],
+  "e": "Escaping exhaust gases struck small vanes at the bottom of the rocket, causing it to spin much as a bullet does in flight.",
+  "ch": 4
+ },
+ {
+  "q": "Who proposed space exploration by rocket in 1898 and is called the \"Father of Modern Astronautics\"?",
+  "a": "Konstantin Tsiolkovsky",
+  "w": [
+   "Robert Goddard",
+   "Sergei Korolev",
+   "Hermann Oberth"
+  ],
+  "e": "In 1898 the Russian schoolteacher Tsiolkovsky proposed space exploration by rocket and is called the Father of Modern Astronautics.",
+  "ch": 4
+ },
+ {
+  "q": "What did Tsiolkovsky state was the only limit on the speed and range of a rocket?",
+  "a": "The exhaust velocity of the escaping gases",
+  "w": [
+   "The weight of the airframe",
+   "The length of the launch tube",
+   "The number of stages used"
+  ],
+  "e": "Tsiolkovsky stated that only the exhaust velocity of escaping gases limited the speed and range of a rocket.",
+  "ch": 4
+ },
+ {
+  "q": "In 1926, Robert Goddard achieved the first successful flight of a rocket fueled by what?",
+  "a": "Liquid oxygen and gasoline",
+  "w": [
+   "Gunpowder and steam",
+   "Hydrogen peroxide and methane",
+   "Kerosene and liquid hydrogen"
+  ],
+  "e": "The 1926 liquid-propellant rocket was fueled by liquid oxygen and gasoline.",
+  "ch": 4
+ },
+ {
+  "q": "Who headed the US rocket program after World War II after directing the V-2 project?",
+  "a": "Wernher von Braun",
+  "w": [
+   "Sergei Korolev",
+   "Hermann Oberth",
+   "John Glenn"
+  ],
+  "e": "The V-2 was built under Wernher von Braun, who after the war headed up the US rocket program.",
+  "ch": 4
+ },
+ {
+  "q": "What did Sergei Korolev organize and lead in August 1957?",
+  "a": "The first successful Soviet intercontinental ballistic missile",
+  "w": [
+   "The launch of Explorer I",
+   "The first manned Moon landing",
+   "The V-2 rocket project"
+  ],
+  "e": "He led development of the first successful Soviet intercontinental ballistic missile in August 1957.",
+  "ch": 4
+ },
+ {
+  "q": "On what date did the Soviet Union launch Sputnik I, the first artificial satellite?",
+  "a": "October 4, 1957",
+  "w": [
+   "January 31, 1958",
+   "April 1961",
+   "October 1958"
+  ],
+  "e": "On October 4, 1957, the Soviet Union launched Sputnik I.",
+  "ch": 4
+ },
+ {
+  "q": "What did Explorer I, launched January 31, 1958, become the first spacecraft to recognize?",
+  "a": "The Van Allen radiation belt",
+  "w": [
+   "The Moon's surface",
+   "The Earth's atmosphere",
+   "The Soviet satellite Sputnik"
+  ],
+  "e": "Explorer I was the first spacecraft to recognize the Van Allen radiation belt around the Earth.",
+  "ch": 4
+ },
+ {
+  "q": "Which agency was created in October 1958 as the civilian agency for peaceful exploration of space?",
+  "a": "NASA",
+  "w": [
+   "The Department of Defense",
+   "The US Army",
+   "The Society for Space Travel"
+  ],
+  "e": "The US formally organized its space program by creating NASA as a civilian agency.",
+  "ch": 4
+ },
+ {
+  "q": "Who became the first American in space aboard Freedom 7?",
+  "a": "Alan Shepard",
+  "w": [
+   "John Glenn",
+   "Yuri Gagarin",
+   "Neil Armstrong"
+  ],
+  "e": "Alan Shepard, aboard Freedom 7, became the first American in space.",
+  "ch": 4
+ },
+ {
+  "q": "Why was Shepard's flight only 15 minutes long?",
+  "a": "The Redstone rocket was not powerful enough to place the capsule in orbit",
+  "w": [
+   "The Atlas rocket ran out of fuel",
+   "The capsule's parachute failed",
+   "The Titan II was too large"
+  ],
+  "e": "The Redstone rocket that propelled Shepard was not powerful enough to orbit the Mercury capsule.",
+  "ch": 4
+ },
+ {
+  "q": "Which launch vehicle carried John Glenn's Friendship 7 into orbit in February 1962?",
+  "a": "Atlas",
+  "w": [
+   "Redstone",
+   "Titan II",
+   "Saturn V"
+  ],
+  "e": "Glenn was launched by the more powerful Atlas rocket.",
+  "ch": 4
+ },
+ {
+  "q": "What did the Gemini missions demonstrate that paved the way for Apollo?",
+  "a": "Rendezvous and docking procedures",
+  "w": [
+   "Reusable boosters",
+   "Spin stabilization",
+   "Space station living"
+  ],
+  "e": "Gemini paved the way for Apollo by demonstrating rendezvous and docking procedures.",
+  "ch": 4
+ },
+ {
+  "q": "Which launch vehicle carried Apollo 11 to the Moon on July 20, 1969?",
+  "a": "Saturn V",
+  "w": [
+   "Saturn IB",
+   "Titan II",
+   "Atlas"
+  ],
+  "e": "Apollo 11 landed on the Moon powered by the Saturn V launch vehicle.",
+  "ch": 4
+ },
+ {
+  "q": "How long did the last and longest Skylab mission last?",
+  "a": "84 days",
+  "w": [
+   "15 days",
+   "4 hours 55 minutes",
+   "2 years"
+  ],
+  "e": "The last Skylab mission was the longest, lasting 84 days.",
+  "ch": 4
+ },
+ {
+  "q": "In its simplest form, what is a rocket?",
+  "a": "A chamber enclosing a gas under pressure with a small opening at one end",
+  "w": [
+   "A tube of liquid with a spinning fin",
+   "A sealed container that holds gas with no opening",
+   "A vehicle powered by air taken in from outside"
+  ],
+  "e": "A small opening lets the gas escape, providing thrust in the opposite direction.",
+  "ch": 4
+ },
+ {
+  "q": "What is the only significant difference between a balloon and a space rocket?",
+  "a": "The way the pressurized gas is produced",
+  "w": [
+   "The type of opening used",
+   "The direction of the thrust",
+   "The scientific laws that apply"
+  ],
+  "e": "With space rockets, burning propellants produce the gas.",
+  "ch": 4
+ },
+ {
+  "q": "How long has it been that rocket experimenters have had a scientific basis for understanding how rockets work?",
+  "a": "About the last 300 years",
+  "w": [
+   "About 2,000 years",
+   "About 50 years",
+   "About 700 years"
+  ],
+  "e": "Rockets have been around over 2,000 years, but only in the last 300 years has there been a scientific basis.",
+  "ch": 4
+ },
+ {
+  "q": "What is inertia?",
+  "a": "The tendency of an object at rest to stay at rest and an object in motion to stay in motion",
+  "w": [
+   "The rate of change in velocity with respect to time",
+   "The amount of push used to lift a rocket",
+   "The force that equals mass times acceleration"
+  ],
+  "e": "Inertia is the tendency of an object at rest to stay at rest and an object in motion to stay in motion.",
+  "ch": 4
+ },
+ {
+  "q": "Which law of motion says a body at rest remains at rest unless acted on by an outside, or unbalanced, force?",
+  "a": "Newton's First Law",
+  "w": [
+   "Newton's Second Law",
+   "Newton's Third Law",
+   "Newton's Fourth Law"
+  ],
+  "e": "The First Law states a body at rest remains at rest unless acted on by an outside force.",
+  "ch": 4
+ },
+ {
+  "q": "Why is a rocket sitting on the launch pad balanced?",
+  "a": "The pad pushes it up while gravity pulls it down",
+  "w": [
+   "Thrust equals its weight",
+   "The engines are balanced by the guidance system",
+   "Its mass equals its acceleration"
+  ],
+  "e": "The surface of the pad pushes the rocket up while gravity tries to pull it down.",
+  "ch": 4
+ },
+ {
+  "q": "What is thrust?",
+  "a": "The amount of push used to get a rocket traveling upwards",
+  "w": [
+   "The rate of change in velocity",
+   "The tendency to stay at rest",
+   "Whatever the rocket is carrying"
+  ],
+  "e": "Thrust is defined as the amount of push used to get the rocket traveling upwards.",
+  "ch": 4
+ },
+ {
+  "q": "According to the grocery cart example with no friction, how much force is needed to keep the cart moving at constant velocity?",
+  "a": "None",
+  "w": [
+   "75 pounds",
+   "100 pounds",
+   "A constant push equal to its weight"
+  ],
+  "e": "No force is needed to keep it moving at constant velocity if there is no friction.",
+  "ch": 4
+ },
+ {
+  "q": "What equation expresses Newton's Second Law of Motion?",
+  "a": "f = ma",
+  "w": [
+   "f = m/a",
+   "a = fm",
+   "m = fa"
+  ],
+  "e": "Force equals mass times acceleration.",
+  "ch": 4
+ },
+ {
+  "q": "According to Newton's Second Law, what happens to acceleration if the mass being accelerated by the same force increases?",
+  "a": "Acceleration decreases",
+  "w": [
+   "Acceleration increases",
+   "Acceleration stays the same",
+   "Acceleration becomes thrust"
+  ],
+  "e": "Since f = ma, if the mass increases, then the acceleration decreases.",
+  "ch": 4
+ },
+ {
+  "q": "What is acceleration?",
+  "a": "The rate of change in velocity with respect to time",
+  "w": [
+   "The tendency of an object to stay in motion",
+   "The amount of push used to launch a rocket",
+   "The product of mass and force"
+  ],
+  "e": "Acceleration is defined as the rate of change in velocity with respect to time.",
+  "ch": 4
+ },
+ {
+  "q": "In the cannon example applied to a rocket, what takes the place of the cannon ball?",
+  "a": "The mass of the gases ejected out of the rocket engine",
+  "w": [
+   "The mass of the payload",
+   "The mass of the airframe",
+   "The mass of the launch pad"
+  ],
+  "e": "Replace the mass of the cannon ball with the mass of the gases being ejected.",
+  "ch": 4
+ },
+ {
+  "q": "What is the action and the reaction for a rocket under Newton's Third Law?",
+  "a": "The action is expelling gas from the engine; the reaction is the rocket moving the opposite way",
+  "w": [
+   "The action is gravity pulling down; the reaction is the pad pushing up",
+   "The action is the rocket moving; the reaction is the gas escaping",
+   "The action is the guidance system steering; the reaction is the rocket tilting"
+  ],
+  "e": "The action is the expelling of gas out of the engine; the reaction is the movement of the rocket in the opposite direction.",
+  "ch": 4
+ },
+ {
+  "q": "For a rocket to lift off, the thrust from the engine must be greater than what?",
+  "a": "The weight of the rocket",
+  "w": [
+   "The mass of the gas",
+   "The speed of sound",
+   "The pressure in the airframe"
+  ],
+  "e": "The action, or thrust, must be greater than the weight of the rocket.",
+  "ch": 4
+ },
+ {
+  "q": "What are the four major systems of a modern rocket?",
+  "a": "Airframe, guidance, control, and propulsion",
+  "w": [
+   "Airframe, payload, control, and propellant",
+   "Guidance, thrust, propulsion, and fuel",
+   "Airframe, nozzle, guidance, and oxidizer"
+  ],
+  "e": "Modern rockets consist of four major systems: airframe, guidance, control, and propulsion.",
+  "ch": 4
+ },
+ {
+  "q": "What is a rocket's payload?",
+  "a": "Whatever the rocket is carrying",
+  "w": [
+   "Everything associated with propelling the rocket",
+   "The skin of the rocket",
+   "The computer that steers it"
+  ],
+  "e": "The payload is defined as whatever the rocket is carrying.",
+  "ch": 4
+ },
+ {
+  "q": "What is the primary objective in designing and building a rocket airframe?",
+  "a": "Build a structure that withstands all anticipated stresses with the least possible weight",
+  "w": [
+   "Make the airframe as thick as possible",
+   "Contain separate internal propellant tanks",
+   "Place the guidance computer in the walls"
+  ],
+  "e": "The goal is to withstand stresses while using the least possible weight.",
+  "ch": 4
+ },
+ {
+  "q": "What must be done to the empty Atlas rocket to keep it from collapsing?",
+  "a": "It must be pressurized",
+  "w": [
+   "It must be filled with oxidizer",
+   "It must be wrapped in a thicker skin",
+   "It must be cooled with liquid hydrogen"
+  ],
+  "e": "When the Atlas has no fuel aboard, it must be pressurized to keep it from collapsing.",
+  "ch": 4
+ },
+ {
+  "q": "Which rocket system is called the \"brain\" of the rocket?",
+  "a": "The guidance system",
+  "w": [
+   "The control system",
+   "The propulsion system",
+   "The airframe"
+  ],
+  "e": "The guidance system is the brain and gets the rocket and payload to its destination.",
+  "ch": 4
+ },
+ {
+  "q": "What does the control system do?",
+  "a": "Steers the rocket and keeps it stable",
+  "w": [
+   "Carries the propellant and oxidizer",
+   "Provides the shape of the rocket",
+   "Contains the computer programmed with the trajectory"
+  ],
+  "e": "The control system takes information from guidance and steers the rocket while keeping it stable.",
+  "ch": 4
+ },
+ {
+  "q": "Which is the most commonly used control system?",
+  "a": "Attitude-control rockets",
+  "w": [
+   "Vanes",
+   "Gimbaled nozzles",
+   "Movable fins"
+  ],
+  "e": "The most commonly used control system is the attitude-control rockets.",
+  "ch": 4
+ },
+ {
+  "q": "What is a gimbaled nozzle?",
+  "a": "A nozzle that sways while the exhaust passes through it",
+  "w": [
+   "A small fin placed inside the exhaust",
+   "A cluster of small engines mounted around the vehicle",
+   "A tube capped at one end"
+  ],
+  "e": "A gimbaled nozzle sways while exhaust passes through it, changing the direction.",
+  "ch": 4
+ },
+ {
+  "q": "Why must rockets carry an oxidizer?",
+  "a": "There is no oxygen in space",
+  "w": [
+   "Fuel cannot burn without liquid",
+   "The oxidizer makes the rocket lighter",
+   "The oxidizer steers the rocket"
+  ],
+  "e": "Rockets must carry oxygen with them because there is none in space.",
+  "ch": 4
+ },
+ {
+  "q": "What does a rocket's propellant include?",
+  "a": "Both the fuel and the oxidizer",
+  "w": [
+   "Only the fuel",
+   "Only the engine and its tanks",
+   "The fuel and the airframe"
+  ],
+  "e": "The propellant includes both the fuel and the oxidizer.",
+  "ch": 4
+ },
+ {
+  "q": "How does a liquid propellant compare with a solid propellant?",
+  "a": "It is heavier but easier to control",
+  "w": [
+   "It is lighter and simpler",
+   "It is carried in the combustion chamber",
+   "It is older by 700 years"
+  ],
+  "e": "The liquid propellant is heavier than a solid propellant, but easier to control.",
+  "ch": 4
+ },
+ {
+  "q": "For how long were solid rocket propellants used before liquid propellant was created?",
+  "a": "700 years",
+  "w": [
+   "300 years",
+   "2,000 years",
+   "50 years"
+  ],
+  "e": "Solid rocket propellants were used for 700 years before the liquid propellant was created.",
+  "ch": 4
+ },
+ {
+  "q": "What speed did the rocket-powered Blue Flame reach to set the land speed record on October 28, 1970?",
+  "a": "622.407 miles per hour",
+  "w": [
+   "763 miles per hour",
+   "1,050 miles per hour",
+   "218.5 miles per hour"
+  ],
+  "e": "The Blue Flame reached 622.407 miles per hour.",
+  "ch": 4
+ },
+ {
+  "q": "Which car, powered by two jet turbofan engines, officially broke the sound barrier on land on October 15, 1997?",
+  "a": "Thrust SSC",
+  "w": [
+   "Blue Flame",
+   "North American Eagle",
+   "Budweiser Rocket"
+  ],
+  "e": "On October 15, 1997, Andy Green piloted the Thrust SSC to 763 miles per hour.",
+  "ch": 4
+ },
+ {
+  "q": "Where did the Thrust SSC set its record?",
+  "a": "Black Rock Desert in Nevada",
+  "w": [
+   "Verneuk Pan in South Africa",
+   "Bonneville Salt Flats in Utah",
+   "Lake Eyre in Australia"
+  ],
+  "e": "The Thrust SSC broke the official record on the Black Rock Desert in Nevada.",
+  "ch": 4
+ },
+ {
+  "q": "What is the target speed of the BLOODHOUND SSC?",
+  "a": "1000 miles per hour",
+  "w": [
+   "763 miles per hour",
+   "622 miles per hour",
+   "500 miles per hour"
+  ],
+  "e": "BLOODHOUND SSC is a rocket-powered car that will break 1000 miles per hour on the ground.",
+  "ch": 4
+ },
+ {
+  "q": "Where was the ideal run site for BLOODHOUND SSC finally found?",
+  "a": "Hakskeen Pan in South Africa",
+  "w": [
+   "Verneuk Pan in South Africa",
+   "Lake Tuz in Turkey",
+   "Lake Gairdner in Australia"
+  ],
+  "e": "A detailed survey found the ideal location: Hakskeen Pan, Northern Cape province, South Africa.",
+  "ch": 4
+ },
+ {
+  "q": "Why was Verneuk Pan unsuitable for BLOODHOUND SSC?",
+  "a": "Its stone-littered surface was not practical to clear",
+  "w": [
+   "It was too short for the run",
+   "It was not flat",
+   "It was below sea level"
+  ],
+  "e": "A survey found it wasn't practical to clear the stone-littered surface.",
+  "ch": 4
+ },
+ {
+  "q": "What was the Ansari X-Prize created to encourage?",
+  "a": "Private space flight",
+  "w": [
+   "Government space exploration",
+   "Military rocket research",
+   "Moon landings"
+  ],
+  "e": "Dr. Peter H. Diamandis conceived the award to encourage private space flight.",
+  "ch": 4
+ },
+ {
+  "q": "What altitude did a vehicle have to reach to qualify for the X-Prize?",
+  "a": "100 km, or 62 miles",
+  "w": [
+   "50 km, or 31 miles",
+   "110 km, or 68 miles",
+   "347 km, or 215 miles"
+  ],
+  "e": "The vehicle had to fly to 100 km or 62 miles above the Earth and return safely.",
+  "ch": 4
+ },
+ {
+  "q": "What other requirements did the X-Prize impose besides the altitude?",
+  "a": "Repeat the flight within 2 weeks while carrying the weight of three adults",
+  "w": [
+   "Reach orbit once with a crew of two",
+   "Repeat the flight within 2 months carrying a single pilot",
+   "Carry a satellite into low orbit twice in one year"
+  ],
+  "e": "The same flight had to be repeated within 2 weeks, each time carrying the weight of three adult humans.",
+  "ch": 4
+ },
+ {
+  "q": "How large was the prize for the Ansari X-Prize?",
+  "a": "$10,000,000",
+  "w": [
+   "$1,300,000",
+   "$200,000",
+   "$10,000"
+  ],
+  "e": "The prize awarded was $10,000,000.",
+  "ch": 4
+ },
+ {
+  "q": "Which company's SpaceShipOne won the X-Prize?",
+  "a": "Scaled Composites",
+  "w": [
+   "Virgin Galactic",
+   "Intel",
+   "Lockheed Martin"
+  ],
+  "e": "On November 6, 2004, Scaled Composites was awarded the $10M prize.",
+  "ch": 4
+ },
+ {
+  "q": "Which pilot flew SpaceShipOne to an altitude of 347,442 feet on October 4 to win the prize?",
+  "a": "Brian Binnie",
+  "w": [
+   "Mike Melvill",
+   "Andy Green",
+   "Pete Siebold"
+  ],
+  "e": "Brian Binnie flew to 347,442 feet, or 69.2 miles, to win the prize.",
+  "ch": 4
+ },
+ {
+  "q": "What is the name of the \"mother ship\" that carries SpaceShipTwo aloft?",
+  "a": "White Knight Two",
+  "w": [
+   "Enterprise",
+   "Blue Flame",
+   "Mojave One"
+  ],
+  "e": "SpaceShipTwo is taken aloft by the mother ship White Knight Two.",
+  "ch": 4
+ },
+ {
+  "q": "How many crewmembers and passengers will SpaceShipTwo flights carry?",
+  "a": "Two crewmembers and six passengers",
+  "w": [
+   "One crewmember and ten passengers",
+   "Three crewmembers and three passengers",
+   "Two crewmembers and twelve passengers"
+  ],
+  "e": "Two crewmembers and six passengers will be taken aloft.",
+  "ch": 4
+ },
+ {
+  "q": "What altitude will SpaceShipTwo reach on its sub-orbital flight?",
+  "a": "110 kilometers, or 68 miles",
+  "w": [
+   "100 kilometers, or 62 miles",
+   "50,000 feet",
+   "347,442 feet"
+  ],
+  "e": "The flight will reach an altitude of 110 kilometers, or 68 miles, into the thermosphere.",
+  "ch": 4
+ },
+ {
+  "q": "What will SpaceShipTwo do during re-entry?",
+  "a": "Fold its wings upward and be gently slowed for a glide to landing",
+  "w": [
+   "Deploy parachutes and splash down in the ocean",
+   "Fire its hybrid rocket motor backward",
+   "Detach from the mother ship and orbit"
+  ],
+  "e": "During re-entry SpaceShipTwo will fold its wings upward and be gently slowed.",
+  "ch": 4
+ },
+ {
+  "q": "At what altitude is the beginning of space most widely accepted to be?",
+  "a": "62 miles (100 km)",
+  "w": [
+   "25 miles (40 km)",
+   "150 miles (241 km)",
+   "215 miles (346 km)"
+  ],
+  "e": "62 miles, or 100 kilometers, is the most widely accepted altitude where space begins.",
+  "ch": 5
+ },
+ {
+  "q": "Why is there no exact boundary between Earth's atmosphere and space?",
+  "a": "The atmosphere gradually thins as altitude increases",
+  "w": [
+   "The atmosphere ends abruptly at the Karman line",
+   "Gravity stops all at once above the clouds",
+   "The Moon's orbit marks a fixed edge"
+  ],
+  "e": "The Earth's atmosphere gradually thins with an increase in altitude, so there is no tangible boundary.",
+  "ch": 5
+ },
+ {
+  "q": "What would happen to an unprotected human's body in the near-zero pressure of space?",
+  "a": "Gases in body fluids would expand and unconsciousness would follow in under 15 seconds",
+  "w": [
+   "The body would instantly freeze solid",
+   "The lungs would fill with dust particles",
+   "The skin would shrink tightly around the bones"
+  ],
+  "e": "Without outside pressure, dissolved gases expand and oxygen deprivation to the brain causes unconsciousness in less than 15 seconds.",
+  "ch": 5
+ },
+ {
+  "q": "What is absolute zero written as in Kelvin?",
+  "a": "0 K",
+  "w": [
+   "2.725 K",
+   "173 K",
+   "273 K"
+  ],
+  "e": "Absolute zero is written as 0 K (-273° C or -459° F), the theoretical coldest temperature.",
+  "ch": 5
+ },
+ {
+  "q": "What is the approximate average temperature of space?",
+  "a": "2.725 K",
+  "w": [
+   "0 K",
+   "173 K",
+   "393 K"
+  ],
+  "e": "Cosmic microwave background radiation keeps space at about 2.725 K rather than absolute zero.",
+  "ch": 5
+ },
+ {
+  "q": "What keeps the temperature of space from being exactly absolute zero?",
+  "a": "Cosmic microwave background radiation",
+  "w": [
+   "Heat from the Van Allen belts",
+   "Friction from wandering gas molecules",
+   "The Moon's reflected sunlight"
+  ],
+  "e": "Cosmic microwave background radiation, a form of electromagnetic radiation filling the universe, keeps space near 2.725 K.",
+  "ch": 5
+ },
+ {
+  "q": "What is microgravity?",
+  "a": "Small or low gravity, a floating condition",
+  "w": [
+   "A complete absence of gravity",
+   "Gravity that is stronger than on Earth",
+   "Gravity that pulls only on metal objects"
+  ],
+  "e": "Floating in space occurs because gravity is much smaller than on Earth, and small gravity is called microgravity.",
+  "ch": 5
+ },
+ {
+  "q": "Why do astronauts orbiting the Earth feel weightless and float?",
+  "a": "They are constantly falling around the Earth in free fall",
+  "w": [
+   "There is no gravity at orbital altitude",
+   "They are beyond the pull of the Moon",
+   "The vacuum of space cancels their weight"
+  ],
+  "e": "Astronauts travel fast enough to keep falling around the Earth in a state of free fall.",
+  "ch": 5
+ },
+ {
+  "q": "How far from Earth would you have to travel to find gravity one-millionth of that at the surface?",
+  "a": "17 times farther away than the Moon",
+  "w": [
+   "Twice as far as the Moon",
+   "Just beyond the Van Allen belts",
+   "About 100 miles above the surface"
+  ],
+  "e": "Reaching one-millionth of Earth's surface gravity would require traveling 17 times farther away than the Moon.",
+  "ch": 5
+ },
+ {
+  "q": "At about what speed do orbiting astronauts travel around the Earth?",
+  "a": "About 17,500 miles per hour",
+  "w": [
+   "About 1,000 miles per hour",
+   "About 25,000 miles per second",
+   "About 3,418 miles per hour"
+  ],
+  "e": "They travel at about 17,500 miles per hour, fast enough to keep going around and around the Earth.",
+  "ch": 5
+ },
+ {
+  "q": "How long would a 5-meter drop take in a microgravity environment equal to one percent of Earth's gravitational pull?",
+  "a": "10 seconds",
+  "w": [
+   "1 second",
+   "100 seconds",
+   "17 minutes"
+  ],
+  "e": "The drop takes one second on Earth but 10 seconds at one percent of Earth's gravity.",
+  "ch": 5
+ },
+ {
+  "q": "What is cislunar space?",
+  "a": "The space between the Earth and the Moon",
+  "w": [
+   "The space between the Sun and the Earth",
+   "The region between one solar system and another",
+   "The space inside the orbit of the outermost planet"
+  ],
+  "e": "Cislunar space is the space between the Earth and the Moon.",
+  "ch": 5
+ },
+ {
+  "q": "What is the average distance between the Earth and its Moon?",
+  "a": "237,087 miles (381,555 km)",
+  "w": [
+   "93 million miles",
+   "62 miles (100 km)",
+   "1 million miles"
+  ],
+  "e": "The average distance between the Earth and its Moon is 237,087 miles.",
+  "ch": 5
+ },
+ {
+  "q": "Interplanetary space is measured from where to where?",
+  "a": "From the center of the Sun to the orbit of its outermost planet",
+  "w": [
+   "From Earth to the Moon",
+   "From the Sun to the nearest star",
+   "From the edge of the atmosphere to the Moon"
+  ],
+  "e": "Interplanetary space is measured from the center of the Sun to the orbit of its outermost planet.",
+  "ch": 5
+ },
+ {
+  "q": "What is interstellar space?",
+  "a": "The distance from one solar system to another",
+  "w": [
+   "The space between the Earth and the Moon",
+   "The region inside the Earth's magnetosphere",
+   "The area between a planet and its moons"
+  ],
+  "e": "Interstellar space is the distance from one solar system to another.",
+  "ch": 5
+ },
+ {
+  "q": "Which shape is NOT one of the three main shapes of galaxies?",
+  "a": "Square",
+  "w": [
+   "Elliptical",
+   "Spiral",
+   "Irregular"
+  ],
+  "e": "The three main galaxy shapes are elliptical, spiral, and irregular.",
+  "ch": 5
+ },
+ {
+  "q": "What type of galaxy is the Milky Way?",
+  "a": "Spiral",
+  "w": [
+   "Elliptical",
+   "Irregular",
+   "Oval"
+  ],
+  "e": "The Milky Way is a huge collection of stars arranged in a spiral shape.",
+  "ch": 5
+ },
+ {
+  "q": "About how wide is the Milky Way Galaxy?",
+  "a": "150,000 light years across",
+  "w": [
+   "6 trillion miles across",
+   "3,000 billion light years across",
+   "100,000 light years across"
+  ],
+  "e": "Our galaxy is about 150,000 light years across.",
+  "ch": 5
+ },
+ {
+  "q": "Who discovered the Van Allen Radiation Belts, and when?",
+  "a": "Dr. James Van Allen, in 1958",
+  "w": [
+   "NASA's Apollo crew, in 1969",
+   "Galileo, in 1610",
+   "Dr. James Van Allen, in 1996"
+  ],
+  "e": "The belts were first discovered by Dr. James Van Allen using one of the first satellites launched by NASA in 1958.",
+  "ch": 5
+ },
+ {
+  "q": "What is the Inner Van Allen Belt, which is a real hazard to astronauts, composed of?",
+  "a": "High-energy protons and electrons, located between 600 and 3,000 miles up",
+  "w": [
+   "Mostly electrons, located between 9,000 and 15,000 miles up",
+   "Dense clouds of gas, located between 600 and 3,000 miles up",
+   "Only neutrons, located between 9,000 and 15,000 miles up"
+  ],
+  "e": "The Inner Belt, between 600 and 3,000 miles, holds high-energy protons and electrons and is a hazard to astronauts.",
+  "ch": 5
+ },
+ {
+  "q": "Why is the Outer Van Allen Belt a hazard to communication satellites?",
+  "a": "Fast-moving particles can damage their sensitive circuits",
+  "w": [
+   "Its dense gas clouds block their antennas",
+   "It pulls satellites toward the Earth's poles",
+   "Its heat melts their metal skin"
+  ],
+  "e": "The outer belt's mostly electrons can damage the sensitive circuits of communication satellites.",
+  "ch": 5
+ },
+ {
+  "q": "What is space weather?",
+  "a": "The changing conditions in the flows of matter and energy in space",
+  "w": [
+   "Rain and wind in the upper atmosphere",
+   "The temperature of the vacuum between planets",
+   "The seasonal cycle of the Moon's orbit"
+  ],
+  "e": "Scientists use space weather to describe changing conditions in the flows of matter and energy in space.",
+  "ch": 5
+ },
+ {
+  "q": "About how long did the Apollo astronauts take to travel through the most intense regions of the Van Allen Belts?",
+  "a": "About 30 minutes",
+  "w": [
+   "About 30 seconds",
+   "About 3 days",
+   "About one week"
+  ],
+  "e": "The travel time through the belts was only about 30 minutes.",
+  "ch": 5
+ },
+ {
+  "q": "What does Earth's magnetosphere form when solar winds strike it?",
+  "a": "A bow shock wave",
+  "w": [
+   "A donut-shaped cloud",
+   "An ion layer",
+   "A radiation tail"
+  ],
+  "e": "Solar winds strike the magnetosphere with such force that it forms a bow shock wave that distorts it.",
+  "ch": 5
+ },
+ {
+  "q": "What are ions?",
+  "a": "Atoms that carry an electrical charge from losing or gaining electrons",
+  "w": [
+   "Atoms with no electrons",
+   "Fast-moving cosmic rays from stars",
+   "Molecules of oxygen found only in space"
+  ],
+  "e": "Ions are atoms with a positive or negative charge as a result of losing or gaining one or more electrons.",
+  "ch": 5
+ },
+ {
+  "q": "What is the ionosphere caused by?",
+  "a": "Powerful ultraviolet radiation from the Sun and ultra high frequency cosmic rays",
+  "w": [
+   "The pull of the Moon on the atmosphere",
+   "Heat rising from the ocean",
+   "The friction of meteors burning up"
+  ],
+  "e": "Radiation bombards atoms and molecules of gases and knocks electrons out of the atoms, creating the ionosphere.",
+  "ch": 5
+ },
+ {
+  "q": "How does a star produce its own light?",
+  "a": "Through nuclear reactions in its core",
+  "w": [
+   "By reflecting sunlight",
+   "By burning oxygen like a fire",
+   "By absorbing radiation from nebulae"
+  ],
+  "e": "A star produces its own light due to nuclear reactions in its core.",
+  "ch": 5
+ },
+ {
+  "q": "What is a light year?",
+  "a": "The distance light can travel in one Earth year",
+  "w": [
+   "The time it takes light to reach the Sun",
+   "A year measured on the nearest star",
+   "The distance between two planets"
+  ],
+  "e": "A light year is the distance light can travel in one Earth year.",
+  "ch": 5
+ },
+ {
+  "q": "How many light years equal one parsec?",
+  "a": "3.26 light years",
+  "w": [
+   "4.2 light years",
+   "10 light years",
+   "32.6 light years"
+  ],
+  "e": "One parsec is 3.26 light years, or 19.2 trillion miles.",
+  "ch": 5
+ },
+ {
+  "q": "On the magnitude scale, which star is brightest?",
+  "a": "The star with the lowest magnitude number",
+  "w": [
+   "The star with the highest magnitude number",
+   "The star with a magnitude of exactly zero",
+   "The star closest to the Milky Way's center"
+  ],
+  "e": "The lower the magnitude number, the brighter the star.",
+  "ch": 5
+ },
+ {
+  "q": "What is a star's absolute magnitude?",
+  "a": "Its brightness as viewed from 10 parsecs (32.6 light years)",
+  "w": [
+   "Its brightness as viewed from Earth",
+   "Its brightness when it is a red giant",
+   "Its brightness at its coolest point"
+  ],
+  "e": "Absolute magnitude is the star's brightness viewed from 10 parsecs regardless of its actual distance.",
+  "ch": 5
+ },
+ {
+  "q": "Why does the Sun have such a low apparent magnitude of -26.72?",
+  "a": "It is the closest star to Earth",
+  "w": [
+   "It is the coolest class of star",
+   "It is a low mass red dwarf",
+   "It is a very dim star in the Milky Way"
+  ],
+  "e": "The Sun appears so bright because it is the closest star to Earth.",
+  "ch": 5
+ },
+ {
+  "q": "What two properties does the Hertzsprung-Russell diagram plot stars by?",
+  "a": "Absolute magnitude and surface temperature",
+  "w": [
+   "Mass and age",
+   "Distance and color",
+   "Size and apparent magnitude"
+  ],
+  "e": "The H-R diagram plots stars according to their absolute magnitude and surface temperature.",
+  "ch": 5
+ },
+ {
+  "q": "Which star class is the hottest and blue in color?",
+  "a": "Class O",
+  "w": [
+   "Class M",
+   "Class G",
+   "Class K"
+  ],
+  "e": "Classes are arranged in decreasing temperature, with class O stars the hottest and blue.",
+  "ch": 5
+ },
+ {
+  "q": "What class is our Sun, with a surface temperature of about 5,800 K?",
+  "a": "Class G",
+  "w": [
+   "Class O",
+   "Class K",
+   "Class M"
+  ],
+  "e": "The Sun is classified as a G star, where stars range from 5,500-6,000 K.",
+  "ch": 5
+ },
+ {
+  "q": "What balance keeps a star from collapsing under its own weight?",
+  "a": "Gravity pulling inward against pressure from hot gases pushing outward",
+  "w": [
+   "Magnetism pulling inward against solar wind",
+   "Hydrogen pressure against helium pressure",
+   "Cosmic radiation against nuclear fusion"
+  ],
+  "e": "Gravity pulls inward and pressure from the hot gases drives outward, creating a balance.",
+  "ch": 5
+ },
+ {
+  "q": "What is a protostar?",
+  "a": "A ball-shaped material within a nebula that could become a star",
+  "w": [
+   "A star that has exploded",
+   "A dim star that is too cool to glow",
+   "A star made only of neutrons"
+  ],
+  "e": "A protostar identifies a ball-shaped material within a nebula that could become a star.",
+  "ch": 5
+ },
+ {
+  "q": "At about what temperature does hydrogen fusion occur in a star?",
+  "a": "Around 10 million K",
+  "w": [
+   "Around 1 million K",
+   "Around 3,000 K",
+   "Around 100,000 K"
+  ],
+  "e": "Hydrogen fusion occurs in a star at around 10 million K.",
+  "ch": 5
+ },
+ {
+  "q": "How does a star's mass relate to how long it lives?",
+  "a": "The lower the mass, the longer the star lives",
+  "w": [
+   "The higher the mass, the longer the star lives",
+   "Mass has no effect on a star's lifespan",
+   "Only a star's color affects its lifespan"
+  ],
+  "e": "The lower the mass of a star, the longer the star's life.",
+  "ch": 5
+ },
+ {
+  "q": "How much mass does a high mass star have?",
+  "a": "8 times or more the mass of the Sun",
+  "w": [
+   "Less than 0.5 times the mass of the Sun",
+   "At least 3 times the mass of the Sun",
+   "About 1.4 times the mass of the Sun"
+  ],
+  "e": "A high mass star has 8 times or more the mass of the Sun.",
+  "ch": 5
+ },
+ {
+  "q": "Why are there currently no black dwarfs in existence?",
+  "a": "Scientists believe the universe isn't old enough to contain any",
+  "w": [
+   "They are all hidden inside nebulae",
+   "They exploded as supernovas",
+   "They became pulsars"
+  ],
+  "e": "Scientists believe the universe isn't old enough to contain any black dwarfs yet.",
+  "ch": 5
+ },
+ {
+  "q": "What does the remaining core of a supernova become if it has less than 3 times the mass of the Sun?",
+  "a": "A neutron star",
+  "w": [
+   "A black hole",
+   "A white dwarf",
+   "A red giant"
+  ],
+  "e": "The core of a supernova becomes a neutron star if it has less than 3 times the mass of the Sun.",
+  "ch": 5
+ },
+ {
+  "q": "What is a pulsar?",
+  "a": "A pulsating star that flashes electromagnetic emissions in a set pattern",
+  "w": [
+   "A black hole that gives off visible light",
+   "A cloud of gas where stars are forming",
+   "A star that has just become a red giant"
+  ],
+  "e": "A pulsar is a pulsating star because it flashes electromagnetic emissions in a set pattern.",
+  "ch": 5
+ },
+ {
+  "q": "How can black holes be detected?",
+  "a": "By the X-rays shed as matter heated to a few million K is drawn toward the hole",
+  "w": [
+   "By the visible light they give off",
+   "By the radio pulses of their rotation",
+   "By the nebulae they form"
+  ],
+  "e": "Atoms heating up near a black hole give off X-rays before crossing the Schwarzschild radius.",
+  "ch": 5
+ },
+ {
+  "q": "What are brown dwarfs, also called failed stars?",
+  "a": "Objects with less than 0.08 solar mass too cool to achieve hydrogen fusion",
+  "w": [
+   "Stars that have run out of helium",
+   "Dark nebulae with no gas",
+   "Small stars that orbit pulsars"
+  ],
+  "e": "Brown dwarfs are too cool to ever achieve hydrogen fusion and are very hard to detect.",
+  "ch": 5
+ },
+ {
+  "q": "Roughly how many of all stars come in pairs sharing the same gravitational center?",
+  "a": "About half",
+  "w": [
+   "About one in a million",
+   "About one-tenth",
+   "About all of them"
+  ],
+  "e": "About half of all stars come in pairs called binary stars.",
+  "ch": 5
+ },
+ {
+  "q": "How many constellations are in use by astronomers today?",
+  "a": "88",
+  "w": [
+   "12",
+   "48",
+   "100"
+  ],
+  "e": "There are 88 constellations in use by astronomers today.",
+  "ch": 5
+ },
+ {
+  "q": "What does our solar system consist of?",
+  "a": "The Sun and all bodies under its gravitational influence that orbit it",
+  "w": [
+   "Only the Sun and the eight planets",
+   "All the stars in the Milky Way",
+   "The planets and their moons only"
+  ],
+  "e": "The solar system is the Sun, planets and their satellites, asteroids, comets, and any celestial body under the Sun's gravitational influence.",
+  "ch": 5
+ },
+ {
+  "q": "What distance equals 1 astronomical unit (AU)?",
+  "a": "93 million miles",
+  "w": [
+   "186 million miles",
+   "30 million miles",
+   "3 billion miles"
+  ],
+  "e": "The distance of 93 million miles from Earth to the Sun equals 1 AU.",
+  "ch": 5
+ },
+ {
+  "q": "About how far from the Sun is Neptune in astronomical units?",
+  "a": "About 30 AU",
+  "w": [
+   "About 0.7 AU",
+   "About 5.2 AU",
+   "About 93 AU"
+  ],
+  "e": "Neptune is about 30 AU from the Sun.",
+  "ch": 5
+ },
+ {
+  "q": "What is the Sun mostly composed of?",
+  "a": "About 90% hydrogen and 9% helium",
+  "w": [
+   "About 90% helium and 9% hydrogen",
+   "About 50% oxygen and 50% nitrogen",
+   "About 90% carbon dioxide"
+  ],
+  "e": "The Sun is composed of about 90% hydrogen, 9% helium, and minor amounts of other elements.",
+  "ch": 5
+ },
+ {
+  "q": "What is the photosphere?",
+  "a": "The thin outer layer of the Sun that gives off light",
+  "w": [
+   "The hot core of the Sun",
+   "A cloud of gas around the Moon",
+   "A dark, cooler area of the Sun"
+  ],
+  "e": "The photosphere is the very thin shell of the Sun's outer layer, the visible surface that gives off light.",
+  "ch": 5
+ },
+ {
+  "q": "What are sunspots?",
+  "a": "Darker, cooler areas of the Sun",
+  "w": [
+   "Brighter, hotter areas of the Sun",
+   "Rocky craters on the Sun",
+   "Streams of particles leaving the Sun"
+  ],
+  "e": "Sunspots are darker, cooler areas of the Sun from which flares and prominences occur.",
+  "ch": 5
+ },
+ {
+  "q": "Which solar discharges can reach thousands of miles and last for months?",
+  "a": "Solar prominences",
+  "w": [
+   "Solar flares",
+   "Sunspots",
+   "Meteor showers"
+  ],
+  "e": "Solar prominences are larger, longer lasting discharges that can last for months.",
+  "ch": 5
+ },
+ {
+  "q": "How soon does the electromagnetic radiation from a solar flare reach Earth?",
+  "a": "In less than 9 minutes",
+  "w": [
+   "In about 100,000 years",
+   "In about 15 minutes to 3 days",
+   "In exactly one hour"
+  ],
+  "e": "The less dangerous electromagnetic radiation from a flare reaches Earth in less than 9 minutes.",
+  "ch": 5
+ },
+ {
+  "q": "What causes a solar eclipse?",
+  "a": "The Moon moves directly between the Sun and the Earth",
+  "w": [
+   "The Earth moves between the Sun and the Moon",
+   "A sunspot covers the Sun",
+   "The Moon passes through Earth's umbra"
+  ],
+  "e": "A solar eclipse occurs when the Moon blocks the Sun by moving directly between the Sun and the Earth.",
+  "ch": 5
+ },
+ {
+  "q": "Why doesn't a lunar eclipse occur every month?",
+  "a": "The Moon's orbit is tilted about 5° compared to Earth's orbit around the Sun",
+  "w": [
+   "The Moon orbits too far from the Earth",
+   "The Moon rotates faster than it orbits",
+   "The Sun moves out of line each month"
+  ],
+  "e": "Because of the 5° tilt, the Moon usually passes a little above or below the Earth's shadow.",
+  "ch": 5
+ },
+ {
+  "q": "How does the Moon's gravitational pull compare to Earth's?",
+  "a": "It is 1/6 that of Earth's",
+  "w": [
+   "It is 1/3 that of Earth's",
+   "It is 2.5 times that of Earth's",
+   "It is equal to Earth's"
+  ],
+  "e": "The Moon's gravitational pull is 1/6 that of Earth's, so a 90-pound person would weigh 15 pounds.",
+  "ch": 5
+ },
+ {
+  "q": "Why does the Moon have no atmosphere?",
+  "a": "Its gravity is too weak to trap gases",
+  "w": [
+   "The Sun's heat burned it away",
+   "The solar wind blew it to Mars",
+   "Meteoroids destroyed it"
+  ],
+  "e": "The gravity of the Moon is too weak to trap any gases such as oxygen or nitrogen.",
+  "ch": 5
+ },
+ {
+  "q": "Which crater, permanently shadowed at the Moon's south pole, was hit by the LCROSS mission in 2009?",
+  "a": "Cabeus",
+  "w": [
+   "Gaspra",
+   "Eros",
+   "Kleopatra"
+  ],
+  "e": "LCROSS sent a rocket into the crater Cabeus, revealing about 24 gallons of water.",
+  "ch": 5
+ },
+ {
+  "q": "What are the maria on the Moon?",
+  "a": "Dark areas where craters were flooded with molten lava",
+  "w": [
+   "Bright mountain peaks",
+   "Light areas of anorthosite",
+   "Water-filled lakes"
+  ],
+  "e": "The lowlands are filled with craters flooded with molten lava that appear as dark areas called maria.",
+  "ch": 5
+ },
+ {
+  "q": "What is probably the most common rock on the Moon?",
+  "a": "Anorthosite",
+  "w": [
+   "Basalt",
+   "Granite",
+   "Chondrite"
+  ],
+  "e": "Anorthosite, composed almost entirely of feldspar, is probably the most common rock on the Moon.",
+  "ch": 5
+ },
+ {
+  "q": "Why does the same side of the Moon always face the Earth?",
+  "a": "The Moon rotates on its axis in the same time it takes to orbit the Earth",
+  "w": [
+   "The Earth's gravity keeps the Moon from rotating",
+   "The Moon does not rotate at all",
+   "The Sun holds the far side in shadow"
+  ],
+  "e": "The Moon rotates on its axis in 27 days, the same time as its orbit, so the near side always faces Earth.",
+  "ch": 5
+ },
+ {
+  "q": "What temperatures can the Moon reach?",
+  "a": "Above 250° F in daytime and below -250° F at night",
+  "w": [
+   "Above 800° F in daytime and below -300° F at night",
+   "About 70° F in daytime and -130° F at night",
+   "About 5,800 K in daytime and 0 K at night"
+  ],
+  "e": "Temperatures on the Moon can rise above 250° F (121° C) by day and go below -250° F (-157° C) at night.",
+  "ch": 5
+ },
+ {
+  "q": "How many astronauts have walked on the Moon's surface as part of the Apollo missions between 1969 and 1972?",
+  "a": "Twelve",
+  "w": [
+   "Six",
+   "Eight",
+   "Twenty"
+  ],
+  "e": "Only twelve astronauts have walked on the Moon as part of six Apollo missions.",
+  "ch": 5
+ },
+ {
+  "q": "Where is the asteroid belt located?",
+  "a": "Between Mars and Jupiter",
+  "w": [
+   "Between Earth and Mars",
+   "Beyond Neptune",
+   "Between Venus and Earth"
+  ],
+  "e": "Most asteroids travel in an orbit between Mars and Jupiter, known as the asteroid belt.",
+  "ch": 5
+ },
+ {
+  "q": "What is a comet described as?",
+  "a": "A giant dirty snowball with a nucleus of frozen gases, water, dust, and icy lumps",
+  "w": [
+   "A chunk of solid iron orbiting Mars",
+   "A cloud of hot hydrogen gas",
+   "A small piece of the Moon"
+  ],
+  "e": "A comet is a giant dirty snowball with a tiny nucleus of frozen gases, water, dust, and icy lumps.",
+  "ch": 5
+ },
+ {
+  "q": "How often does Halley's Comet reappear?",
+  "a": "Every 76 years",
+  "w": [
+   "Every 27 years",
+   "Every 165 years",
+   "Every 1,758 years"
+  ],
+  "e": "Halley's Comet reappears every 76 years.",
+  "ch": 5
+ },
+ {
+  "q": "What is a meteor that survives and hits the Earth's surface called?",
+  "a": "A meteorite",
+  "w": [
+   "A meteoroid",
+   "A micrometeorite",
+   "A comet"
+  ],
+  "e": "A meteor large enough to penetrate the atmosphere and hit the surface is called a meteorite.",
+  "ch": 5
+ },
+ {
+  "q": "In what year did the IAU revise the definition of planet, leaving Pluto out of the traditional planet category?",
+  "a": "2006",
+  "w": [
+   "1930",
+   "1999",
+   "2015"
+  ],
+  "e": "The IAU revised the definition of planet in 2006.",
+  "ch": 5
+ },
+ {
+  "q": "Which planet is closest to the Sun and the smallest of the eight planets?",
+  "a": "Mercury",
+  "w": [
+   "Venus",
+   "Mars",
+   "Pluto"
+  ],
+  "e": "Mercury is the closest planet to the Sun and the smallest of the eight planets.",
+  "ch": 5
+ },
+ {
+  "q": "How long does Mercury take to revolve around the Sun?",
+  "a": "88 days",
+  "w": [
+   "59 days",
+   "225 days",
+   "365 days"
+  ],
+  "e": "Mercury revolves around the Sun every 88 days.",
+  "ch": 5
+ },
+ {
+  "q": "Which spacecraft is the first to orbit Mercury?",
+  "a": "MESSENGER",
+  "w": [
+   "Mariner 10",
+   "Magellan",
+   "Venus Express"
+  ],
+  "e": "Beginning an orbital mission in 2011, MESSENGER is the first spacecraft to orbit Mercury.",
+  "ch": 5
+ },
+ {
+  "q": "Why is Venus the hottest planet in the solar system?",
+  "a": "Its thick carbon dioxide atmosphere and clouds keep heat from escaping",
+  "w": [
+   "It is the closest planet to the Sun",
+   "Its core is made of hot iron",
+   "Its volcanoes cover the whole surface in lava"
+  ],
+  "e": "Because of the thick layer of carbon dioxide and clouds, the heat cannot escape.",
+  "ch": 5
+ },
+ {
+  "q": "How long does Venus take to rotate once on its axis?",
+  "a": "243 Earth days",
+  "w": [
+   "4 Earth days",
+   "225 Earth days",
+   "59 Earth days"
+  ],
+  "e": "Venus takes 243 Earth days to rotate on its axis, and it rotates in a clockwise manner.",
+  "ch": 5
+ },
+ {
+  "q": "Why does Earth have four seasons?",
+  "a": "Earth is tilted about 23.5° on its axis",
+  "w": [
+   "Earth's distance from the Sun changes greatly",
+   "The Sun gives off more energy in summer",
+   "The Moon's gravity changes the temperature"
+  ],
+  "e": "It is the tilt of the Earth on its axis, not the distance from the Sun, that creates the seasons.",
+  "ch": 5
+ },
+ {
+  "q": "Which event occurs about June 21 in the Northern Hemisphere, giving the longest day of daylight?",
+  "a": "The summer solstice",
+  "w": [
+   "The vernal equinox",
+   "The autumnal equinox",
+   "The winter solstice"
+  ],
+  "e": "The summer solstice occurs about June 21 and is the longest day of the year in terms of daylight.",
+  "ch": 5
+ },
+ {
+  "q": "Why is the sky blue?",
+  "a": "Blue light has shorter waves and is scattered more by air molecules",
+  "w": [
+   "Blue light is the only color the Sun produces",
+   "The ocean reflects blue onto the atmosphere",
+   "Red light is absorbed by the Moon"
+  ],
+  "e": "Blue light is scattered more than other colors because it travels as shorter, smaller waves.",
+  "ch": 5
+ },
+ {
+  "q": "Why does Mars look red?",
+  "a": "Its rock and dust have a high iron content, giving it a rusty look",
+  "w": [
+   "Its atmosphere is full of methane",
+   "Its oceans reflect the Sun",
+   "Its polar ice caps are made of red ice"
+  ],
+  "e": "The rock and dust covering Mars have a high iron content, so it has a rusty look.",
+  "ch": 5
+ },
+ {
+  "q": "If something weighed 66 pounds on Earth, how much would it weigh on Mars?",
+  "a": "About 22 pounds",
+  "w": [
+   "About 11 pounds",
+   "About 33 pounds",
+   "About 165 pounds"
+  ],
+  "e": "Mars's gravitational pull is about 1/3 of Earth's, so 66 pounds becomes about 22 pounds.",
+  "ch": 5
+ },
+ {
+  "q": "How high is Olympus Mons, the highest known mountain in our solar system?",
+  "a": "About 17 miles (27 km)",
+  "w": [
+   "About 5.5 miles",
+   "About 370 miles",
+   "About 4 to 5 miles"
+  ],
+  "e": "Olympus Mons is about 370 miles across and 17 miles high.",
+  "ch": 5
+ },
+ {
+  "q": "What are the names of Mars's two small moons?",
+  "a": "Phobos and Deimos",
+  "w": [
+   "Titan and Triton",
+   "Io and Europa",
+   "Charon and Nix"
+  ],
+  "e": "Orbiting Mars are its two small moons, Phobos and Deimos, which mean fear and panic.",
+  "ch": 5
+ },
+ {
+  "q": "Which NASA spacecraft confirmed water on Mars in July 2008 by digging up and analyzing subsurface soil?",
+  "a": "The Phoenix Mars Lander",
+  "w": [
+   "The Sojourner rover",
+   "The Viking I probe",
+   "The Mariner flyby craft"
+  ],
+  "e": "The Phoenix Mars Lander confirmed water on Mars using a scoop to dig up soil samples.",
+  "ch": 5
+ },
+ {
+  "q": "How many times Earth's gravitational pull is the gravitational pull on Jupiter?",
+  "a": "About 2.5 times",
+  "w": [
+   "About 1/6",
+   "About 1.08 times",
+   "About 318 times"
+  ],
+  "e": "Jupiter's gravitational pull is about 2.5 times that of Earth's, so 100 pounds becomes 250 pounds.",
+  "ch": 5
+ },
+ {
+  "q": "What effect does Jupiter's rotation of about every ten hours have on the planet?",
+  "a": "It flattens the poles and bulges the equator",
+  "w": [
+   "It makes the planet cooler at the center",
+   "It creates the planet's rings",
+   "It slows its revolution around the Sun"
+  ],
+  "e": "The quick rotation causes a flattening effect at the poles and a bulging effect at the equator.",
+  "ch": 5
+ },
+ {
+  "q": "What is Jupiter's Giant Red Spot?",
+  "a": "A giant storm 30,000 miles long and 10,000 miles wide",
+  "w": [
+   "A volcano that ejects sulfuric acid",
+   "A crater formed by comet Shoemaker-Levy",
+   "A frozen sea of liquid hydrogen"
+  ],
+  "e": "The spot is a giant storm that is 30,000 miles long and 10,000 miles wide.",
+  "ch": 5
+ },
+ {
+  "q": "Which Galilean moon is the largest moon in our solar system?",
+  "a": "Ganymede",
+  "w": [
+   "Callisto",
+   "Io",
+   "Europa"
+  ],
+  "e": "The icy Ganymede is the largest moon in our solar system.",
+  "ch": 5
+ },
+ {
+  "q": "Which of Jupiter's moons is the most volcanically active body in the solar system?",
+  "a": "Io",
+  "w": [
+   "Europa",
+   "Ganymede",
+   "Callisto"
+  ],
+  "e": "Io is described by NASA as the most volcanically active body in the solar system.",
+  "ch": 5
+ },
+ {
+  "q": "What is thought to lie beneath Europa's icy surface?",
+  "a": "A liquid ocean that may hold twice as much water as Earth's oceans",
+  "w": [
+   "A layer of molten sulfur",
+   "An atmosphere rich in nitrogen",
+   "A frozen core of methane"
+  ],
+  "e": "It is thought there is a liquid ocean under Europa's icy surface, possibly with two times as much water as all of Earth's oceans.",
+  "ch": 5
+ },
+ {
+  "q": "What makes Saturn unique among planets in terms of density?",
+  "a": "It is the only planet less dense than water",
+  "w": [
+   "It is the densest planet",
+   "It has the same density as Earth",
+   "It is the only planet with no core"
+  ],
+  "e": "Saturn is the only planet in our solar system that is less dense than water.",
+  "ch": 5
+ },
+ {
+  "q": "How many distinct lettered rings does Saturn have?",
+  "a": "Seven, labeled A to G",
+  "w": [
+   "Three, labeled A to C",
+   "Eleven, labeled A to K",
+   "Five, labeled A to E"
+  ],
+  "e": "There are seven distinct rings around Saturn, each designated by a letter from A to G.",
+  "ch": 5
+ },
+ {
+  "q": "Which moon of Saturn is the only moon known to have clouds and a thick atmosphere?",
+  "a": "Titan",
+  "w": [
+   "Triton",
+   "Enceladus",
+   "Ganymede"
+  ],
+  "e": "Titan is currently the only moon known to have clouds and a thick atmosphere.",
+  "ch": 5
+ },
+ {
+  "q": "What is special about the Huygens probe's landing on Titan in January 2005?",
+  "a": "It was the first probe to land on a celestial body in the outer solar system",
+  "w": [
+   "It was the first landing on any moon",
+   "It was the first probe to land on Jupiter",
+   "It proved Titan has liquid water oceans"
+  ],
+  "e": "This is the first time a probe landed on a celestial body in the outer solar system.",
+  "ch": 5
+ },
+ {
+  "q": "Why do daylight and night each last 42 years on Uranus?",
+  "a": "Uranus is tilted 60° on its axis, spinning on its side",
+  "w": [
+   "Uranus orbits the Sun in 18 hours",
+   "Uranus has 11 very dark rings",
+   "Uranus is farther from the Sun than Neptune"
+  ],
+  "e": "Because Uranus is tilted 60° on its axis, daylight lasts 42 years followed by 42 years of night.",
+  "ch": 5
+ },
+ {
+  "q": "How was Neptune discovered in 1846?",
+  "a": "Scientists determined something was affecting the orbit of Uranus",
+  "w": [
+   "It was found with Voyager 2",
+   "Hubble photographed its Great Dark Spot",
+   "It was seen crossing Pluto's orbit"
+  ],
+  "e": "Neptune was discovered in 1846 when scientists determined that something was affecting the orbit of Uranus.",
+  "ch": 5
+ },
+ {
+  "q": "What record does Neptune hold among the planets?",
+  "a": "It is the windiest, with winds recorded at 1,500 miles per hour",
+  "w": [
+   "It is the hottest, at over 850° F",
+   "It is the largest, with 1,320 Earths inside",
+   "It is the brightest planet seen from Earth"
+  ],
+  "e": "Neptune is the windiest planet in our solar system, with recorded winds of 1,500 miles per hour.",
+  "ch": 5
+ },
+ {
+  "q": "Why was Pluto reclassified from a planet to a dwarf planet?",
+  "a": "It has not cleared the neighborhood around its orbit",
+  "w": [
+   "It is too large to be a planet",
+   "It does not orbit the Sun",
+   "It has no moons"
+  ],
+  "e": "Pluto did not meet the requirement that the object must dominate its orbital path.",
+  "ch": 5
+ },
+ {
+  "q": "What is a plutoid?",
+  "a": "A dwarf planet located beyond Neptune",
+  "w": [
+   "A planet between Mars and Jupiter",
+   "A moon of Pluto",
+   "A comet in the Kuiper Belt"
+  ],
+  "e": "Plutoids are dwarf planets that are located beyond Neptune.",
+  "ch": 5
+ },
+ {
+  "q": "Which dwarf planet between Mars and Jupiter is not a plutoid?",
+  "a": "Ceres",
+  "w": [
+   "Eris",
+   "MakeMake",
+   "Charon"
+  ],
+  "e": "Ceres is not a plutoid because it is not located beyond Neptune.",
+  "ch": 5
+ },
+ {
+  "q": "Into which two layers is cyberspace divided?",
+  "a": "Physical and digital",
+  "w": [
+   "Hardware and software",
+   "Public and private",
+   "Local and global"
+  ],
+  "e": "Cyberspace consists of a physical layer and a digital layer.",
+  "ch": 7
+ },
+ {
+  "q": "Which item belongs to the physical layer of cyberspace?",
+  "a": "A game console",
+  "w": [
+   "The Internet",
+   "A website",
+   "An email message"
+  ],
+  "e": "The physical layer is made of touchable devices such as laptops, tablets, cameras, desktops, or game consoles, while the Internet is the digital layer.",
+  "ch": 7
+ },
+ {
+  "q": "What is a node in a network?",
+  "a": "A network device that relays information to other devices",
+  "w": [
+   "A program that stores cookies",
+   "A large message split into units",
+   "A worldwide collection of networks"
+  ],
+  "e": "A node is a network device that provides a connection through which it relays information to other network devices.",
+  "ch": 7
+ },
+ {
+  "q": "Why are device addresses often shown as names ending in \".com\" or \".net\"?",
+  "a": "Humans do not have to remember complex numeric addresses",
+  "w": [
+   "Network devices cannot read numbers",
+   "Names travel faster than numbers",
+   "Names make the network more secure"
+  ],
+  "e": "Addresses are complex numbers that only devices need to remember, so they are shown as human-readable names to make things easier for people.",
+  "ch": 7
+ },
+ {
+  "q": "What is the purpose of packet switching?",
+  "a": "To prevent network overloading and maintain efficiency",
+  "w": [
+   "To encrypt messages in transit",
+   "To store messages on a central server",
+   "To identify the sender of a message"
+  ],
+  "e": "Splitting a large message into smaller units helps prevent network overloading and maintain efficiency.",
+  "ch": 7
+ },
+ {
+  "q": "What can a network do if a communication pathway is unavailable during packet switching?",
+  "a": "Reroute one or more packets",
+  "w": [
+   "Delete the message",
+   "Resend the whole message from the start",
+   "Shut down the connection"
+  ],
+  "e": "The network can reroute packets so that all of them arrive safely.",
+  "ch": 7
+ },
+ {
+  "q": "Why does each packet carry a sequence number?",
+  "a": "To tell the recipient how to reconstruct the original message",
+  "w": [
+   "To show which packet was sent first by the server",
+   "To limit how many packets a client can send",
+   "To charge a fee for each packet"
+  ],
+  "e": "Packets may take different routes and arrive out of order, so the sequence number tells the recipient how to rebuild the message.",
+  "ch": 7
+ },
+ {
+  "q": "In a client-server network, what does a server do?",
+  "a": "Manages access to centralized resources that clients use",
+  "w": [
+   "Requests access to a service",
+   "Displays websites to users",
+   "Splits messages into packets"
+  ],
+  "e": "A server manages access to centralized resources such as hard drives and printers, while clients request those services.",
+  "ch": 7
+ },
+ {
+  "q": "What must a busy server do when it receives many requests from clients in a short period?",
+  "a": "Prioritize incoming requests",
+  "w": [
+   "Shut down all clients",
+   "Ignore every new request",
+   "Forward requests to a printer"
+  ],
+  "e": "A server can only perform a limited number of tasks at any moment and must prioritize incoming client requests.",
+  "ch": 7
+ },
+ {
+  "q": "In what month and year was ARPANET developed?",
+  "a": "September 1969",
+  "w": [
+   "November 1988",
+   "October 1962",
+   "January 1975"
+  ],
+  "e": "The first iteration of the Internet, ARPANET, was developed in September 1969.",
+  "ch": 7
+ },
+ {
+  "q": "Which was one of the four sites that hosted ARPANET computers?",
+  "a": "University of Utah",
+  "w": [
+   "Massachusetts Institute of Technology",
+   "Cornell University",
+   "Carnegie Mellon University"
+  ],
+  "e": "ARPANET consisted of four computers at UCLA, UC Santa Barbara, the Stanford Research Institute, and the University of Utah.",
+  "ch": 7
+ },
+ {
+  "q": "What was ARPANET intended to serve as for the armed forces?",
+  "a": "A backup communication network if other forms were destroyed",
+  "w": [
+   "A secret network for spy agencies",
+   "A public network for schools",
+   "A network for selling software"
+  ],
+  "e": "ARPANET served as a backup communication network for armed forces if other forms of communications were destroyed.",
+  "ch": 7
+ },
+ {
+  "q": "Which cyber security concept focuses on securing all devices and access points within a network?",
+  "a": "Endpoint security",
+  "w": [
+   "Information security",
+   "Application security",
+   "Website security"
+  ],
+  "e": "Endpoint security means securing all devices and access points within a network.",
+  "ch": 7
+ },
+ {
+  "q": "Which of these is an example of a cybercrime in which the computer is the target?",
+  "a": "Botnets",
+  "w": [
+   "Identity theft",
+   "Cyberstalking",
+   "Software piracy"
+  ],
+  "e": "Hacking, denial of service, malware, and botnets are listed as computer-as-a-target crimes.",
+  "ch": 7
+ },
+ {
+  "q": "Why can deleting or hiding online behavior still lead to legal action?",
+  "a": "Computers, websites, and browsers log deleted or hidden activity",
+  "w": [
+   "Deleted posts are copied to the user's friends",
+   "The law requires users to keep all posts",
+   "Hidden activity is reported by the ISP daily"
+  ],
+  "e": "Because services log deleted or hidden activity, unethical behavior may still lead to legal actions.",
+  "ch": 7
+ },
+ {
+  "q": "On what date did Robert Tappan Morris release the Morris Worm?",
+  "a": "November 2, 1988",
+  "w": [
+   "September 1969",
+   "October 26, 2021",
+   "July 4, 1990"
+  ],
+  "e": "The text states he unleashed the worm on November 2, 1988.",
+  "ch": 7
+ },
+ {
+  "q": "About how many computers did the Morris Worm infect?",
+  "a": "An estimated 6,000 of about 60,000 on the network",
+  "w": [
+   "About 600 of 6,000",
+   "Nearly all 60,000 computers",
+   "About 60 of 600 computers"
+  ],
+  "e": "The worm infiltrated an estimated 6,000 of the approximately 60,000 computers on the network.",
+  "ch": 7
+ },
+ {
+  "q": "What are the two categories of cyberattacks?",
+  "a": "Attacks that disable the target computer and attacks that gain access to data",
+  "w": [
+   "Attacks on businesses and attacks on individuals",
+   "Attacks by insiders and attacks by outsiders",
+   "Attacks using hardware and attacks using software"
+  ],
+  "e": "There are attacks aimed at disabling the target computer and attacks aimed at gaining access to data.",
+  "ch": 7
+ },
+ {
+  "q": "What does a computer virus wait for before it attacks?",
+  "a": "Execution by a user or automated process",
+  "w": [
+   "A password to be entered",
+   "A network connection to a server",
+   "The computer to be turned off"
+  ],
+  "e": "The virus waits for execution by a user or automated process to attack.",
+  "ch": 7
+ },
+ {
+  "q": "How do computer worms get their name?",
+  "a": "They search the network for devices with security vulnerabilities",
+  "w": [
+   "They hide inside wooden files",
+   "They eat away at stored data",
+   "They crawl along USB drives"
+  ],
+  "e": "Worms are named for the way they infect computers by searching the network for vulnerable devices.",
+  "ch": 7
+ },
+ {
+  "q": "What does spyware do?",
+  "a": "Hides in the background and collects information without the user's knowledge",
+  "w": [
+   "Blocks access to a system until payment",
+   "Displays pop-up ads on websites",
+   "Floods a server with requests"
+  ],
+  "e": "Spyware hides in the background and collects passwords, card numbers, and other sensitive information without the user's knowledge.",
+  "ch": 7
+ },
+ {
+  "q": "What does ransomware do to an infected system?",
+  "a": "Blocks access to files and data until a payment is made",
+  "w": [
+   "Copies itself onto USB drives",
+   "Records every keystroke",
+   "Redirects searches to ad sites"
+  ],
+  "e": "Ransomware blocks access to a computer system until the user pays a ransom.",
+  "ch": 7
+ },
+ {
+  "q": "Why is the type of malware called a trojan named after a wooden horse?",
+  "a": "It looks harmless but has malicious intent",
+  "w": [
+   "It spreads across a network quickly",
+   "It displays unwanted advertisements",
+   "It locks the user out of the system"
+  ],
+  "e": "Like the horse given to Troy, a trojan presents itself as a harmless file or application to trick users into downloading it.",
+  "ch": 7
+ },
+ {
+  "q": "What information does adware use to present ads near the user?",
+  "a": "The user's location and frequently visited websites",
+  "w": [
+   "The user's bank balance",
+   "The user's email password",
+   "The user's typing speed"
+  ],
+  "e": "Adware analyzes the user's location and websites frequently visited to present legitimate-looking ads.",
+  "ch": 7
+ },
+ {
+  "q": "Why do most types of malware require some user interaction?",
+  "a": "Attackers rely on links, advertisements, or attachments that must be clicked or downloaded",
+  "w": [
+   "Malware cannot run without a keyboard",
+   "Antivirus software blocks automatic installs",
+   "Users must pay for the malware first"
+  ],
+  "e": "Attackers frequently use links, ads, or email attachments, which typically require the user to click on or download something.",
+  "ch": 7
+ },
+ {
+  "q": "Which is a characteristic of a phishing email?",
+  "a": "It pressures you to react without thinking, such as \"Act Now\"",
+  "w": [
+   "It comes from a sender you know well",
+   "It has no links or attachments",
+   "It gives you plenty of time to respond"
+  ],
+  "e": "Phishing emails use phrases like \"Act Now\" or \"Immediate Action Required\" to pressure recipients.",
+  "ch": 7
+ },
+ {
+  "q": "Which attack manipulates someone through trust or lack of knowledge, without needing advanced hardware or software knowledge?",
+  "a": "Social engineering",
+  "w": [
+   "Sniffing",
+   "Brute force",
+   "Session hijacking"
+  ],
+  "e": "A social engineering attacker does not need advanced hardware or software knowledge.",
+  "ch": 7
+ },
+ {
+  "q": "How do hackers carry out a denial of service attack?",
+  "a": "By flooding a target with requests that overload it",
+  "w": [
+   "By guessing passwords repeatedly",
+   "By capturing data packets",
+   "By sending fake emails"
+  ],
+  "e": "Hackers flood targeted machines with requests that overload the system and prevent normal operations.",
+  "ch": 7
+ },
+ {
+  "q": "How does a distributed denial of service (DDoS) attack differ from a DoS attack?",
+  "a": "It uses multiple devices instead of only one",
+  "w": [
+   "It targets only time servers",
+   "It requires a user to click a link",
+   "It only captures data packets"
+  ],
+  "e": "In a DDoS attack, the attacker uses multiple devices, instead of only one, to flood the target.",
+  "ch": 7
+ },
+ {
+  "q": "What is a legitimate use of a sniffer?",
+  "a": "Network administrators monitor and troubleshoot traffic",
+  "w": [
+   "Blocking spam email",
+   "Encrypting wireless data",
+   "Removing viruses from files"
+  ],
+  "e": "Network or systems administrators can use sniffers to monitor and troubleshoot network traffic.",
+  "ch": 7
+ },
+ {
+  "q": "Why is the Morris Worm an example of a crime where the computer is the target?",
+  "a": "Its primary goal was to infect other computers",
+  "w": [
+   "It stole credit card numbers from users",
+   "It was used to harass individuals",
+   "It displayed ads to its victims"
+  ],
+  "e": "The primary goal of the worm was to infect other computers, requiring Morris to know how to exploit vulnerabilities.",
+  "ch": 7
+ },
+ {
+  "q": "Which type of hacker breaks into systems with malicious intent?",
+  "a": "Black hat hacker",
+  "w": [
+   "White hat hacker",
+   "Grey hat hacker",
+   "Blue hat hacker"
+  ],
+  "e": "Black hat hackers are the \"bad guys\" who hack into systems with malicious intent.",
+  "ch": 7
+ },
+ {
+  "q": "What is the goal of ethical hacking by white hat hackers?",
+  "a": "To improve the security of networks and systems through testing",
+  "w": [
+   "To collect fees for fixing flaws",
+   "To enjoy breaking into systems",
+   "To steal data for sale"
+  ],
+  "e": "The goal of ethical hacking is to improve the security of networks and systems through testing.",
+  "ch": 7
+ },
+ {
+  "q": "Why is the grey hat hacker's behavior still illegal even without malicious intent?",
+  "a": "The hacker is not authorized to access the system",
+  "w": [
+   "The hacker installs malware on it",
+   "The hacker never tells the owner",
+   "The hacker erases the system's data"
+  ],
+  "e": "A grey hat hacker's activity is illegal because the hacker is not authorized to access the system.",
+  "ch": 7
+ },
+ {
+  "q": "Why can an eavesdropping attack be hard to detect?",
+  "a": "Network transmissions may appear to operate normally",
+  "w": [
+   "The attacker deletes all log files",
+   "It only happens at night",
+   "It does not use any network"
+  ],
+  "e": "The text says the transmissions may appear to operate normally.",
+  "ch": 7
+ },
+ {
+  "q": "What does a keylogger do?",
+  "a": "Logs and saves every keystroke on a device",
+  "w": [
+   "Scans a network for open ports",
+   "Hides a user's real location",
+   "Floods a server with traffic"
+  ],
+  "e": "A keylogger logs and saves every keystroke, capturing messages, banking information, and passwords.",
+  "ch": 7
+ },
+ {
+  "q": "When is a person especially vulnerable to session hijacking?",
+  "a": "When accessing trusted sites over an unprotected or public Wi-Fi network",
+  "w": [
+   "When using a long and complex password",
+   "When a device is turned off",
+   "When updating software on a home network"
+  ],
+  "e": "Session data on unprotected or public Wi-Fi may travel in plain text, making hijacking possible.",
+  "ch": 7
+ },
+ {
+  "q": "What is a brute force attack?",
+  "a": "Submitting many passwords or passphrases hoping to guess correctly",
+  "w": [
+   "Intercepting a private phone call",
+   "Posing as a bank in a text message",
+   "Hiding malware in a wooden file"
+  ],
+  "e": "A brute force attack consists of an attacker submitting many passwords or passphrases in hopes of eventually guessing correctly.",
+  "ch": 7
+ },
+ {
+  "q": "How is privacy defined?",
+  "a": "The right to be free from being observed or disturbed by other people",
+  "w": [
+   "The ability to hide from search engines",
+   "A set of rules for strong passwords",
+   "The practice of deleting browser history"
+  ],
+  "e": "Privacy is the right to be free from being observed or disturbed by other people.",
+  "ch": 7
+ },
+ {
+  "q": "What is internet privacy?",
+  "a": "The ability of individuals to control what information is accessible to others online",
+  "w": [
+   "A browser feature that blocks every cookie",
+   "A law that bans online marketing",
+   "A network that encrypts all traffic"
+  ],
+  "e": "Internet privacy is the ability of individuals to control what information is accessible to others online.",
+  "ch": 7
+ },
+ {
+  "q": "What is personally identifiable information (PII)?",
+  "a": "Information that can identify an individual alone or combined with other personal information",
+  "w": [
+   "Information that only a bank can view",
+   "Any file stored in a web browser",
+   "Data that a website sends to advertisers"
+  ],
+  "e": "PII can identify an individual either alone or in combination with other personal information.",
+  "ch": 7
+ },
+ {
+  "q": "What kind of attack did the cybercriminals use against Bob through a fake prize survey?",
+  "a": "PII harvesting attack",
+  "w": [
+   "Denial of service attack",
+   "Session hijacking attack",
+   "Brute force attack"
+  ],
+  "e": "The survey was a scam used to perform a PII harvesting attack and obtain Bob's sensitive information.",
+  "ch": 7
+ },
+ {
+  "q": "What is email hijacking?",
+  "a": "An intruder intercepts communications while they are in transit",
+  "w": [
+   "A user forgets an email password",
+   "A server deletes messages",
+   "A sender emails the wrong person"
+  ],
+  "e": "Hijacking occurs when an intruder intercepts communications while in transit.",
+  "ch": 7
+ },
+ {
+  "q": "What is the risk of letting an online shopping website store your credit card information?",
+  "a": "A cybercriminal who breaks into the database can make unauthorized purchases or sell the data",
+  "w": [
+   "The website will charge your card twice",
+   "The browser will delete your history",
+   "Your card will stop working"
+  ],
+  "e": "If a cybercriminal breaks into the database holding financial information, they can make unauthorized purchases or sell it on the darknet.",
+  "ch": 7
+ },
+ {
+  "q": "What is the primary purpose of computer cookies?",
+  "a": "To track a user's activity on a website",
+  "w": [
+   "To speed up the computer's processor",
+   "To block unwanted advertisements",
+   "To encrypt traffic between sites"
+  ],
+  "e": "The primary purpose of computer cookies is to track a user's activity on a website.",
+  "ch": 7
+ },
+ {
+  "q": "What are first-party cookies?",
+  "a": "Cookies created by the website the user visits",
+  "w": [
+   "Cookies created by advertising sites the user never visits",
+   "Cookies that last only for one session",
+   "Cookies that are stored on a server"
+  ],
+  "e": "First-party cookies are created by the website the user visits.",
+  "ch": 7
+ },
+ {
+  "q": "How does a third-party cookie differ from a first-party cookie?",
+  "a": "It can track information from multiple sites",
+  "w": [
+   "It lasts only for one session",
+   "It is created only by the visited site",
+   "It stores no user information"
+  ],
+  "e": "Unlike a first-party cookie, a third-party cookie can track information from multiple sites.",
+  "ch": 7
+ },
+ {
+  "q": "What is a session cookie?",
+  "a": "A temporary cookie that stores information only for one visit to a website",
+  "w": [
+   "A cookie kept for months",
+   "A cookie created by an ad network",
+   "A cookie that encrypts passwords"
+  ],
+  "e": "Session cookies are temporary and are stored only for the session, such as to keep a login across pages.",
+  "ch": 7
+ },
+ {
+  "q": "How long do persistent cookies stay on the user's browser?",
+  "a": "For an extended time, though they may have an expiration date",
+  "w": [
+   "Only until the browser tab closes",
+   "Only until the user logs out",
+   "Exactly one session"
+  ],
+  "e": "Persistent cookies exist for more than one session and stay for an extended time but may have an expiration date.",
+  "ch": 7
+ },
+ {
+  "q": "What does incognito mode do?",
+  "a": "Prevents browsing history from being stored on the user's device",
+  "w": [
+   "Encrypts traffic to a private network",
+   "Blocks all malware downloads",
+   "Hides the user's IP address from sites"
+  ],
+  "e": "Incognito mode is a browser privacy feature that prevents browsing history from being stored on the user's device.",
+  "ch": 7
+ },
+ {
+  "q": "How does end-to-end encryption protect a message?",
+  "a": "It encrypts the message on the sender's device and decodes it on the recipient's device",
+  "w": [
+   "It deletes the message after it is read",
+   "It sends the message through a VPN only",
+   "It stores the message on a secure server"
+  ],
+  "e": "The message stays unreadable in transit, even if a malicious user intercepts it.",
+  "ch": 7
+ },
+ {
+  "q": "What is the minimum recommended length for a strong password?",
+  "a": "At least eight characters",
+  "w": [
+   "At least four characters",
+   "At least twelve characters",
+   "At least sixteen characters"
+  ],
+  "e": "The text recommends passwords of at least eight (8) characters.",
+  "ch": 7
+ },
+ {
+  "q": "What does a virtual private network (VPN) do?",
+  "a": "Encrypts traffic from a device to a private network",
+  "w": [
+   "Deletes cookies after each session",
+   "Blocks all emails from strangers",
+   "Stores passwords in the cloud"
+  ],
+  "e": "A VPN encrypts traffic from the device to a private network over the internet.",
+  "ch": 7
+ },
+ {
+  "q": "Why might a user sign up for websites with a secondary \"junk\" email address?",
+  "a": "To reduce unwanted email arriving in the primary account",
+  "w": [
+   "To make passwords stronger",
+   "To avoid using cookies",
+   "To prevent session hijacking"
+  ],
+  "e": "A separate address routes communication and spam from shared addresses away from the primary account.",
+  "ch": 7
+ },
+ {
+  "q": "What is a digital footprint?",
+  "a": "A trail of data created by a user through online activity",
+  "w": [
+   "A record of a device's physical location",
+   "A list of a user's saved passwords",
+   "A copy of a user's browsing cookies only"
+  ],
+  "e": "A digital footprint is a trail of data created by a user through online activity.",
+  "ch": 7
+ },
+ {
+  "q": "Which is an example of an active digital footprint?",
+  "a": "A logged-in user making comments in an online forum",
+  "w": [
+   "A website counting a user's visits",
+   "A device storing a user's location",
+   "A server logging a user's IP address"
+  ],
+  "e": "An active footprint results from a user deliberately sharing information, such as logged-in comments.",
+  "ch": 7
+ },
+ {
+  "q": "Which is an example of a passive digital footprint?",
+  "a": "A website collecting and storing how many times a user visits",
+  "w": [
+   "Posting a photo with a caption",
+   "Commenting on a social media site",
+   "Writing a blog about your skills"
+  ],
+  "e": "A passive footprint is data left without the user's knowledge, such as a website storing visit counts.",
+  "ch": 7
+ },
+ {
+  "q": "What is metadata?",
+  "a": "Descriptive data that contains information about other data",
+  "w": [
+   "Data that has been encrypted",
+   "A copy of deleted files",
+   "Data sent from a server to a client"
+  ],
+  "e": "Metadata is descriptive data about other data, such as date, time, or location.",
+  "ch": 7
+ },
+ {
+  "q": "What information in Adam Savage's photo revealed where he lived?",
+  "a": "Metadata with the latitude and longitude of the photo's location",
+  "w": [
+   "The license plate number of his vehicle",
+   "His email address in the caption",
+   "His name in the file title"
+  ],
+  "e": "The photo's metadata included the latitude and longitude, so people could identify exactly where he lived.",
+  "ch": 7
+ },
+ {
+  "q": "Which two factors contribute to a digital footprint?",
+  "a": "Online usage and online reputation",
+  "w": [
+   "Passwords and cookies",
+   "Browsers and networks",
+   "Metadata and encryption"
+  ],
+  "e": "Two main factors that contribute to a digital footprint are online usage and online reputation.",
+  "ch": 7
+ },
+ {
+  "q": "What is online reputation?",
+  "a": "A collection of data that describes a company, person, product, or service",
+  "w": [
+   "The number of followers a person has",
+   "A record of a user's downloads",
+   "A score given by a search engine"
+  ],
+  "e": "An online reputation is a collection of data that describes an entity.",
+  "ch": 7
+ },
+ {
+  "q": "What can happen when a person maliciously spreads false information about an entity?",
+  "a": "It can result in cyberbullying",
+  "w": [
+   "It improves the entity's reputation",
+   "It is removed automatically",
+   "It is treated as a privacy setting"
+  ],
+  "e": "Maliciously spreading false information to harm an online reputation can result in cyberbullying.",
+  "ch": 7
+ },
+ {
+  "q": "What is cyberbullying?",
+  "a": "Online harassment using electronic communication to intimidate or threaten people",
+  "w": [
+   "Stealing a person's password",
+   "Sending unwanted advertisements",
+   "Monitoring a person's keystrokes"
+  ],
+  "e": "Cyberbullying is a form of online harassment that uses electronic communication to intimidate or threaten a person or group.",
+  "ch": 7
+ },
+ {
+  "q": "How can cyberbullying differ from traditional bullying?",
+  "a": "Victims may not know the identity of their bully",
+  "w": [
+   "It never affects a victim's emotions",
+   "It is always against the law",
+   "It only occurs in schools"
+  ],
+  "e": "Unlike traditional bullying, victims of cyberbullying may not know the identity of their bully or why they are targeted.",
+  "ch": 7
+ },
+ {
+  "q": "Which two tactics are named as forms of cyberbullying?",
+  "a": "Cyberstalking and trolling",
+  "w": [
+   "Phishing and sniffing",
+   "Hacking and piracy",
+   "Eavesdropping and spoofing"
+  ],
+  "e": "Cyberbullying tactics include cyberstalking and trolling.",
+  "ch": 7
+ },
+ {
+  "q": "Cyberstalking is considered an extension of what?",
+  "a": "Physical stalking",
+  "w": [
+   "Phishing",
+   "Online shopping",
+   "Spam email"
+  ],
+  "e": "Cyberstalking is considered an extension of physical stalking.",
+  "ch": 7
+ },
+ {
+  "q": "How do many cyber predators gain the trust of potential victims?",
+  "a": "By assuming a false identity or lying about their identity",
+  "w": [
+   "By offering free software",
+   "By sharing their real address",
+   "By posting in public forums only"
+  ],
+  "e": "Many cyber predators lure victims by assuming a false identity or lying about details of their identity.",
+  "ch": 7
+ },
+ {
+  "q": "What is cyber trolling?",
+  "a": "Harassment targeted at an individual that relies on other users to provoke the victim",
+  "w": [
+   "Sending threatening messages repeatedly",
+   "Intercepting private messages",
+   "Posting rumors on a private account"
+  ],
+  "e": "Cyber trolling is harassment toward an individual that relies on the engagement of other users to provoke the victim.",
+  "ch": 7
+ },
+ {
+  "q": "Which is a characteristic of an internet troll?",
+  "a": "A condescending tone",
+  "w": [
+   "A friendly, on-topic greeting",
+   "A verified profile",
+   "Short and polite replies"
+  ],
+  "e": "Characteristics of a troll include a condescending tone, unrelated images, a dismissive attitude, and off-topic offensive remarks.",
+  "ch": 7
+ },
+ {
+  "q": "What penalties can states apply to users who engage in cyberbullying, trolling, or cyberstalking?",
+  "a": "Fines, community service, and even jail time",
+  "w": [
+   "Only a warning email",
+   "Loss of internet access for life",
+   "Mandatory free software"
+  ],
+  "e": "States handle such users with fines, community service, and even jail time.",
+  "ch": 7
+ },
+ {
+  "q": "Why should users avoid sharing passwords as a way to prevent cyberbullying?",
+  "a": "Bullies could gain access to accounts to post false or embarrassing content",
+  "w": [
+   "Passwords expire if they are shared",
+   "Shared passwords are easy to forget",
+   "Sharing passwords slows the network"
+  ],
+  "e": "Not sharing passwords limits the possibility of bullies gaining access to accounts to post false, sensitive, or embarrassing content.",
+  "ch": 7
+ },
+ {
+  "q": "The text compares a digital footprint to what, because it is permanent and costly to remove?",
+  "a": "Tattoos",
+  "w": [
+   "Fingerprints",
+   "Footprints in sand",
+   "Library records"
+  ],
+  "e": "Digital footprints are like tattoos, permanent and in some cases very costly to remove.",
+  "ch": 7
+ },
+ {
+  "q": "What should a user do with inactive online accounts to build a healthy digital footprint?",
+  "a": "Delete unnecessary accounts or at least edit their information",
+  "w": [
+   "Leave them untouched",
+   "Share them with friends",
+   "Change their passwords yearly"
+  ],
+  "e": "The checklist says to list all accounts, delete the unnecessary ones, and edit the information on any that cannot be deleted.",
+  "ch": 7
+ },
+ {
+  "q": "Why should users keep antivirus and other software up to date to protect their digital footprint?",
+  "a": "Many malicious programs are designed to mine digital fingerprints",
+  "w": [
+   "Updates delete old posts",
+   "Updates make cookies permanent",
+   "Footprints expire when software is updated"
+  ],
+  "e": "Many malicious programs and viruses are designed explicitly to mine digital fingerprints.",
+  "ch": 7
+ },
+ {
+  "q": "Why has the number of cybercriminals increased?",
+  "a": "Attack scripts and tutorials are readily available on the Internet",
+  "w": [
+   "Cyber security degrees have become rare",
+   "Computers have become cheaper to repair",
+   "Businesses have stopped using the Internet"
+  ],
+  "e": "Cybercriminals do not need specialized training because attack scripts and tutorials are easy to find online.",
+  "ch": 7
+ },
+ {
+  "q": "What are the two approaches for pursuing a career in cyber security?",
+  "a": "A cyber security degree or a cyber security certification",
+  "w": [
+   "An internship or a military career",
+   "A computer science degree or a law degree",
+   "A government job or a private job"
+  ],
+  "e": "The text states there are two approaches: a degree or a certification.",
+  "ch": 7
+ },
+ {
+  "q": "How does a Computer Science degree relate to cyber security?",
+  "a": "It is a broader field that includes aspects of cyber security",
+  "w": [
+   "It is a narrower field than cyber security",
+   "It has no overlap with cyber security",
+   "It replaces the need for certifications"
+  ],
+  "e": "Computer science is a broader field that encompasses aspects of cyber security along with other topics.",
+  "ch": 7
+ },
+ {
+  "q": "Why will many organizations hire people without a degree for entry-level cyber security jobs?",
+  "a": "There is a shortage of qualified professionals and the applicants hold certifications",
+  "w": [
+   "Degrees are no longer offered",
+   "Entry-level jobs pay no salary",
+   "Certifications are free to earn"
+  ],
+  "e": "With the current shortage, organizations hire individuals without degrees if they possess appropriate certifications.",
+  "ch": 7
+ },
+ {
+  "q": "What do individuals typically have to do to obtain a certification?",
+  "a": "Study the material, pay a fee, and pass a rigorous exam",
+  "w": [
+   "Complete a four-year degree",
+   "Work five years in the field",
+   "Be recommended by their employer"
+  ],
+  "e": "To obtain a certification, an individual typically must study, pay a fee, and pass a rigorous exam.",
+  "ch": 7
+ },
+ {
+  "q": "Which topics do introductory cyber security certifications cover?",
+  "a": "Network attacks and defenses, security policies, and encryption",
+  "w": [
+   "Buffer overflows and privilege escalation",
+   "Risk management and telecommunications",
+   "Hacking technologies and mobile platforms"
+  ],
+  "e": "Introductory certifications cover basic IT security concepts such as network attacks, policies, business continuity, disaster recovery, and encryption.",
+  "ch": 7
+ },
+ {
+  "q": "What do ethical hacking certifications focus on?",
+  "a": "Skills to think and act like a cyber criminal",
+  "w": [
+   "Writing security policies",
+   "Managing a security department",
+   "Designing network hardware"
+  ],
+  "e": "They focus on the skills necessary to think and act like a cyber criminal.",
+  "ch": 7
+ },
+ {
+  "q": "What is penetration testing?",
+  "a": "Testing a system to identify vulnerabilities through simulated attacks",
+  "w": [
+   "Installing antivirus software on a network",
+   "Writing a security policy for a company",
+   "Training employees to spot phishing"
+  ],
+  "e": "Penetration testing is the process of testing a system to identify vulnerabilities through simulated attacks.",
+  "ch": 7
+ },
+ {
+  "q": "How much cyber security experience is intermediate-level work ideal for?",
+  "a": "Three to five years",
+  "w": [
+   "One to two years",
+   "Six to eight years",
+   "More than five years"
+  ],
+  "e": "Intermediate-level positions are ideal for individuals with three to five years of experience.",
+  "ch": 7
+ },
+ {
+  "q": "Which job is an example of an advanced position in cyber security?",
+  "a": "Chief information security officer",
+  "w": [
+   "Security technician",
+   "Security investigator",
+   "Penetration tester"
+  ],
+  "e": "Advanced positions include cyber security engineers, security architects, and chief information security officers.",
+  "ch": 7
+ },
+ {
+  "q": "Which job is listed as an intermediate-level position?",
+  "a": "Penetration tester",
+  "w": [
+   "Security architect",
+   "Cyber security engineer",
+   "Chief information security officer"
+  ],
+  "e": "Intermediate-level examples include cyber security analysts, security consultants, and penetration testers.",
+  "ch": 7
+ },
+ {
+  "q": "Why is the work of cyber security professionals described as being of national importance?",
+  "a": "Attacks could cripple the country's technological infrastructure and compromise national safety",
+  "w": [
+   "They often make news headlines",
+   "They are paid by the military only",
+   "They write the laws on cybercrime"
+  ],
+  "e": "They protect information and assets from criminals whose attacks could cripple infrastructure and compromise national safety.",
+  "ch": 7
+ },
+ {
+  "q": "What is a key problem in meeting cyber security needs?",
+  "a": "A lack of cyber security professionals to fill vacant positions",
+  "w": [
+   "Too many degree programs",
+   "A lack of cyberattacks",
+   "Too few attack scripts online"
+  ],
+  "e": "A key problem is the lack of cyber security professionals to meet needs and fill vacant positions.",
+  "ch": 7
+ }
+]
